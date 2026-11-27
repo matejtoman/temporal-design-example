@@ -91,7 +91,10 @@ async function backgroundStack(node) {
   var current = node;
   while (current.parent && current.parent.type !== 'PAGE' && current.parent.type !== 'DOCUMENT') {
     var parent = current.parent;
-    var idx = parent.children.indexOf(current);
+    // Match by id: inside instances .children returns fresh wrappers, so indexOf gives -1.
+    var curId = current.id;
+    var idx = -1;
+    for (var k = 0; k < parent.children.length; k++) { if (parent.children[k].id === curId) { idx = k; break; } }
     for (var i = idx - 1; i >= 0; i--) {
       var sib = parent.children[i];
       if (!sib.visible) continue;
