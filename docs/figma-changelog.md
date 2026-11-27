@@ -1,10 +1,10 @@
 # Figma changelog
 
 Every change made in the Figma file from an annotation or a comment, newest first. **Type** is `Fix` (one place), `Deprecated` (something removed and blocked everywhere) or `Rule` (a new system rule, applied to existing assets). The procedure is in [figma-review.md](figma-review.md).
-To undo a change, open File › Show version history in Figma and pick the restore point named in the row.
+To undo one change, put back the old values from its row. To undo a whole run, open File › Show version history in Figma and restore the autosaved version from just before the run's start time.
 The same log is on Figma page `11 · Changelog`.
 
-| When | Type | Where (page › frame, node) | Request | What changed | Restore point |
+| When | Type | Where (page › frame, node) | Request | What changed | Before / run start |
 |---|---|---|---|---|---|
 | 2026-11-28 00:25 | Fix | 06 Components › Footer/Newsletter › Field (12:2990) | "CTA sub is not same size as input" | Subscribe button set to fill the field height (41 → 49 px, same as the input). Old: Hug, 41 px. | None: version save isn't available through the MCP. Old values are in this row. |
 | 2026-11-28 00:25 | Fix | 06 Components › 08 Light mode preview › Buttons (12:4275) | "arrow is not aligned in center" | Glyph centred inside Icon/Arrow right (12:1592); was pinned top-left at 0,0. All button instances follow. | None: version save isn't available through the MCP. Old values are in this row. |
