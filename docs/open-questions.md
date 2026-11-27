@@ -22,6 +22,10 @@ When a question is answered, the answer goes into the right doc or token, and th
 - **Q13 · Badge colours per ticket type** (attendee, speaker, sponsor, staff). Confirm the colours on page 08.
 - **Q14 · Blog category looks.** Confirm the category-to-accent mapping on page 08.
 
+- **Q30 · Grain over content boxes.** Style-dna says a `Texture/Grain` instance is the top layer of every asset, over the full frame. Figma notes on page 07 (2026-11-28) asked for clean boxes instead: no grain on cards, panels and inputs with text, a clean black page background around the CTA panel, and grain about 30% softer. The page 07 blocks were fixed one by one (see the 2026-11-28 rows in [figma-changelog.md](figma-changelog.md)), but the system rule hasn't changed yet.
+  - A: keep the rule (grain on top of everything).
+  - B: grain sits under the content layer, so cards, panels and inputs stay clean and only the background carries grain; Dark grain at 70% (recommended). Then update style-dna, dos-and-donts, the skill (`kit.figma.js`, lint) and the Brand Hub rules, and apply it to pages 08–10.
+
 ## Slides
 - **Q15 · Slides direction.** Pick one of the three on page 09 (A Deep space, B Collage, C Pop editorial light), or keep two. Recommendation: A as the default, with C as the light variant.
 - **Q16 · Slides page size.** 1920×1080 (as today) or Google's 10×5.625 in? Recommendation: keep 1920×1080. It's the same 16:9 ratio, and Google Slides scales it.
