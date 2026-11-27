@@ -35,9 +35,9 @@ type Fields = { eyebrow: string; headline: string; support: string; stat: string
 const mono: CSSProperties = { fontFamily: "'Space Mono', monospace", textTransform: "uppercase", letterSpacing: "0.1em" };
 const sans: CSSProperties = { fontFamily: "var(--font-sans), 'Inter', sans-serif" };
 
-function Pill({ children, dark }: { children: string; dark?: boolean }) {
+function CtaButton({ children, dark }: { children: string; dark?: boolean }) {
   return (
-    <span style={{ ...sans, display: "inline-block", padding: "18px 30px", borderRadius: 999, fontSize: 24, fontWeight: 500, lineHeight: 1, background: dark ? P.deep : P.lime, color: dark ? P.white : P.deep }}>
+    <span style={{ ...sans, display: "inline-block", padding: "18px 30px", borderRadius: 0, fontSize: 24, fontWeight: 500, lineHeight: 1, background: dark ? P.deep : P.lime, color: dark ? P.white : P.deep }}>
       {children} →
     </span>
   );
@@ -59,7 +59,7 @@ function GridCard({ f, w, h }: { f: Fields; w: number; h: number }) {
         <span style={{ fontSize: w === 1200 ? 72 : 96, fontWeight: 300, lineHeight: 1.02, letterSpacing: "-0.02em", maxWidth: w === 1200 ? 760 : 880 }}>
           <span style={{ color: P.lime }}>{first}</span> {rest.join(" ")}
         </span>
-        {f.cta && <div><Pill>{f.cta}</Pill></div>}
+        {f.cta && <div><CtaButton>{f.cta}</CtaButton></div>}
       </div>
     </div>
   );
@@ -101,7 +101,7 @@ function TypeCard({ f, w, h }: { f: Fields; w: number; h: number }) {
         <div style={{ height: 2, background: P.deep }} />
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 24 }}>
           <span style={{ fontSize: w === 1200 ? 24 : 30, lineHeight: 1.35, maxWidth: 640 }}>{f.support}</span>
-          {f.cta && <Pill dark>{f.cta}</Pill>}
+          {f.cta && <CtaButton dark>{f.cta}</CtaButton>}
         </div>
       </div>
       {/* pixel blocks */}

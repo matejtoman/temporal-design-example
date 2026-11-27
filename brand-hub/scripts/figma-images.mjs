@@ -4,7 +4,9 @@
 //    (Figma MCP `download_assets` with defaultFormat "png" and defaultScale = w2 / node width,
 //    or `exportAsync({ format: 'PNG', constraint: { type: 'WIDTH', value: w2 } })`).
 //    Save it as <masters>/<name>.png (templates in <masters>/templates/<id>.png).
-// 2. Run: node scripts/figma-images.mjs <masters-dir>
+// 2. Run: node scripts/figma-images.mjs <masters-dir> [name ...]
+//    With names (for example `comp-buttons EV-01`), only those images are re-encoded and the other
+//    entries in figma-images.json are kept, so <masters-dir> needs just those PNGs.
 //
 // Output: public/figma/<name>.webp (1x) and <name>@2x.webp (2x), plus src/data/figma-images.json
 // with the 1x size of every image, so <FigmaFigure> can set width/height and srcset.
@@ -14,7 +16,7 @@
 //   template thumbnails (max ~480 px on the longest edge) -> 960 on the longest edge.
 // q: "ui" = text-heavy specimens on flat grounds (WebP q90), "photo" = compositions, content blocks
 // and imagery with starfield or grain (WebP q82). Grain is expensive at q90 and text stays sharp at q82 2x.
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
@@ -67,9 +69,11 @@ const TEMPLATES = ["EV-01", "EV-02", "EV-03", "EV-04", "EV-05", "EV-06", "EV-07"
 const TEMPLATE_EDGE = 960;
 
 const masters = process.argv[2];
-if (!masters) { console.error("Usage: node scripts/figma-images.mjs <masters-dir>"); process.exit(1); }
-
-const sizes = {};
+if (!masters) { console.error("Usage: node scripts/figma-images.mjs <masters-dir> [name ...]"); process.exit(1); }
+const only = new Set(process.argv.slice(3));
+const pick = (name) => only.size === 0 || only.has(name);
+const sizesFile = join(root, "src", "data", "figma-images.json");
+const sizes = only.size ? JSON.parse(readFileSync(sizesFile, "utf8")) : {};
 let total = 0;
 
 async function encode(src, outBase, publicPath, resize2x, quality) {
@@ -86,11 +90,13 @@ async function encode(src, outBase, publicPath, resize2x, quality) {
 const outDir = join(root, "public", "figma");
 mkdirSync(join(outDir, "templates"), { recursive: true });
 for (const [name, [, w2, kind]] of Object.entries(IMAGES)) {
+  if (!pick(name)) continue;
   await encode(join(masters, `${name}.png`), join(outDir, name), `/figma/${name}.webp`, { width: w2 }, QUALITY[kind]);
 }
 for (const id of TEMPLATES) {
+  if (!pick(id)) continue;
   await encode(join(masters, "templates", `${id}.png`), join(outDir, "templates", id), `/figma/templates/${id}.webp`,
     { width: TEMPLATE_EDGE, height: TEMPLATE_EDGE, fit: "inside" }, 85);
 }
-writeFileSync(join(root, "src", "data", "figma-images.json"), JSON.stringify(sizes, null, 2) + "\n");
-console.log(`Wrote ${Object.keys(sizes).length} images (1x + 2x), ${(total / 1048576).toFixed(1)} MB.`);
+writeFileSync(sizesFile, JSON.stringify(sizes, null, 2) + "\n");
+console.log(`Wrote ${only.size || Object.keys(sizes).length} images (1x + 2x), ${(total / 1048576).toFixed(1)} MB.`);
