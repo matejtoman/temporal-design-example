@@ -96,7 +96,7 @@ export default function LogoPage() {
       </Section>
 
       <Section title="In Figma">
-        <FigmaFigure src="/figma/comp-logo.png" alt="Logo/Temporal component set in Figma: full and mark-only variants in four colors" caption="Components / 00b Logo (page 06)" node="16:3253" />
+        <FigmaFigure src="/figma/comp-logo.jpg" alt="Logo/Temporal component set in Figma: full and mark-only variants in four colors" caption="Components / 00b Logo (page 06)" node="16:3253" />
       </Section>
     </>
   );

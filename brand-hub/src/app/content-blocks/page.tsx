@@ -3,15 +3,15 @@ import { PageHeader, Section, FigmaFigure, Rules } from "@/components/ui";
 export const metadata = { title: "Content blocks" };
 
 const BLOCKS = [
-  ["/figma/block-hero-dark.png", "Hero block, dark theme with graphic", "Block/Hero · Dark · Graphic on", "12:6378"],
-  ["/figma/block-hero-light.png", "Hero block, light theme with graphic", "Block/Hero · Light · Graphic on", "12:6568"],
-  ["/figma/block-feature-grid.png", "Feature grid block", "Block/Feature grid", "12:6769"],
-  ["/figma/block-logo-bar.png", "Customer logo bar", "Block/Logo bar", "12:7709"],
-  ["/figma/block-testimonial.png", "Testimonial block", "Block/Testimonial", "12:7850"],
-  ["/figma/block-stats.png", "Stats block", "Block/Stats", "12:8009"],
-  ["/figma/block-cta-lime.png", "Call to action block with lime panel", "Block/CTA · Panel Lime", "16:13765"],
-  ["/figma/block-blog-cards.png", "Blog cards block", "Block/Blog cards", "12:10131"],
-  ["/figma/block-footer.png", "Footer block", "Block/Footer", "12:10342"],
+  ["/figma/block-hero-dark.jpg", "Hero block, dark theme with graphic", "Block/Hero · Dark · Graphic on", "12:6378"],
+  ["/figma/block-hero-light.jpg", "Hero block, light theme with graphic", "Block/Hero · Light · Graphic on", "12:6568"],
+  ["/figma/block-feature-grid.jpg", "Feature grid block", "Block/Feature grid", "12:6769"],
+  ["/figma/block-logo-bar.jpg", "Customer logo bar", "Block/Logo bar", "12:7709"],
+  ["/figma/block-testimonial.jpg", "Testimonial block", "Block/Testimonial", "12:7850"],
+  ["/figma/block-stats.jpg", "Stats block", "Block/Stats", "12:8009"],
+  ["/figma/block-cta-lime.jpg", "Call to action block with lime panel", "Block/CTA · Panel Lime", "16:13765"],
+  ["/figma/block-blog-cards.jpg", "Blog cards block", "Block/Blog cards", "12:10131"],
+  ["/figma/block-footer.jpg", "Footer block", "Block/Footer", "12:10342"],
 ];
 
 export default function BlocksPage() {
@@ -27,7 +27,7 @@ export default function BlocksPage() {
       </Section>
       <Section title="Mobile" eyebrow="390">
         <div style={{ maxWidth: 390 }}>
-          <FigmaFigure src="/figma/block-hero-mobile.png" alt="Hero block at mobile width" caption="Block/Hero · Mobile" node="16:14770" />
+          <FigmaFigure src="/figma/block-hero-mobile.jpg" alt="Hero block at mobile width" caption="Block/Hero · Mobile" node="16:14770" />
         </div>
       </Section>
       <Section title="Rules">

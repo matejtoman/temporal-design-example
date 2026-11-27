@@ -28,9 +28,9 @@ export function TemplateGallery() {
       <div className="grid grid-3">
         {list.map((r) => (
           <article className="tpl-card" key={r.id}>
-            <a className="tpl-thumb" href={asset(`/figma/templates/${r.id}.png`)} target="_blank" rel="noreferrer">
+            <a className="tpl-thumb" href={asset(`/figma/templates/${r.id}.jpg`)} target="_blank" rel="noreferrer">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={asset(`/figma/templates/${r.id}.png`)} alt={`Preview of ${r.title}`} loading="lazy" />
+              <img src={asset(`/figma/templates/${r.id}.jpg`)} alt={`Preview of ${r.title}`} loading="lazy" />
             </a>
             <div className="tpl-body">
               <span className="ts-eyebrow-s muted">Recipe · {r.id}</span>

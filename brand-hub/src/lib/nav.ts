@@ -1,6 +1,6 @@
 export type NavItem = { href: string; label: string; badge?: string };
 export const NAV: { group: string; items: NavItem[] }[] = [
-  { group: "Start", items: [{ href: "/", label: "Home" }] },
+  { group: "Start", items: [{ href: "/", label: "Home" }, { href: "/style-dna/", label: "Style DNA", badge: "New" }] },
   {
     group: "Foundations",
     items: [
