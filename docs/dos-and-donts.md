@@ -4,6 +4,57 @@ A quick checklist for anyone making a Temporal marketing asset, by hand or with 
 The detail behind each line is in [style-dna.md](style-dna.md), Figma page `04 · Foundations` and its
 `08 Rules index` (`75:2391`). Items marked **(draft)** still need a team decision. They are listed at the end.
 
+## Protect the brand (never break these)
+These apply to every asset, every format and every partner, with no exceptions for "just this once".
+
+**Logo**
+- Use only the official logo files: the `Logo/Temporal` component (page 06) or the Brand Hub export.
+- Don't redraw, retype, trace or recreate the logo, and don't make your own version of the mark.
+- Don't stretch, squash, skew, rotate or tilt it. Scale it proportionally only.
+- Don't change the colours. Use white on dark and ink on light, and no accent colours, gradients or photo fills.
+- Don't add effects: no shadow, glow, outline, bevel, blur, grain or texture on the logo.
+- Don't change the lockup. Keep the spacing and proportion between mark and wordmark, don't swap the order and don't add a tagline inside it.
+- Don't crop it, put it in a shape, or place it on a busy part of an image where it loses contrast.
+- Don't animate, distort or break the logo apart for decoration.
+
+**Font**
+- Use the brand fonts only: Aeonik for headlines and copy (Inter is the working stand-in in Figma) and Space Mono for labels.
+- Don't swap in another typeface, even one that "looks close".
+- Don't stretch, condense, outline or fake bold or italic.
+- Don't add drop shadows, 3D or glow effects to type.
+- Don't set copy outside the text styles. Use the 28 styles, including the `Slides/*` set.
+
+**Ziggy (mascot)**
+- Use only official Ziggy artwork supplied by the Temporal brand team.
+- Don't redraw or restyle Ziggy: no other illustration style, 3D render, pixel art, AI-generated version or "inspired by" lookalike.
+- Don't show Ziggy damaged, broken, glitched, distorted, melting, injured, sad or scared.
+- Don't change Ziggy's proportions or colours, and don't add or remove features.
+- Don't put Ziggy in costumes, props or poses the brand team hasn't approved, or with other brands' mascots.
+- Don't use Ziggy for anything negative, political or as a joke at someone's expense.
+- Don't apply Cosmic Pop treatments to Ziggy: no grain, halftone or duotone, and no cut-outs in collages.
+- Keep Ziggy whole and unobstructed. Don't crop Ziggy at the head or hide them behind text.
+
+**Name and claims**
+- Write "Temporal", with a capital T, as a single word.
+- Don't change, abbreviate or pluralise the name, and don't use it as a verb.
+- Don't make up product claims, numbers or customer quotes. Use only approved copy and real data.
+
+## Design rules
+- **One message per asset.** One headline, one supporting line and at most one CTA.
+- **One focal point.** Choose a hero object or a big headline, not both at full strength.
+- **Clear hierarchy.** Order is headline, then support, then label or CTA. Each level is clearly smaller or quieter than the one above.
+- **Align to the grid.** Every text block and image edge sits on the layout grid. Use the outer margins of 96 px on web, 128 px on slides and 64 px on social (these numbers are a draft).
+- **Keep copy in the safe area.** Keep text and the logo out of platform UI zones. On stories, that's 250 px at the top and the bottom.
+- **Logo placement.** One logo per asset, usually in a top or bottom corner, with clear space of at least half the mark height on every side.
+- **Consistent left edge.** Default to left-aligned text. Centre it only on single-line titles and closing slides.
+- **Short lines.** Headlines are 2 to 3 lines at most. Body text is 45 to 75 characters per line, and no more than 3 lines on social.
+- **Leave breathing room.** Keep at least a third of the canvas calm: dark ground, starfield or grid only.
+- **Layer order is fixed.** Paint atmosphere first, then glow, structure, orbit, imagery, copy and pixel blocks, with grain always on top.
+- **Use few elements.** One hero object, one orbit, one or two glows and a few nodes. Leave something out if in doubt.
+- **Keep the format consistent.** In a campaign, keep the same accent colour, highlight method and layout across all sizes.
+- **Use real content.** Use no lorem ipsum and no placeholder faces in anything that ships.
+- **Check before export.** Run the contrast audit, the Font Swap plugin (Inter → Aeonik) and a screenshot review at 100%.
+
 ## Base and texture
 | Do | Don't |
 |---|---|
@@ -59,7 +110,7 @@ The detail behind each line is in [style-dna.md](style-dna.md), Figma page `04 �
 | Use the `Logo/Temporal` component (page 06) or the Brand Hub export. It matches the official temporal.io SVG. | Redraw, retype or stretch the wordmark, or use a stand-in. |
 | Colour it with tokens (`color/text/primary` on dark, ink on light). | Recolour it in accent colours. |
 
-Clear space, minimum size and the full list of logo don'ts are **not defined yet**.
+Clear space (half the mark height) and minimum size (96 px full logo, 24 px mark) are **drafts** from the Brand Hub. The full logo rules are listed under "Protect the brand" above.
 
 ## Accessibility (WCAG 2.2 AA)
 | Do | Don't |
@@ -82,4 +133,5 @@ Clear space, minimum size and the full list of logo don'ts are **not defined yet
 - **(draft)** Collage on light backgrounds: allowed, or dark-only signature?
 - **(draft)** Orbit: the signature brand mark, or one element among many?
 - **(draft)** Slides: one direction or two, and the page size (1920×1080 or Google's 10×5.625 in)?
+- **Missing:** official Ziggy artwork and usage guide from the Temporal brand team (Ziggy isn't in the Figma file yet). Ask for approved poses and file formats.
 - **Missing:** logo clear space and minimum size, tone of voice, motion, print specs, photo licensing, Replay co-branding, social safe zones per platform.
