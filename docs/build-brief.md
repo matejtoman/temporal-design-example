@@ -8,7 +8,7 @@ It feeds the website, content blocks, events, one-pagers, social and Google Slid
 This is a first full pass so the team can see what is missing and iterate. Breadth over polish,
 but every page must look intentional and on-brand.
 
-Original brief: `/Users/matejtoman/temporal/docs/brief.md`
+Original brief: [`docs/brief.md`](brief.md)
 
 ## Figma file
 - File key: `GnCOLptVmEvva3lS6BU3rT`
@@ -128,7 +128,7 @@ rest first and come back to it at the end.
 - Target **WCAG 2.2 AA**: 4.5:1 for text under 24px (under 18.66px if bold), 3:1 for large text and for
   meaningful non-text marks (icons, chart bars, input borders, focus rings).
 - Run the contrast audit on your page(s) after your changes and fix every `fail`:
-  paste the contents of `/Users/matejtoman/temporal/temporal-design/figma-plugins/contrast-check/core.js`
+  paste the contents of `figma-plugins/contrast-check/core.js` (repo root)
   into a `use_figma` call and end it with
   `const page = await figma.getNodeByIdAsync('<your page id>'); await figma.setCurrentPageAsync(page); return await auditContrast(page, { level: 'AA', limit: 50 });`
   It resolves Dark/Light variable modes and stacked backgrounds. `check` items (text on images or gradients)
