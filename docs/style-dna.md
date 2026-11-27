@@ -11,7 +11,7 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
 ## Base
 - **Background is near-black, neutral, not blue**: `#141414` (`night/900`, token `color/bg/canvas`), panels `#1E1E1E`
   (`night/800`). `#1F203F` Deep Space is a palette color, not a background.
-- **Grain on everything**: a `Texture/Grain` instance (page 05, set `50:2297`) as the **top layer** of every asset, resized to the full frame. `Mode=Dark`: Deck dust image, Screen 30%. `Mode=Light`: grain tile, Multiply 6%. Don't use the Figma noise effect (`Texture/Noise`, now deprecated and empty): it looks digital, turns into a maze at larger sizes and disappears on white.
+- **Grain on everything**: a `Texture/Grain` instance (page 05, set `50:2297`) as the **top layer** of every asset, resized to the full frame. `Mode=Dark`: Deck dust image Screen 35% + grain tile Soft light 80% (specks on black, grain on colour). `Mode=Light`: fine monotone noise 0.6, black 10%. Don't use the Figma noise effect (`Texture/Noise`, now deprecated and empty): it looks digital, turns into a maze at larger sizes and disappears on white.
 - **Atmosphere comes from imagery, not flat shapes**: a real starfield photo over the black, an engraved asteroid
   (blend `Lighten` so its black disappears), a planet/moon, a shooting star.
 - **Soft colour glows in corners**: the Deck's glow image (pink → orange → yellow, or teal), large and partly off-canvas,
@@ -52,8 +52,8 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
 | Glow (pink/orange/teal) | `c21728b220006717f58e473d90d7e8c979e89f8d` | Corner glows, in an ellipse, 45–90% |
 | Asteroid (engraving) | `759980bf3c4a1406339d53b10699f1e65c610b3a` | Hero object, blend `Lighten` |
 | Holographic | `0a6928e52a048315c0820e4a138210bebb890d7c` | Light backgrounds at 40% over `#F3F8F8` |
-| Dust/grain overlay | `fa0e2a9709f5b25bf18db9548ba0af63928c0bab` | Dark grain: Screen 30% (inside `Texture/Grain` Dark) |
-| Grain tile | `2f1cb95b62cdc74d5b6009cc7845c9c6405144d5` | Light grain: Tile 0.35, Multiply 6% (inside `Texture/Grain` Light) |
+| Dust/grain overlay | `fa0e2a9709f5b25bf18db9548ba0af63928c0bab` | Dark grain: Screen 35% (inside `Texture/Grain` Dark) |
+| Grain tile | `2f1cb95b62cdc74d5b6009cc7845c9c6405144d5` | Dark grain on colour: Tile 0.5, Soft light 80% (inside `Texture/Grain` Dark) |
 | Speaker photo (sample) | `fc0123d6a4ed365cae490e4ca125f96d96d540d3` | Placeholder headshot only |
 
 ## Don't
