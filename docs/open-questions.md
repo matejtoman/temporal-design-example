@@ -4,7 +4,6 @@ Decisions the team needs to make. Each question has a recommendation; answer wit
 When a question is answered, the answer goes into the right doc or token, and the question moves to **Answered** at the bottom.
 
 ## Still open
-- **Q04 · Node colours in Light.** The "nodes" are the small coloured squares (teal, yellow, pink, orange) on the grid intersections. On a light background teal is only 2.1:1 against white: fine as decoration, but too faint to point at something. Recommendation: keep them as they are, and never use a node to carry meaning (for example as the only marker of a step or a status).
 - **Q26 · Aeonik.** Aeonik is the brand typeface; Figma and the Brand Hub use Inter as a stand-in today. Two things to settle:
   - **Web licence:** the Aeonik licence Temporal owns may cover design apps only. Showing it on a website (the Brand Hub, temporal.io) needs a web-font licence. Does Temporal have one, or should the Brand Hub stay on Inter?
   - **The switch in Figma:** once Aeonik is installed on the designer's computer, someone runs the Font Swap plugin (`figma-plugins/font-swap`, Inter → Aeonik) on the text styles once, and every asset follows. Who should do it, and when?
@@ -24,6 +23,7 @@ Answered 2026-11-28 unless a date says otherwise.
 - **Q01 · Signal colour** → B: `color/accent/signal` is mint on dark (blue on light). Lime stays for CTAs, tags and the highlight box.
 - **Q02 · Duplicate colours** → merge: `brand/orbit-pink` into `brand/supernova-pink`, `alpha/white-grid` into `alpha/white-16`, `night/ink` into `night/900`. The old names stay as aliases for now.
 - **Q03 · Light-mode panels** → `color/bg/surface` is pure white in Light, so panels separate from `color/bg/deep`.
+- **Q04 · Node colours in Light** → keep them as they are for now. Nodes are decoration only; never use a node to carry meaning (for example as the only marker of a step or a status).
 - **Q05 · Headline white** → keep the token `color/text/primary` (#F7FAFA); style-dna updated.
 - **Q06 · Colour ratio 70/20/10** → per composition.
 - **Q07 · Blue and violet text on dark** → allowed for large text only (24 px and up), never for body text.
