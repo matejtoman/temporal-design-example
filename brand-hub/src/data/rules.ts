@@ -20,7 +20,7 @@ export const RULES: Rule[] = [
   { n: 15, group: "Grid & layout", rule: "Expressive grid usage notes", where: "02 Grid exploration · rows 01–10", status: "Defined", notes: "When / formats / dark-light per grid.", href: "/grids/" },
   { n: 16, group: "Grid & layout", rule: "Grid variants (tone, density, accent)", where: "02 Grid exploration · 00 Components", status: "Draft", notes: "Geometry fixed per component today.", href: "/grids/" },
   { n: 17, group: "Spacing & shape", rule: "Spacing, radius, stroke, icon scales", where: "04 Foundations · 05 Spacing, radius, stroke & icon", status: "Defined" },
-  { n: 18, group: "Spacing & shape", rule: "Button radius (sharp)", where: "06 Components · Button", status: "Defined", notes: "radius/none, like the cards and temporal.io.", href: "/components/" },
+  { n: 18, group: "Spacing & shape", rule: "UI control radius (sharp)", where: "06 Components · Button, Tag, Footer · 04 Foundations · 05", status: "Defined", notes: "radius/none for buttons and every control (switches, inputs, tags, chips), like temporal.io.", href: "/components/" },
   { n: 19, group: "Imagery & graphics", rule: "Imagery do / don'ts (5 materials)", where: "04 Foundations · 06 Imagery & illustration", status: "Defined", href: "/imagery/" },
   { n: 20, group: "Imagery & graphics", rule: "Image generation recipes", where: "04 Foundations · 06 Imagery › Recipes", status: "Defined", href: "/imagery/" },
   { n: 21, group: "Imagery & graphics", rule: "Collage 8-rule recipe", where: "03 Collage · 01 Replay analysis", status: "Defined", href: "/collage/" },

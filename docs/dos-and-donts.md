@@ -53,7 +53,7 @@ These apply to every asset, every format and every partner, with no exceptions f
 - **Clear hierarchy.** Order is headline, then support, then label or CTA. Each level is clearly smaller or quieter than the one above.
 - **Align to the grid.** Every text block and image edge sits on the layout grid. Use the outer margins of 96 px on web, 128 px on slides and 64 px on social (these numbers are a draft).
 - **Keep copy in the safe area.** Keep text and the logo out of platform UI zones. On stories, that's 250 px at the top and the bottom.
-- **Sharp corners.** Buttons, cards, panels and image frames use `radius/none`, like temporal.io. Pills are only for tags, status dots and avatars, never for buttons.
+- **Sharp corners.** Cards, panels, image frames and every UI control use `radius/none`, like temporal.io: buttons, switches, segmented pickers, inputs, selects, sliders, tags, chips and badges. Only status dots, avatars and decorative shapes (planets, glows, orbits) are round.
 - **Logo placement.** One logo per asset, usually in a top or bottom corner, with clear space of at least half the mark height on every side.
 - **Consistent left edge.** Default to left-aligned text. Centre it only on single-line titles and closing slides.
 - **Short lines.** Headlines are 2 to 3 lines at most. Body text is 45 to 75 characters per line, and no more than 3 lines on social.
