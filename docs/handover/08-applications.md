@@ -1,4 +1,4 @@
-# 08 · Applications: hand-over note (iteration 3: Deck look)
+# 08 · Applications: hand-over note (iterations 3–4: Deck look, channel rules)
 
 Page `10:99`, file `GnCOLptVmEvva3lS6BU3rT`.
 
@@ -26,9 +26,41 @@ All 20 asset frames kept their IDs. Their contents were rebuilt from the shared 
 6. **Type.**
    - Inter Light headline built as auto-layout lines. One word is highlighted: either mint text (`color/accent/highlight`, via setRangeFills) or a lime box (`accent/primary` fill, `text/on-light` text, padding 0.1em).
    - Mono uppercase labels in `text/secondary`.
-7. **UI pieces.** Lime `Button` (Primary L, icon off), `Tag` Blue/Lime, `Logo/Temporal` (Full, Auto).
+7. **UI pieces.** `Tag` Blue/Lime, `Logo/Temporal` (Full, Auto). A lime `Button` (Primary L, icon off) only where people can click it or type a URL: on this page that is the one-pager (OP-01). See "Channel rules" below.
 8. **Pixel blocks.** One `Pixel blocks/*` instance: Stepped bars, Edge stack, Timeline, or Corner light (light assets).
 9. **Grain.** `Texture/Grain` (Dark or Light variant) as the top layer, full size.
+
+## Channel rules: CTA buttons removed (iteration 4)
+Following "Channel rules" in `docs/dos-and-donts.md`, a CTA button only goes where people can click it. Seven examples are formats without a button. In each one the button was removed and the facts moved into the image; the call to action belongs in the post copy. Each recipe card now drops `Button Primary L` from its elements and adds the note "No CTA button: CTA goes in the post copy."
+
+| Recipe | Frame | Removed button | Replaced with |
+|---|---|---|---|
+| EV-04 Speaker card | 12:4555 | ADD TO CALENDAR | Tag Lime "MAR 17 · 11:00 PT / 19:00 GMT · MAIN STAGE" under the talk title; meta line shortened to "DURABLE FUTURES 2027 · SAN FRANCISCO" |
+| EV-05 Countdown | 12:5508 | GET TICKETS | Short URL "TEMPORAL.IO/FUTURES" as a mono label, right-aligned on the dates line. The event-day cell turned mint, so mint is the only accent |
+| EV-06 Story: call for papers | 12:5581 | SUBMIT BY JAN 15 | Mono label "SUBMIT BY JAN 15, 2027 · 23:59 PT" under the copy. Bottom 250 px left free for the link sticker |
+| EV-07 LinkedIn: agenda | 12:5634 | SEE THE AGENDA | Tag Lime "MAR 16–18 · ALL TIMES PT"; meta line shortened |
+| SO-01 Grid-led | 12:7505 | LEARN MORE | Short URL "TEMPORAL.IO" as a grey mono label bottom-right |
+| SO-03 Type-led story | 12:7647 | START BUILDING | Nothing added. Stepped bars scaled to 70% and moved under the copy, out of the bottom 250 px |
+| SO-06 Webinar | 12:8962 | SAVE YOUR SEAT | Mono label "DEC 10 · 9:00 PT / 17:00 GMT"; the top tag now reads only "WEBINAR" |
+
+Also changed, for the "Always write event times with a time zone" rule: the wayfinding sign (EV-02, 12:3121) now reads "KEYNOTES · 9:00 PT".
+
+Checked and unchanged:
+- **Theme:** every example uses space-world objects only (starfield, asteroid, planet, astronaut, moon lander, orbit, grid, nodes, pixel blocks), plus a code window and speaker photos as product and people proof.
+- **Colour:** all colours are bound to tokens. There is one accent per asset (lime box/tag, or mint), plus blue category tags and the small node colours.
+- **One-pager OP-01:** keeps its single `Button` ("GET STARTED →") next to the spelled-out URL. One-pagers are allowed one CTA.
+
+| | | |
+|---|---|---|
+| ![EV-04 speaker card](img/08-applications/ev04-speaker.jpg) | ![EV-05 countdown](img/08-applications/ev05-countdown.jpg) | ![EV-06 story](img/08-applications/ev06-story-cfp.jpg) |
+| ![SO-01 grid-led](img/08-applications/so01-grid.jpg) | ![SO-03 type-led story](img/08-applications/so03-type-story.jpg) | ![SO-06 webinar](img/08-applications/so06-webinar.jpg) |
+
+![EV-07 agenda](img/08-applications/ev07-agenda.jpg)
+
+The recipe catalog was regenerated: `extract-recipes.figma.js` was run through `use_figma`, then `build-catalog.mjs`.
+- `skills/temporal-asset/catalog/recipes.json` lists a button only for OP-01.
+- `brand-hub/src/data/recipes.json` was regenerated from it, with the same fields and order.
+- The library-page inputs for the build came from the existing `components.json`, so `components.json` and `formats.json` are unchanged.
 
 ## One-pagers (Deck collateral 5:46577)
 - Light page (`bg/surface`) with a holographic cover band, a blue mono eyebrow, a Light H3, 2 body columns and ink icon squares.
@@ -42,7 +74,7 @@ All 20 asset frames kept their IDs. Their contents were rebuilt from the shared 
 Deleted in this iteration: `Texture/Starfield`, `Texture/Holo light` and `Card/Speaker`. The speaker headshots are now plain image rectangles; this is a candidate for a shared `Card/Speaker` on page 06.
 
 ## WCAG (core.js, AA)
-535 pass, 0 fail, 0 check.
+After iteration 4: 534 pass, 0 fail, 0 check (iteration 3: 535 pass).
 - The audit can't see image layers inside instances, so I also checked text over the glows and photos visually.
 - Grey labels over the warm glow were moved or switched to `text/primary` where they got close.
 
