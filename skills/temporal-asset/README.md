@@ -78,17 +78,19 @@ because Aeonik is not available to Claude's Figma access.
 1. Parses format, message, lead device (grid / collage / type / stat / quote / photo / perspective), mode and accent.
    Asks only if the format or the message is missing.
 2. Picks the closest recipes from page 08 (`catalog/recipes.json`) and plans 3 variants with different lead devices.
-3. Builds them in one `use_figma` call with `scripts/kit.figma.js` (token-bound fills, text styles, instances by id).
+3. Builds them in one `use_figma` call with `scripts/kit.figma.js`: the Deck look by default (starfield or holographic light,
+   corner glow, node field or perspective floor, one orbit, one highlighted word, grain on top), all from library instances,
+   token-bound fills and text styles.
 4. Screenshots each variant and fixes clipping/overlap; runs the WCAG AA audit (`core.js`) plus a token lint
-   (`scripts/lint.figma.js`: unbound paints, unstyled text) and fixes every fail.
+   (`scripts/lint.figma.js`: unbound paints, unstyled text, grain on top, no noise effect) and fixes every fail.
 5. Reports links, recipes and components used, audit counts, placeholders to confirm, and the Font Swap reminder.
 
 ## Files
 | Path | What |
 |---|---|
 | `SKILL.md` | The workflow Claude follows |
-| `catalog/components.json` | 107 components/sets from pages 02, 03, 05, 06, 07: name, key, node id, page, description, variant and text properties |
-| `catalog/recipes.json` | The 20 `Card/Recipe` recipes from page 08 with the example asset node next to each |
+| `catalog/components.json` | 123 components/sets from pages 02, 03, 05, 06, 07 (incl. the Deck kit: `Atmosphere/*`, `Mark/*`, `Pixel blocks/*`, `Texture/Grain`, `Grid/Node field`): name, key, node id, page, description, variant and text properties |
+| `catalog/recipes.json` | The 20 `Card/Recipe` recipes from page 08 (rewritten for the Deck look) with the example asset node next to each |
 | `catalog/formats.json` | All formats and sizes from the build brief, margins, safe zones, matching recipes |
 | `references/` | Component quick reference, layout recipes per lead device, gotchas, comment mode |
 | `scripts/kit.figma.js` | Build helpers pasted into each Figma call |
@@ -110,13 +112,17 @@ which does, or do by hand:
 
 Formats live in the `FORMATS` table inside `build-catalog.mjs`.
 
-## Test runs (2026-11-27)
-Three requests built on `10 · Generated`, all 0 fails:
+## Test runs
+**2026-11-27, Deck look (current library).** LinkedIn 1200×627, webinar "Durable Execution 101", section `68:2494`
+([open](https://www.figma.com/design/GnCOLptVmEvva3lS6BU3rT/Temporal-Design-System?node-id=68-2494)):
 
-| Request | Section | Variants | AA audit |
+| Variant | Build | AA | Lint |
 |---|---|---|---|
-| LinkedIn 1200×627, webinar "Durable Execution 101" | `22:94` | A Perspective-led Dark · B Grid-led Light · C Type-led Lime | 15 pass / 0 fail / 0 check |
-| Event social 1080×1350, "Replay 2027 call for papers" | `24:970` | A Collage-led Dark · B Portal grid-led Dark · C Stat-led countdown Yellow | 20 / 0 / 0 |
-| Blog header 1600×900, "How we cut retry code by 80%" | `27:1024` | A Type + code-led Dark · B Stat-led Dark · C Isometric grid-led Light | 15 / 0 / 0 |
+| A · Perspective-led · Dark | Starfield, Glow cool, Horizon floor, Orbit arc, Asteroid, Tag Blue, H1 with lime box `[101]`, Pixel blocks/Timeline, Grain | 5 / 0 / 0 | clean |
+| B · Grid-led · Dark | Starfield, Glow warm (corner), Node field, Orbit arc, Shooting star, Display/L with mint `Durable`, Edge stack, Grain | 5 / 0 / 0 | clean |
+| C · Holographic agenda · Light | Holographic light, Glow cool, Node field, H1 with lime box, agenda panel with `Mark/Node` rows, Corner light, Grain Light | 9 / 0 / 0 | clean |
 
-Token lint: 0 unbound paints, 0 text without a style across all 9 variants.
+Lint = 0 raw paints, 0 unstyled text, `Texture/Grain` on top, no noise effect style.
+
+**Earlier runs (pre-restyle library, kept for comparison):** sections `22:94` (LinkedIn), `24:970` (Replay 2027 CFP
+social), `27:1024` (blog header), 50 text layers, 0 fails. They use the old flat look and no grain.

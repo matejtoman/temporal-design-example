@@ -4,20 +4,44 @@ All ids are local to file `GnCOLptVmEvva3lS6BU3rT`; use them with `k.inst(parent
 Text property keys are the full keys (`Label#12:0`). Full list with descriptions: `catalog/components.json`.
 Regenerate if ids stop resolving (see README).
 
+## Deck look kit (default for every asset, see `docs/style-dna.md`)
+Use these before anything else; the kit helpers in brackets place them with the right defaults.
+| Component | id | Use |
+|---|---|---|
+| Atmosphere/Starfield | `39:2639` | Dark base image. W × max(1.35H, 0.5625W), **rotated 180°** at (W, H) so the photo's planet sits top-right [`k.atmosphere`]. The photo has its own moon: don't add `Atmosphere/Planet` near the right edge too |
+| Atmosphere/Holographic light | `39:2670` | Light base (Light mode locked), scaled to cover [`k.atmosphere` on a Light variant] |
+| Atmosphere/Glow cool | `39:2648` | Image glow, top-right, partly off-canvas, ~60% [`k.glow(v,'cool')`] |
+| Atmosphere/Glow warm | `39:2643` | Gradient glow, bottom-left corner, ≤ 0.5× the long side, ~75%; never behind body copy [`k.glow(v,'warm')`] |
+| Atmosphere/Asteroid | `39:2653` | Engraved hero object (Lighten), cropped off a top edge/corner. Dark only |
+| Atmosphere/Planet | `39:2658` | Moon with pink rim, cropped at an edge, one per layout. Dark only |
+| Atmosphere/Shooting star | `39:2663` | Once, small, across empty sky |
+| Grid/Node field | `39:3206` | **Default structure**: grid on its right 60%, nodes, crosshairs, marker. Scale to cover, right-aligned [`k.nodeField`] |
+| Grid/Horizon plane (floor crop) | `12:4672` | Perspective floor for webinars/events/product news [`k.floor(v, top)`] |
+| Mark/Orbit arc | `39:2676` | Exactly one per layout, wider than the frame [`k.orbit`] |
+| Mark/Crosshair · Mark/Marker | `39:2681` · `39:2687` | White `+` on grid corners (2–3); square on the orbit (1) |
+| Mark/Node | `39:2696` | Color: Teal, Yellow, Pink, Orange. 7×7; list markers, scattered nodes |
+| Pixel blocks/Stepped bars · Edge stack · Timeline · Corner light | `40:2633` `40:2644` `40:2656` `40:2671` | One per layout, at an edge or beside imagery, never behind text. Corner light = Light layouts. Edge stack: resize to (40, H − 80) |
+| Texture/Grain | `50:2297` | Mode: Dark, Light. **Top layer, full frame, on every asset** [`k.grain`, call last]. Never the old `Texture/Noise` effect style |
+
+Headline highlight: `k.headline(v, style, ['Temporal 101', 'in [Go]'])` → lime box (`color/accent/primary` + `text/on-light`);
+`'*Never* lose a'` → mint word (`color/accent/highlight`, mint on dark / blue on light). One highlight per asset.
+
 ## Brand + UI (page 06)
 | Component | id | Variants | Text / props |
 |---|---|---|---|
 | Logo/Temporal | `16:3252` | Type: Full, Mark only · Color: On dark, On light, Accent, Auto | — Use `Auto` on canvas grounds (flips with mode); `On light` on lime/yellow/pink/sage fields; `On dark` on blue/violet/photos. Min Full width 96 |
-| Button | `12:1640` | Style: Primary, Secondary, Ghost, Link · Size: M, L | `Label#12:0`, bool `Show icon#12:9`. One Primary per variant. On a lime field use Secondary (Primary is lime too) |
-| Tag | `12:1664` | Color: Lime, Blue, Violet, Yellow, Orange, Pink, Lilac, Sage, Outline | `Label#12:27` (uppercase mono). Good for dates/meta: "Live webinar · Dec 10 · 9 AM PT" |
+| Button | `12:1640` | Style: Primary, Secondary, Ghost, Link · Size: M, L | `Label#12:0`, bool `Show icon#12:9`. Deck style: sharp, mono uppercase. Use Primary L with `Show icon` false and the arrow in the label (`'Save your seat →'`). One Primary per variant |
+| Tag | `12:1664` | Color: Lime, Blue, Violet, Yellow, Orange, Pink, Lilac, Sage, Outline | `Label#12:27`, bool `Show marker#56:0`. Square with ■ marker. Blue = category (Webinar, Event, Engineering), Lime = date/CTA-adjacent; others sparingly |
 | Eyebrow | `12:1677` | Tone: Accent, Muted · Size: L, S | `Label#12:37`, bool `Show marker#12:42` |
 | Card | `12:2347` | Type: Feature, Blog, Event, Resource | `Title#12:73`, `Description#12:78` (fixed 400 wide) |
-| Stat block | `12:2365` | Style: Line, Filled | `Number#12:83` (≤6 chars), `Label#12:86`. **Nested Eyebrow says "Reliability"**: `k.nested(inst, 'Eyebrow', { Label: '…' })` |
+| Stat block | `12:2365` | Style: Line, Filled | `Number#12:83` (≤6 chars), `Label#12:86`. Line = grid/line rule + teal node; Filled = #1E1E1E panel. **Nested Eyebrow says "Reliability"**: `k.nested(inst, 'Eyebrow', { Label: '…' })` |
 | Quote | `12:2382` | Layout: Large, Card | `Quote#12:89`, `Name#12:92`, `Role#12:95` (defaults are placeholders) |
 | Logo wall | `12:2924` | Layout: Row, Grid | Fictional placeholder logos: never in a real asset without approval |
 | Icon/Arrow right · up right · Plus · Play · Download | `12:1592` `12:1594` `12:1596` `12:1598` `12:1600` | — | — |
 
-## Graphic elements (page 05)
+## Graphic elements (page 05): older flat set
+The pattern fills, flat planets, Glow orb and Ring stack predate the Deck restyle. Prefer the Deck kit above;
+use these only for illustrated or Light-only layouts, or as small accents.
 | Component | id | Notes |
 |---|---|---|
 | Pattern/Star field Fill | `16:3857` | Size: 1440×810, 1080×1080, 1920×1080. Full-bleed background; crop by frame, never scale up |
@@ -37,16 +61,16 @@ Regenerate if ids stop resolving (see README).
 | Shape/Wireframe sphere | `12:2603` | Technical hero |
 | Frame/HUD | `12:4774` | `Top label#12:113`, `Readout#12:114`; around a hero visual or stat |
 | Frame/Corner brackets | `12:4755` | Frame an image/stat/quote; resizable |
-| Frame/Label tag | `12:4790` | Style: Outline, Solid, Ghost · `Label#12:115` |
+| Frame/Label tag | `12:4790` | Style: Outline, Solid, Ghost, Blue · `Label#12:115` |
 | Frame/Data callout | `12:4797` | `Label#12:119`, `Value#12:120` |
 | Divider/Line | `12:4811` | 1px rule (resize width) |
 | Divider/Label | `12:4883` | `Label#12:121` |
 | Icon/Rocket · Retry · Workflow · Clock · Infinity · Signal | `12:4920` `12:4959` `12:4969` `12:4952` `12:4984` `12:4977` | 24px line icons |
 
-## Grids (page 02) — all 1440×810, transparent, resize with `scale`
+## Grids (page 02) — all 1440×810, transparent, resize with `rescale`. Restyled: hairline `grid/line`, node colours, pink `color/orbit` arcs, no lime. `Grid/Node field` (above) is the default
 | Component | id | Best for |
 |---|---|---|
-| Grid/Horizon plane | `12:4672` | Launch, webinar, "the future"; horizon ≈ 44% of its height; text in the sky. Dark |
+| Grid/Horizon plane | `12:4672` | Launch, webinar, "the future"; use as a floor crop (`k.floor`), horizon ≈ 45% of the instance height |
 | Grid/Wormhole tunnel | `12:4728` | Events / conferences; headline centered in the portal. Dark |
 | Grid/Time rings | `12:4711` | Durability, uptime, countdowns; works on accent fields |
 | Grid/Isometric depth | `12:4720` | How-it-works, engineering; best in Light |
@@ -76,7 +100,7 @@ variants Theme Dark/Light × Graphic On/Off × Viewport Desktop/Mobile (+ CTA Pa
 Use them for web-page requests (1440 wide), not for social.
 
 ## Not in the libraries yet (build with tokens, note it in the report)
-- Code window: `k.stack` frame on `color/bg/deep`, `color/border/default` stroke, `radius/md`, title bar on
-  `color/bg/surface` with 3 dots (`accent/orange`, `accent/yellow`, `accent/primary`), snippet in `Mono/Code`.
-- Speaker card / headshot frame, agenda row, countdown day grid, QR placeholder (page 08 has local versions, not library).
+- Code window: `k.stack` frame on `color/bg/surface`, `color/grid/line` stroke (hairline), no radius, title bar with
+  3 `Mark/Node` dots (Orange, Yellow, Teal), snippet in `Mono/Code` (page 08's local `Element/Code window` 12:2514 is the model).
+- Speaker card / headshot frame (page 08 uses a plain image rectangle with a 1px `grid/line` border; `Card/Speaker` was deleted), agenda row, countdown day grid, QR placeholder.
 - Layout grids (`Layout/*`) live on page 04 (`12:2054`…`12:2108`) and are not instanced in assets.

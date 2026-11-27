@@ -1,14 +1,19 @@
 // Temporal asset kit: helpers pasted at the top of every build `use_figma` call.
 // Everything resolves to library tokens: variables (Color, Spacing & Radius), local text
-// styles and local components. No raw hex, no new styles. Keep this file under ~8 KB.
+// styles and local components. No raw hex, no new styles, no Texture/Noise effect style.
 //
-//   const k = await kit();                     // loads variables, text styles, fonts
-//   const page = await k.generatedPage();      // finds/creates "10 · Generated" and switches to it
-//   const sec  = k.section('2026-11-27 · LinkedIn 1200×627 · Durable Execution 101', 1200, 627);
-//   const v    = k.variant(sec, 'A · Grid-led', 1200, 627, 0, 'Dark');
-//   k.fill(v, 'color/bg/canvas');
-//   const t = await k.text(v, 'Display/L', 'Durable Execution 101', { color: 'color/text/primary', width: 700, x: 64, y: 160 });
-//   const btn = await k.inst(v, '12:1640', { variant: { Style: 'Primary', Size: 'L' }, text: { 'Label#12:0': 'Save your seat' }, x: 64, y: 480 });
+// Default Deck build (docs/style-dna.md), bottom → top:
+//   const k = await kit(); await k.generatedPage();
+//   const sec = k.section('2026-11-27 · LinkedIn 1200×627 · Durable Execution 101', 1200, 627);
+//   const v   = k.variant(sec, 'A · Grid-led · Dark', 1200, 627, 0, 'Dark');   // canvas (night) fill
+//   await k.atmosphere(v);                       // Dark: Starfield (rot 180) · Light: Holographic light
+//   await k.glow(v, 'cool', { x: 760, y: -300 }); // one corner glow, partly off-canvas
+//   await k.nodeField(v);                         // Grid/Node field, right 60%   (or k.floor(v, top))
+//   await k.orbit(v, { y: 360 });                 // exactly one Mark/Orbit arc
+//   const h = await k.headline(v, 'Headline/H1', ['Durable Execution', '[101]'], { x: 64, y: 180 });
+//   ... tags, body, button, logo, Pixel blocks/* ...
+//   await k.grain(v);                             // Texture/Grain LAST, full frame, mode follows the variant
+// Headline markup: [word] = lime box (accent/primary + text/on-light), *word* = mint (color/accent/highlight).
 
 async function kit() {
   const cols = await figma.variables.getLocalVariableCollectionsAsync();
@@ -24,6 +29,7 @@ async function kit() {
   async function font(fn) { const k = fn.family + '/' + fn.style; if (!loaded.has(k)) { await figma.loadFontAsync(fn); loaded.add(k); } }
   const need = (name, map, kind) => { if (!map[name]) throw new Error('Unknown ' + kind + ': ' + name); return map[name]; };
   const modeId = m => colorCol.modes.find(x => x.name === m).modeId;
+  const modes = new Map(); // variant frame id → 'Dark' | 'Light'
 
   function paint(node, name) {
     const v = need(name, V, 'variable');
@@ -54,7 +60,8 @@ async function kit() {
       const f = figma.createFrame(); f.name = name; f.resize(w, h); f.clipsContent = true;
       section.appendChild(f); f.x = gap + index * (w + gap); f.y = gap + 40;
       f.setExplicitVariableModeForCollection(colorCol, modeId(mode));
-      f.fills = [paint(f, 'color/bg/canvas')];
+      f.fills = [paint(f, mode === 'Light' ? 'color/bg/deep' : 'color/bg/canvas')];
+      modes.set(f.id, mode);
       return f;
     },
     mode(node, mode) { node.setExplicitVariableModeForCollection(colorCol, modeId(mode)); },
@@ -132,6 +139,82 @@ async function kit() {
       const set = {};
       for (const [p, v] of Object.entries(props)) { const key = Object.keys(n.componentProperties).find(k => k.split('#')[0] === p); if (!key) throw new Error(name + ' has no prop ' + p); set[key] = v; }
       n.setProperties(set); return n;
+    },
+    // ---------- Deck look (style-dna.md) ----------
+    // Dark: Atmosphere/Starfield rotated 180° (photo planet ends top-right), W × max(1.35H, 0.5625W).
+    // Light: Atmosphere/Holographic light scaled to cover, centered.
+    async atmosphere(v) {
+      const W = v.width, H = v.height;
+      if (modes.get(v.id) === 'Light') {
+        const i = await k.inst(v, '39:2670', { name: 'Atmosphere/Holographic light' });
+        i.rescale(Math.max(W / i.width, H / i.height)); i.x = (W - i.width) / 2; i.y = (H - i.height) / 2; return i;
+      }
+      const i = await k.inst(v, '39:2639', { name: 'Atmosphere/Starfield' });
+      i.resize(W, Math.max(1.35 * H, 0.5625 * W)); i.rotation = 180; i.x = W; i.y = H; return i;
+    },
+    // kind 'cool' (image, top-right, 0.72×, 60%) or 'warm' (gradient, bottom-left corner, 0.5×, 75%). size = width.
+    // Keep glows in corners and off the copy: a warm glow behind body text reads as a stain.
+    async glow(v, kind = 'cool', { x, y, size, opacity } = {}) {
+      const W = v.width, H = v.height; size = size || Math.round(Math.max(W, H) * (kind === 'warm' ? 0.5 : 0.72));
+      const i = await k.inst(v, kind === 'warm' ? '39:2643' : '39:2648', { name: 'Atmosphere/Glow ' + kind });
+      i.rescale(size / i.width);
+      i.x = x !== undefined ? x : (kind === 'warm' ? -size * 0.55 : W - size * 0.55);
+      i.y = y !== undefined ? y : (kind === 'warm' ? H - size * 0.4 : -size * 0.5);
+      i.opacity = opacity !== undefined ? opacity : (kind === 'warm' ? 0.75 : 0.6); return i;
+    },
+    // Grid/Node field: grid on its right 60%. Scales to cover the frame, right/bottom aligned.
+    async nodeField(v, { scale, x, y, flip = false } = {}) {
+      const W = v.width, H = v.height;
+      const i = await k.inst(v, '39:3206', { name: 'Grid/Node field' });
+      i.rescale(scale || Math.max(W / 1440, H / 810));
+      i.x = x !== undefined ? x : W - i.width; i.y = y !== undefined ? y : H - i.height;
+      if (flip) { i.rotation = 0; i.relativeTransform = [[-1, 0, i.x + i.width], [0, 1, i.y]]; }
+      return i;
+    },
+    // Perspective floor: Grid/Horizon plane in a clip frame from y=top down; horizon sits on `top`.
+    async floor(v, top) {
+      const W = v.width, H = v.height;
+      const clip = figma.createFrame(); clip.name = 'Grid/Horizon plane · floor crop'; clip.fills = []; clip.clipsContent = true;
+      v.appendChild(clip); clip.resize(W, H - top); clip.x = 0; clip.y = top;
+      const i = await k.inst(clip, '12:4672', { name: 'Grid/Horizon plane' });
+      i.rescale(1.9 * W / i.width); i.x = -(i.width - W) / 2; i.y = -0.452 * i.height; return clip;
+    },
+    // Exactly one Mark/Orbit arc, wider than the frame. y = where the arc's top crosses.
+    async orbit(v, { x, y, width } = {}) {
+      const W = v.width, H = v.height; width = width || 1.45 * W;
+      const i = await k.inst(v, '39:2676', { name: 'Mark/Orbit arc' });
+      i.resize(width, width / 4); i.x = x !== undefined ? x : -(width - W) / 2; i.y = y !== undefined ? y : H * 0.45; return i;
+    },
+    // Texture/Grain as the TOP layer, full frame. Call last.
+    async grain(v) {
+      const i = await k.inst(v, '50:2297', { variant: { Mode: modes.get(v.id) === 'Light' ? 'Light' : 'Dark' }, name: 'Texture/Grain' });
+      i.resize(v.width, v.height); i.x = 0; i.y = 0; return i;
+    },
+    // Headline as auto-layout lines. lines: ['Never lose a', 'workflow *again.*'] or ['Temporal 101', 'in [Go]'].
+    // [word] → lime box (keep trailing punctuation inside the brackets), *word* → mint text.
+    async headline(parent, style, lines, { color = 'color/text/primary', x, y, name = 'Headline' } = {}) {
+      const st = need(style, S, 'text style'); const fs = st.fontSize;
+      const gapTok = fs >= 90 ? 'spacing/lg' : fs >= 64 ? 'spacing/md' : fs >= 40 ? 'spacing/sm' : 'spacing/xs';
+      const box = k.stack(parent, 'VERTICAL', null, { name }); if (x !== undefined) box.x = x; if (y !== undefined) box.y = y;
+      for (const line of lines) {
+        const row = k.stack(box, 'HORIZONTAL', gapTok, { name: 'Line' }); row.counterAxisAlignItems = 'CENTER';
+        const parts = line.split(/(\[[^\]]+\])/).filter(Boolean);
+        for (const part of parts) {
+          if (part.startsWith('[')) {
+            const hb = k.stack(row, 'HORIZONTAL', null, { name: 'Highlight box' });
+            k.bind(hb, 'paddingLeft', fs >= 64 ? 'spacing/sm' : 'spacing/xs'); k.bind(hb, 'paddingRight', fs >= 64 ? 'spacing/sm' : 'spacing/xs');
+            k.fill(hb, 'color/accent/primary');
+            await k.text(hb, style, part.slice(1, -1), { color: 'color/text/on-light' });
+          } else {
+            const plain = part.trim(); if (!plain) continue;
+            const t = await k.text(row, style, plain.replace(/\*/g, ''), { color });
+            let off = 0; const re = /\*([^*]+)\*/g; let m; const clean = plain.replace(/\*/g, '');
+            while ((m = re.exec(plain))) { const start = m.index - off; k.rangeColor(t, start, start + m[1].length, 'color/accent/highlight'); off += 2; }
+            t.name = clean.slice(0, 30);
+          }
+        }
+      }
+      return box;
     },
     // Set characters on a text layer inside an instance that has no text property.
     async setText(textNode, chars) {
