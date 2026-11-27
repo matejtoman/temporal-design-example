@@ -61,12 +61,12 @@ export default function StyleDnaPage() {
 
       <Section title="Reference builds" eyebrow="From Figma">
         <Callout>Source: <code>docs/style-dna.md</code> in the repo, measured from the Deck (Figma page 01, frame 5:503).</Callout>
-        <FigmaFigure src="/figma/linkedin-cover-test.jpg" alt="LinkedIn cover style test built to match the Deck: near-black, starfield, node grid, orbit, highlighted word" caption="LinkedIn cover 1584×396 · style test (Deck-faithful)" node="33:2452" />
+        <FigmaFigure src="/figma/linkedin-cover-test.webp" alt="LinkedIn cover style test built to match the Deck: near-black, starfield, node grid, orbit, highlighted word" caption="LinkedIn cover 1584×396 · style test (Deck-faithful)" node="33:2452" />
         <div className="grid grid-2">
-          <FigmaFigure src="/figma/gfx-usage-dark.jpg" alt="Dark usage composition in the Deck cover style" caption="Usage · Dark (Deck cover)" node="12:5738" />
-          <FigmaFigure src="/figma/gfx-usage-light.jpg" alt="Light usage composition with holographic light" caption="Usage · Light (Deck social)" node="12:5839" />
+          <FigmaFigure src="/figma/gfx-usage-dark.webp" alt="Dark usage composition in the Deck cover style" caption="Usage · Dark (Deck cover)" node="12:5738" />
+          <FigmaFigure src="/figma/gfx-usage-light.webp" alt="Light usage composition with holographic light" caption="Usage · Light (Deck social)" node="12:5839" />
         </div>
-        <FigmaFigure src="/figma/grid-node-field.jpg" alt="Grid/Node field: thin grid on the right with scattered colored nodes and crosshairs" caption="Grid/Node field: the default grid" node="39:3206" />
+        <FigmaFigure src="/figma/grid-node-field.webp" alt="Grid/Node field: thin grid on the right with scattered colored nodes and crosshairs" caption="Grid/Node field: the default grid" node="39:3206" />
       </Section>
     </>
   );

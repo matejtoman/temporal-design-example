@@ -3,12 +3,12 @@ import { PageHeader, Section, FigmaFigure, Rules, Callout } from "@/components/u
 export const metadata = { title: "Components" };
 
 const ITEMS = [
-  ["/figma/comp-buttons.jpg", "Buttons: Primary, Secondary, Ghost, Link in M and L", "Button · Primary / Secondary / Ghost / Link × M / L", "12:1603", "Primary (lime) once per view, for the main action. Secondary for the rest."],
-  ["/figma/comp-tags.jpg", "Tags in 8 accent colors plus outline, and eyebrows", "Tag (8 accents + Outline) · Eyebrow", "12:1641", "Tags label a category or ticket type. Eyebrows sit above every headline."],
-  ["/figma/comp-cards.jpg", "Feature, blog, event and resource cards", "Card · Feature / Blog / Event / Resource", "12:2280", "Sharp corners. One accent marker per card."],
-  ["/figma/comp-stats-quotes.jpg", "Stat blocks and quotes", "Stat block · Quote · Large / Card", "12:2348", "Stats and quotes are placeholders until real, approved numbers exist."],
-  ["/figma/comp-nav-footer.jpg", "Navigation bar and footer parts", "Nav bar · Footer pieces", "12:2925", "Nav and footer use the Auto logo color."],
-  ["/figma/comp-light-preview.jpg", "The same components in Light mode", "Light mode preview", "12:4249", "Every component works in Dark and Light."],
+  ["/figma/comp-buttons.webp", "Buttons: Primary, Secondary, Ghost, Link in M and L", "Button · Primary / Secondary / Ghost / Link × M / L", "12:1603", "Primary (lime) once per view, for the main action. Secondary for the rest."],
+  ["/figma/comp-tags.webp", "Tags in 8 accent colors plus outline, and eyebrows", "Tag (8 accents + Outline) · Eyebrow", "12:1641", "Tags label a category or ticket type. Eyebrows sit above every headline."],
+  ["/figma/comp-cards.webp", "Feature, blog, event and resource cards", "Card · Feature / Blog / Event / Resource", "12:2280", "Sharp corners. One accent marker per card."],
+  ["/figma/comp-stats-quotes.webp", "Stat blocks and quotes", "Stat block · Quote · Large / Card", "12:2348", "Stats and quotes are placeholders until real, approved numbers exist."],
+  ["/figma/comp-nav-footer.webp", "Navigation bar and footer parts", "Nav bar · Footer pieces", "12:2925", "Nav and footer use the Auto logo color."],
+  ["/figma/comp-light-preview.webp", "The same components in Light mode", "Light mode preview", "12:4249", "Every component works in Dark and Light."],
 ];
 
 export default function ComponentsPage() {

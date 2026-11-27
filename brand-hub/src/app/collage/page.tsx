@@ -3,11 +3,11 @@ import { PageHeader, Section, FigmaFigure, Rules, Callout } from "@/components/u
 export const metadata = { title: "Collage" };
 
 const COMPS = [
-  ["/figma/collage-c01-event.jpg", "Event key visual 1920×1080, blue accent", "C01 Event key visual", "12:9066"],
-  ["/figma/collage-c03-hero.jpg", "Web hero 1440×810, lime accent", "C03 Web hero", "12:9794"],
-  ["/figma/collage-c04-blog.jpg", "Blog header 1600×900, orange accent", "C04 Blog header", "12:11025"],
-  ["/figma/collage-c02-social.jpg", "Social post 1080×1350 in Light mode, pink accent", "C02 Social post (Light)", "12:9727"],
-  ["/figma/collage-c05-poster.jpg", "Event poster 1200×1800, lilac accent", "C05 Event poster", "12:11099"],
+  ["/figma/collage-c01-event.webp", "Event key visual 1920×1080, blue accent", "C01 Event key visual", "74:2684"],
+  ["/figma/collage-c03-hero.webp", "Web hero 1440×810, lime accent", "C03 Web hero", "74:2758"],
+  ["/figma/collage-c04-blog.webp", "Blog header 1600×900, orange accent", "C04 Blog header", "74:6212"],
+  ["/figma/collage-c02-social.webp", "Social post 1080×1350 in Light mode, pink accent", "C02 Social post (Light)", "74:6155"],
+  ["/figma/collage-c05-poster.webp", "Event poster 1200×1800, lilac accent", "C05 Event poster", "74:6277"],
 ];
 
 export default function CollagePage() {
@@ -18,7 +18,7 @@ export default function CollagePage() {
       </PageHeader>
 
       <Section title="The recipe" eyebrow="8 rules">
-        <FigmaFigure src="/figma/collage-analysis.jpg" alt="Replay analysis: what we take, what we change, and the 8-rule collage recipe" caption="Collage / 01 Replay analysis + recipe" node="12:1682" />
+        <FigmaFigure src="/figma/collage-analysis.webp" alt="Replay analysis: what we take, what we change, and the 8-rule collage recipe" caption="Collage / 01 Replay analysis + recipe" node="12:1682" />
         <Rules kind="do" items={[
           "One hero cutout, big. Two or three small supporting pieces, no more.",
           "Treat every photo the same way in one piece: Mono, Duotone (one accent) or Halftone.",
@@ -42,7 +42,7 @@ export default function CollagePage() {
 
       <Section title="The kit" eyebrow="61 components">
         <p><code>Collage/Cutout</code> (6 shapes × Mono, Duotone, Halftone), <code>Collage/Treatment</code>, <code>Label</code>, <code>Tape</code>, <code>Ticket</code>, <code>Stamp</code>, <code>Paper note</code>, <code>Block</code>, <code>Pixel steps</code>, <code>Orbit</code>, <code>Node grid</code>.</p>
-        <FigmaFigure tall src="/figma/collage-kit.jpg" alt="The collage kit: cutouts, treatments, labels, tape, tickets, stamps" caption="Collage / 03 Kit (scroll)" node="12:5428" />
+        <FigmaFigure tall src="/figma/collage-kit.webp" alt="The collage kit: cutouts, treatments, labels, tape, tickets, stamps" caption="Collage / 03 Kit (scroll)" node="12:5428" />
       </Section>
     </>
   );

@@ -23,7 +23,7 @@ npm run lint:tokens  # fails on raw hex / rgb() / hsl() outside tokens/
 | Logo | `src/data/logo.ts`: paths exported from Figma `Logo/Temporal` (16:3252) with `exportAsync({format:'SVG_STRING'})`. Fills are applied from tokens at render time. |
 | Templates | `src/data/recipes.json`: the 20 `Card/Recipe` instances on Figma page 08 (text properties). |
 | Rules index | `src/data/rules.ts`: Figma page 04 › 08 Rules index. |
-| Images | `public/figma/`: screenshots of key frames from the Figma file (`get_screenshot`), saved as JPEG (quality 62, max 1200 px; templates 640 px) to keep the repo small. Re-export when the file changes. |
+| Images | `public/figma/`: screenshots of key Figma frames, served at 1x and 2x (retina) with `srcset`. Export each node as PNG at **2x the widest CSS width it's shown at** (full content width 1120 px → 2240 px, half-width grid cell → 1400 px, template thumbnails → 960 px on the longest edge), with `download_assets` (`defaultScale`) or `exportAsync({format:'PNG'})`. Then run `node scripts/figma-images.mjs <masters-dir>`: it writes `name.webp` (1x) and `name@2x.webp` (2x) as WebP (q90 for text-heavy specimens, q82 for compositions, content blocks and imagery with starfield or grain; templates q85) and `src/data/figma-images.json` (1x sizes, used for `width`/`height`). The node list lives in that script. Keep `public/figma` under about 20 MB. Re-export when the file changes. |
 | Brand Agent formats | `src/data/formats.ts` mirrors `skills/temporal-asset/catalog/formats.json`. |
 
 ## Fonts
