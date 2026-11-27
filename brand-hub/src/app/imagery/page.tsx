@@ -22,7 +22,7 @@ export default function ImageryPage() {
         <Rules kind="dont" items={["No stock photos of people pointing at screens.", "No glossy 3D astronauts or neon sci-fi cities.", "Don't use Replay's images in Temporal work."]} />
       </Section>
       <Section title="The full guide" eyebrow="From Figma">
-        <FigmaFigure tall src="/figma/imagery.jpg" alt="Imagery and illustration guide: materials, treatments, do and don't, recipes" caption="Foundations / 06 Imagery & illustration (scroll)" node="12:11190" />
+        <FigmaFigure tall src="/figma/imagery.webp" alt="Imagery and illustration guide: materials, treatments, do and don't, recipes" caption="Foundations / 06 Imagery & illustration (scroll)" node="74:6346" />
       </Section>
     </>
   );

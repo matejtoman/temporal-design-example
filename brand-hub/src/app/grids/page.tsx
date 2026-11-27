@@ -20,7 +20,7 @@ export default function GridsPage() {
 
       <Section title="Grid/Node field" eyebrow="The default">
         <p>The Deck cover grid: hairline lines with big cells on the right 60%, scattered teal, yellow, pink and orange nodes, white crosshairs and one white marker. Scale it uniformly and right-align it; text sits in the clear left side.</p>
-        <FigmaFigure src="/figma/grid-node-field.jpg" alt="Grid/Node field: thin grid on the right with scattered colored nodes" caption="Grid/Node field (page 02)" node="39:3206" />
+        <FigmaFigure src="/figma/grid-node-field.webp" alt="Grid/Node field: thin grid on the right with scattered colored nodes" caption="Grid/Node field (page 02)" node="39:3206" />
       </Section>
 
       <Section title="Layout grids" eyebrow="Margins and columns">
@@ -38,11 +38,11 @@ export default function GridsPage() {
       </Section>
 
       <Section title="Expressive grids" eyebrow="10 components">
-        <FigmaFigure src="/figma/grids-overview.jpg" alt="Overview of the ten expressive grid components" caption="Grid / 00 Overview (page 02)" node="12:11781" />
+        <FigmaFigure src="/figma/grids-overview.webp" alt="Overview of the ten expressive grid components" caption="Grid / 00 Overview (page 02)" node="12:11781" />
         <div className="grid grid-3">
           {GRIDS.map(([n, d]) => <div className="card" key={n}><h3>Grid/{n}</h3><p>{d}</p></div>)}
         </div>
-        <FigmaFigure src="/figma/grids-components.jpg" alt="The ten grid components at 1440×810" caption="Grid / 00 Components: the 10 masters" node="12:4652" />
+        <FigmaFigure src="/figma/grids-components.webp" alt="The ten grid components at 1440×810" caption="Grid / 00 Components: the 10 masters" node="12:4652" />
       </Section>
 
       <Section title="Rules">

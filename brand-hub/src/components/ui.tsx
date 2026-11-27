@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { figmaUrl } from "@/lib/figma";
-import { asset } from "@/lib/asset";
+import { figmaImage } from "@/lib/figma-image";
 
 export function PageHeader({ eyebrow, title, children }: { eyebrow: string; title: string; children?: ReactNode }) {
   return (
@@ -33,11 +33,12 @@ export function FigmaLink({ node, label = "Open in Figma" }: { node: string; lab
 export function FigmaFigure({
   src, alt, caption, node, tall,
 }: { src: string; alt: string; caption?: string; node: string; tall?: boolean }) {
+  const img = figmaImage(src);
   return (
     <figure className={`figma-figure ${tall ? "tall" : ""}`}>
-      <a href={asset(src)} target="_blank" rel="noreferrer" className="figma-img-wrap">
+      <a href={img.full} target="_blank" rel="noreferrer" className="figma-img-wrap">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={asset(src)} alt={alt} loading="lazy" />
+        <img src={img.src} srcSet={img.srcSet} width={img.width} height={img.height} alt={alt} loading="lazy" decoding="async" />
       </a>
       <figcaption>
         <span className="ts-body-s">{caption}</span>

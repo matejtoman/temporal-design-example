@@ -2,7 +2,7 @@
 import { useState } from "react";
 import recipes from "@/data/recipes.json";
 import { figmaUrl } from "@/lib/figma";
-import { asset } from "@/lib/asset";
+import { figmaImage } from "@/lib/figma-image";
 import { CopyButton } from "./CopyButton";
 
 type Recipe = (typeof recipes)[number];
@@ -26,11 +26,13 @@ export function TemplateGallery() {
         ))}
       </div>
       <div className="grid grid-3">
-        {list.map((r) => (
+        {list.map((r) => {
+          const img = figmaImage(`/figma/templates/${r.id}.webp`);
+          return (
           <article className="tpl-card" key={r.id}>
-            <a className="tpl-thumb" href={asset(`/figma/templates/${r.id}.jpg`)} target="_blank" rel="noreferrer">
+            <a className="tpl-thumb" href={img.full} target="_blank" rel="noreferrer">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={asset(`/figma/templates/${r.id}.jpg`)} alt={`Preview of ${r.title}`} loading="lazy" />
+              <img src={img.src} srcSet={img.srcSet} width={img.width} height={img.height} alt={`Preview of ${r.title}`} loading="lazy" decoding="async" />
             </a>
             <div className="tpl-body">
               <span className="ts-eyebrow-s muted">Recipe · {r.id}</span>
@@ -53,7 +55,8 @@ export function TemplateGallery() {
               </div>
             </div>
           </article>
-        ))}
+          );
+        })}
       </div>
     </div>
   );
