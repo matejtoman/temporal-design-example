@@ -12,7 +12,7 @@ Work that's agreed but not started. Newest decisions first. When you pick an ite
 - **Pantone and spot inks** for lime, mint, blue and violet, chosen with the printer (see [open-questions.md](open-questions.md)).
 
 ## Brand Hub
-- **Preview hosting on Vercel**, connected to the GitHub repo. Root directory is `brand-hub`; it's a static export, so the build output is `out/`. Every merge to `main` redeploys.
+- **Lock the Brand Hub preview** if it needs to stay private. It runs at https://temporal-brand-hub.vercel.app and is public on the Hobby plan; Vercel's password protection needs a paid plan.
 - **Brand Agent in Slack**, after the team has tested it on the web preview.
 
 ## Slides

@@ -3,6 +3,7 @@
 Temporal marketing and brand design system ("Cosmic Pop").
 
 - Figma: https://www.figma.com/design/GnCOLptVmEvva3lS6BU3rT/Temporal-Design-System
+- Brand Hub preview: https://temporal-brand-hub.vercel.app (Vercel, redeploys on every merge to `main`)
 - Start here: [`docs/style-dna.md`](docs/style-dna.md) (the look) and [`docs/dos-and-donts.md`](docs/dos-and-donts.md) (the rules)
 
 ## Getting started (new team member)

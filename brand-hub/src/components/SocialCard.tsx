@@ -36,10 +36,12 @@ type Fields = { eyebrow: string; headline: string; support: string; stat: string
 const mono: CSSProperties = { fontFamily: "'Space Mono', monospace", textTransform: "uppercase", letterSpacing: "0.1em" };
 const sans: CSSProperties = { fontFamily: "var(--font-sans), 'Inter', sans-serif" };
 
-function Pill({ children, dark }: { children: string; dark?: boolean }) {
+// Social images get no CTA button (docs/dos-and-donts.md › Channel rules): the click is the post itself.
+// The optional fact line (date · time · place · URL) renders as a small mono tag instead.
+function FactTag({ children, dark }: { children: string; dark?: boolean }) {
   return (
-    <span style={{ ...sans, display: "inline-block", padding: "18px 30px", borderRadius: 999, fontSize: 24, fontWeight: 500, lineHeight: 1, background: dark ? P.deep : P.lime, color: dark ? P.white : P.deep }}>
-      {children} →
+    <span style={{ ...mono, display: "inline-block", padding: "10px 16px", fontSize: 20, lineHeight: 1, background: dark ? P.deep : P.lime, color: dark ? P.white : P.deep }}>
+      {children}
     </span>
   );
 }
@@ -60,7 +62,7 @@ function GridCard({ f, w, h }: { f: Fields; w: number; h: number }) {
         <span style={{ fontSize: w === 1200 ? 72 : 96, fontWeight: 300, lineHeight: 1.02, letterSpacing: "-0.02em", maxWidth: w === 1200 ? 760 : 880 }}>
           <span style={{ color: P.lime }}>{first}</span> {rest.join(" ")}
         </span>
-        {f.cta && <div><Pill>{f.cta}</Pill></div>}
+        {f.cta && <div><FactTag>{f.cta}</FactTag></div>}
       </div>
     </div>
   );
@@ -102,7 +104,7 @@ function TypeCard({ f, w, h }: { f: Fields; w: number; h: number }) {
         <div style={{ height: 2, background: P.deep }} />
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 24 }}>
           <span style={{ fontSize: w === 1200 ? 24 : 30, lineHeight: 1.35, maxWidth: 640 }}>{f.support}</span>
-          {f.cta && <Pill dark>{f.cta}</Pill>}
+          {f.cta && <FactTag dark>{f.cta}</FactTag>}
         </div>
       </div>
       {/* pixel blocks */}
@@ -114,9 +116,9 @@ function TypeCard({ f, w, h }: { f: Fields; w: number; h: number }) {
 }
 
 const DEFAULTS: Record<TplId, Fields> = {
-  grid: { eyebrow: "Temporal Cloud", headline: "Reliable by design. Durable by default.", support: "", stat: "", cta: "Start free" },
+  grid: { eyebrow: "Temporal Cloud", headline: "Reliable by design. Durable by default.", support: "", stat: "", cta: "" },
   stat: { eyebrow: "Customer story · placeholder", headline: "fewer failed payments after moving checkout to Temporal", support: "Replace with an approved, sourced number.", stat: "92%", cta: "" },
-  type: { eyebrow: "Replay 2026", headline: "Code that never forgets", support: "The durable execution conference. Call for papers is open.", stat: "", cta: "Submit a talk" },
+  type: { eyebrow: "Replay 2026", headline: "Code that never forgets", support: "The durable execution conference. Call for papers is open.", stat: "", cta: "" },
 };
 
 export function SocialCard() {
@@ -167,7 +169,7 @@ export function SocialCard() {
         {show.stat && <label className="field"><span>Stat</span><input className="input" value={f.stat} maxLength={6} onChange={(e) => set("stat", e.target.value)} /></label>}
         {show.headline && <label className="field"><span>Headline {tpl === "grid" ? "(first word turns lime)" : tpl === "type" ? "(last word turns blue)" : ""}</span><textarea className="input" value={f.headline} maxLength={70} onChange={(e) => set("headline", e.target.value)} /></label>}
         {show.support && <label className="field"><span>Support line</span><input className="input" value={f.support} maxLength={90} onChange={(e) => set("support", e.target.value)} /></label>}
-        {show.cta && <label className="field"><span>Button (leave empty for none)</span><input className="input" value={f.cta} maxLength={22} onChange={(e) => set("cta", e.target.value)} /></label>}
+        {show.cta && <label className="field"><span>Fact line, optional (date · place · URL). No buttons on social: the CTA goes in the post copy.</span><input className="input" value={f.cta} maxLength={48} placeholder="e.g. Mar 12 · 10:00 PT · temporal.io/replay" onChange={(e) => set("cta", e.target.value)} /></label>}
         <div className="btn-row">
           <button className="btn btn-primary" onClick={exportPng} disabled={busy}>{busy ? "Exporting…" : "Download PNG"}</button>
           <button className="btn btn-secondary" onClick={() => setFields((s) => ({ ...s, [tpl]: DEFAULTS[tpl] }))}>Reset</button>
