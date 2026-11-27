@@ -13,7 +13,7 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
 ## Base
 - **Background is near-black, neutral, not blue**: `#141414` (`night/900`, token `color/bg/canvas`), panels `#1E1E1E`
   (`night/800`). `#1F203F` Deep Space is a palette color, not a background.
-- **Grain on everything**: a `Texture/Grain` instance (page 05, set `50:2297`) as the **top layer** of every asset, resized to the full frame. `Mode=Dark`: Deck dust image Screen 35% + grain tile Soft light 80% (specks on black, grain on colour). `Mode=Light`: fine monotone noise 0.6, black 10%. Don't use the Figma noise effect (`Texture/Noise`, now deprecated and empty): it looks digital, turns into a maze at larger sizes and disappears on white.
+- **Grain on the background, clean boxes**: a `Texture/Grain` instance (page 05, set `50:2297`) over the full frame, placed **under the content layer** (above the atmosphere). Cards, panels, inputs and any box that holds text stay clean, with no grain on them. Dark grain runs at about 70% of its original strength. On dark assets the page background directly around a content panel stays clean black. `Mode=Light`: fine monotone noise 0.6, black 10%. Don't use the Figma noise effect (`Texture/Noise`, deprecated and empty). (Decided 2026-11-28, Q30.)
 - **Atmosphere comes from imagery, not flat shapes**: a real starfield photo over the black, an engraved asteroid
   (blend `Lighten` so its black disappears), a planet/moon, a shooting star.
 - **Soft colour glows in corners**: the Deck's glow image (pink → orange → yellow, or teal), large and partly off-canvas,
@@ -24,14 +24,14 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
   Usually covers part of the canvas (one side), not everything.
 - **Grid nodes**: small squares (7×7 at 1600px wide) on intersections in **teal, yellow, pink, orange**
   (`color/node/*`), teal most often; not every intersection gets one.
-- **Orbit lines**: one thin pink arc (`color/orbit`, 1.2px) sweeping across the composition.
+- **Orbit lines**: a thin pink arc (`color/orbit`, 1.2px) sweeping across the composition. It's one graphic element among many, not a signature mark: use it when it helps, and at most one per asset.
 - **Marks**: white `+` crosshairs at grid corners, a small white square on an orbit.
 - **Pixel blocks**: stepped bars mostly in muted tones (`color/block/slate`, `violet`, `rose`) with one or two pops
   (orange, mint, lime, blue).
 - **Perspective floor**: converging thin lines for depth (events, webinars).
 
 ## Type
-- Headlines: big and **Light** (Inter Light now, Aeonik Light final), slight negative tracking, near-white `#F5F5F5`.
+- Headlines: big and **Light** (Inter Light now, Aeonik Light final), slight negative tracking, near-white `#F7FAFA` (`color/text/primary`).
 - **One highlighted word**: mint `#59FDA0` text (`color/accent/highlight`) or a lime box behind the word with ink text.
 - Labels: small uppercase mono (Space Mono), letter-spaced, grey `#BCBCBC` or on a lime/blue tag.
 - Supporting copy: grey `#BCBCBC`, regular, short.
@@ -60,4 +60,4 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
 
 ## Don't
 - Blue-black backgrounds, flat vector-only scenes, lime everywhere, thick or bright grid lines, every intersection filled,
-  missing grain, centred stock layouts with no grid/orbit/imagery.
+  missing grain, grain over text boxes, centred stock layouts with no grid/orbit/imagery.

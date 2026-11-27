@@ -22,7 +22,7 @@ export default function TemplatesPage() {
           <li><strong>Type:</strong> Inter Light headline with one highlighted word (mint, or a lime box). Grey mono labels.</li>
           <li><strong>UI pieces:</strong> lime Button, Blue or Lime Tag, Logo/Temporal.</li>
           <li><strong>Pixel blocks:</strong> one Pixel blocks/* instance.</li>
-          <li><strong>Grain:</strong> Texture/Grain on top, full size.</li>
+          <li><strong>Grain:</strong> Texture/Grain full size over the background, under the content; text boxes stay clean.</li>
         </ol>
       </Section>
 

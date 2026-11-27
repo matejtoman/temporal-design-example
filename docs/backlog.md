@@ -2,6 +2,9 @@
 
 Work that's agreed but not started. Newest decisions first. When you pick an item up, move it into a PR and delete it here when it merges.
 
+## Figma library
+- **Grid density option** (Q09): add a density variant (for example Sparse / Default / Dense) to the grid components on page 02. Tone and accent stay fixed.
+
 ## Print pipeline
 - **Upscale small images before print.** If a raster image (photo, starfield, asteroid, holographic, glow, grain) is too small for its print size (see the resolution rules in [print.md](print.md)), upscale it first with Magnific or Adobe (Photoshop Super Resolution, or Firefly upscale), then check it at 100% for artifacts before it goes into the print file. Ask the brand team for the original high-res sources first, because upscaling is the fallback.
 - **Print output through InDesign or Illustrator, user's choice.** The InDesign MCP works today. Add a flow that turns a Figma frame into a print PDF: place the Figma export, swap in the CMYK and spot swatches, add bleed and marks, and export PDF/X-4.
