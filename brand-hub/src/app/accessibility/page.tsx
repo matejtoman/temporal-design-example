@@ -23,11 +23,11 @@ export default function A11yPage() {
       <Section title="Approved and forbidden pairs" eyebrow="From the contrast matrix">
         <div className="grid grid-3">
           <div className="card"><span className="chip chip-pass" style={{ width: "fit-content" }}>Any text · ≥ 4.5</span>
-            <Rules kind="do" items={["Lime, Yellow, Pink, Lilac, Sage on Deep Space, Space 950, Space 800", "Orange on Deep Space (5.4) and Space 950 (6.1)", "White (on-dark) on Deep Space, Space 950/800, Neptune Blue (5.8), Nebula Violet (4.7)", "Lime (5.2) and Yellow (4.8) on Neptune Blue", "Dark (on-light) on Moonlight, Sage, Lime, Yellow, Pink, Lilac", "Neptune Blue (5.8) and Violet (4.7) on Moonlight", "Neptune Blue on Lime (5.2)"]} /></div>
+            <Rules kind="do" items={["Lime, Yellow, Pink, Lilac, Sage on Night 900, 950 and 800", "Orange on Night 900 and 950 (6+)", "White (on-dark) on Night 900/950/800, Neptune Blue (5.8), Nebula Violet (4.7)", "Lime (5.2) and Yellow (4.8) on Neptune Blue", "Dark (on-light) on Moonlight, Sage, Lime, Yellow, Pink, Lilac", "Neptune Blue (5.8) and Violet (4.7) on Moonlight", "Neptune Blue on Lime (5.2)"]} /></div>
           <div className="card"><span className="chip chip-draft" style={{ width: "fit-content" }}>Large text & marks · ≥ 3</span>
-            <Rules kind="note" items={["Nebula Violet on Deep Space (3.2) and Space 950 (3.6)", "Lilac (3.9) and Sage (4.5 edge) on Neptune Blue", "Lime, Yellow, Lilac, Sage on Nebula Violet", "Neptune Blue (4.5 edge) and Violet (3.6) on Sage", "Nebula Violet on Lime (4.2)"]} /></div>
+            <Rules kind="note" items={["Nebula Violet on Night 900/950 (about 3.6, large text only)", "Lilac (3.9) and Sage (4.5 edge) on Neptune Blue", "Lime, Yellow, Lilac, Sage on Nebula Violet", "Neptune Blue (4.5 edge) and Violet (3.6) on Sage", "Nebula Violet on Lime (4.2)"]} /></div>
           <div className="card"><span className="chip chip-fail" style={{ width: "fit-content" }}>Forbidden · &lt; 3</span>
-            <Rules kind="dont" items={["Neptune Blue on any dark background (2.3–2.9)", "Dark text on Neptune Blue (2.6) or on Space 800/950", "Orange or Pink on Neptune Blue or Nebula Violet", "Lime, Yellow, Lilac, Sage, Pink, Orange on Moonlight (1.1–2.8)", "Any pop color on another pop color", "White text on Lime, Sage, Yellow (1.1–1.3)"]} /></div>
+            <Rules kind="dont" items={["Neptune Blue on any dark background (2.3–2.9)", "Dark text on Neptune Blue (2.6) or on Night 800/950", "Orange or Pink on Neptune Blue or Nebula Violet", "Lime, Yellow, Lilac, Sage, Pink, Orange on Moonlight (1.1–2.8)", "Any pop color on another pop color", "White text on Lime, Sage, Yellow (1.1–1.3)"]} /></div>
         </div>
       </Section>
 
@@ -53,7 +53,7 @@ export default function A11yPage() {
       </Section>
 
       <Section title="Text on images needs a scrim">
-        <p>Put <code>color/overlay/scrim</code> (72% Deep Space on dark, 80% white on light) behind any text on a photo, collage, gradient or texture, or move the text to a solid area.</p>
+        <p>Put <code>color/overlay/scrim</code> (72% near-black on dark, 80% white on light) behind any text on a photo, collage, gradient or texture, or move the text to a solid area.</p>
       </Section>
 
       <Section title="Focus states (web)">

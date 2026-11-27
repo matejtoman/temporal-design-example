@@ -6,7 +6,7 @@ import { CopyButton } from "./CopyButton";
 // Email clients ignore CSS variables, so the signature inlines resolved values from tokens.json.
 const C = {
   text: primitives["brand/deep-space"],
-  muted: primitives["space/500"],
+  muted: primitives["night/500"],
   link: primitives["brand/neptune-blue"],
   rule: primitives["brand/aurora-lime"],
 };

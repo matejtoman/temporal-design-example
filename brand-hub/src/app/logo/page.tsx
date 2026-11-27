@@ -19,7 +19,7 @@ export default function LogoPage() {
         <p>
           The Temporal logo is the orbit mark plus the wordmark. Use the files here, never retype or redraw it.
           Pick <strong>On dark</strong> on dark backgrounds, <strong>On light</strong> on light ones, and
-          <strong> Accent</strong> (lime mark) only on Deep Space.
+          <strong> Accent</strong> (lime mark) only on near-black.
         </p>
       </PageHeader>
 

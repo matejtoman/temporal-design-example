@@ -219,8 +219,8 @@ details summary { cursor: pointer; color: var(--color-text-accent); font-size: 1
 .logo-tile { display: grid; border: var(--stroke-hairline) solid var(--color-border-default); }
 .logo-stage { height: 200px; display: flex; align-items: center; justify-content: center; padding: var(--spacing-xl); }
 .logo-tile .meta { padding: var(--spacing-sm) var(--spacing-md); display: flex; justify-content: space-between; align-items: center; gap: var(--spacing-sm); background: var(--color-bg-surface); flex-wrap: wrap; }
-.stage-dark { background: var(--prim-space-950); }
-.stage-deep { background: var(--prim-space-900); }
+.stage-dark { background: var(--prim-night-950); }
+.stage-deep { background: var(--prim-night-900); }
 .stage-light { background: var(--prim-brand-moonlight-white); }
 .dont-tile .logo-stage { position: relative; }
 .dont-tile .x { position: absolute; top: var(--spacing-xs); left: var(--spacing-xs); }
