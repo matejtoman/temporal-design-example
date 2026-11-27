@@ -1,10 +1,10 @@
 # Figma changelog
 
 Every change made in the Figma file from an annotation or a comment, newest first. **Type** is `Fix` (one place), `Deprecated` (something removed and blocked everywhere) or `Rule` (a new system rule, applied to existing assets). The procedure is in [figma-review.md](figma-review.md).
-To undo a change, open File › Show version history in Figma and pick the restore point named in the row.
+To undo one change, put back the old values from its row. To undo a whole run, open File › Show version history in Figma and restore the autosaved version from just before the run's start time.
 The same log is on Figma page `11 · Changelog`.
 
-| When | Type | Where (page › frame, node) | Request | What changed | Restore point |
+| When | Type | Where (page › frame, node) | Request | What changed | Before / run start |
 |---|---|---|---|---|---|
 | 2026-11-27 23:55 | Rule | 04 Foundations › 42 rules-index status chips, Workflow status badges (`16:16111`, `16:16115`, `16:16119`), radius copy (`16:14604`), rules index row 20 (`75:2626`) | "No pills, only for states like Missing" (user decision, not an annotation) | Status chips and status badges back to `radius/full`. Every other control stays `radius/none`, and the copy names status chips as the one pill exception. | None: version save isn't available through the MCP. The 23:40 row below has the earlier values. |
 | 2026-11-27 23:40 | Rule | 06 Components › `Footer/Newsletter` Input (`12:2991`), `Footer/Bottom bar` social icons (`12:3007`–`12:3015`); 04 Foundations › Workflow status badges (`16:16111`, `16:16115`, `16:16119`), link focus rings (`16:16178`, `16:16204`), 42 rules-index status chips, radius copy (`16:14604`), rules index row 20 (`75:2626`) | "All switchers etc. should be sharp too" (user decision, not an annotation) | Every UI control bound to `radius/none`; the instances on 07 follow. Status dots, avatars and the `radius/full` scale tile stay round. | None: version save isn't available through the MCP. Old values were `radius/sm` (input, link focus) and `radius/full` (social icons, badges, status chips). |
