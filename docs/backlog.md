@@ -1,0 +1,22 @@
+# Backlog
+
+Work that's agreed but not started. Newest decisions first. When you pick an item up, move it into a PR and delete it here when it merges.
+
+## Print pipeline
+- **Upscale small images before print.** If a raster image (photo, starfield, asteroid, holographic, glow, grain) is too small for its print size (see the resolution rules in [print.md](print.md)), upscale it first with Magnific or Adobe (Photoshop Super Resolution, or Firefly upscale), then check it at 100% for artifacts before it goes into the print file. Ask the brand team for the original high-res sources first, because upscaling is the fallback.
+- **Print output through InDesign or Illustrator, user's choice.** The InDesign MCP works today. Add a flow that turns a Figma frame into a print PDF: place the Figma export, swap in the CMYK and spot swatches, add bleed and marks, and export PDF/X-4.
+- **Illustrator connector.** The team usually finishes print in Illustrator. No Illustrator MCP exists in the connector registry, but it's technically possible to build one:
+  - **Option A:** a small local MCP server that runs Illustrator scripts through AppleScript (`do javascript`) on macOS. It's proven, but it's macOS-only, ExtendScript only and a bit fragile.
+  - **Option B:** a UXP plugin bridge like the InDesign MCP (`~/.claude/mcp-servers/indesign-uxp-server`), if the installed Illustrator version supports UXP plugins. It's faster and more reliable.
+  - Start by checking whether Illustrator 2027 loads UXP plugins, then pick an option.
+- **Pantone and spot inks** for lime, mint, blue and violet, chosen with the printer (see [open-questions.md](open-questions.md)).
+
+## Brand Hub
+- **Preview hosting on Vercel**, connected to the GitHub repo. Root directory is `brand-hub`; it's a static export, so the build output is `out/`. Every merge to `main` redeploys.
+- **Brand Agent in Slack**, after the team has tested it on the web preview.
+
+## Slides
+- **Build the real Google Slides template** once the team has picked a direction on Figma page 09. Flatten the backgrounds into PNGs and keep text as placeholders (see `docs/handover/09-slides-templates.md`).
+
+## Fonts
+- **Aeonik:** web licence for the Brand Hub, and the final Font Swap (Inter → Aeonik) in the Figma text styles.

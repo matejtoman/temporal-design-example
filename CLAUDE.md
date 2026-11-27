@@ -11,7 +11,9 @@ before you rely on the local files.
 1. [`docs/style-dna.md`](docs/style-dna.md): what makes an asset look like the brand Deck.
 2. [`docs/dos-and-donts.md`](docs/dos-and-donts.md): brand protection (logo, font, Ziggy) and design rules.
 3. [`docs/build-brief.md`](docs/build-brief.md): Figma page IDs, tokens, text styles, the WCAG workflow and the rules for parallel sessions.
-4. For an asset request, use the `temporal-asset` skill. It's in `.claude/skills/` and its source is in `skills/temporal-asset/`.
+4. [`docs/open-questions.md`](docs/open-questions.md) and [`docs/backlog.md`](docs/backlog.md): open team decisions and agreed future work. Don't decide an open question yourself; follow its recommendation only when you mark the result as a draft.
+5. For print work, [`docs/print.md`](docs/print.md) and the CMYK values in [`tokens/print.md`](tokens/print.md).
+6. For an asset request, use the `temporal-asset` skill. It's in `.claude/skills/` and its source is in `skills/temporal-asset/`.
 
 ## Figma
 - File: `GnCOLptVmEvva3lS6BU3rT`, https://www.figma.com/design/GnCOLptVmEvva3lS6BU3rT/Temporal-Design-System

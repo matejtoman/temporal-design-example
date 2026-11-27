@@ -174,6 +174,7 @@ Clear space (half the mark height) and minimum size (96 px full logo, 24 px mark
 | Give content slides lighter atmosphere than title slides. | Use a title-slide amount of atmosphere behind body text or charts. |
 
 ## Not decided yet
+The full list, with recommendations and IDs to answer by, is in [open-questions.md](open-questions.md).
 - **(draft)** `color/accent/signal` is lime on dark, which contradicts "lime not for small decoration". Keep it, or remap it to mint?
 - **(draft)** Colour ratio 70/20/10: per composition or per campaign?
 - **(draft)** Blue and violet as large text on dark (3.1 and 4.0:1 at most): allow or ban?

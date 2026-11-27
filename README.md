@@ -46,8 +46,8 @@ You need:
 | Path | What |
 |---|---|
 | [`CLAUDE.md`](CLAUDE.md) | Instructions every Claude session loads: what to read, Figma rules, repo rules |
-| [`docs/`](docs) | Brief, style DNA, dos and don'ts, build brief, reviews, per-page handover notes |
-| [`tokens/`](tokens) | Design tokens exported from Figma, plus generated `tokens.css` and `tokens.json` |
+| [`docs/`](docs) | Brief, style DNA, dos and don'ts, print spec, open questions, backlog, build brief, per-page handover notes |
+| [`tokens/`](tokens) | Design tokens exported from Figma, plus generated `tokens.css`, `tokens.json` and CMYK print values (`print.md`, from `print-cmyk.py`) |
 | [`figma-plugins/font-swap`](figma-plugins/font-swap) | Figma plugin that swaps Inter ↔ Aeonik, so work Claude builds in Inter can ship in Aeonik |
 | [`figma-plugins/contrast-check`](figma-plugins/contrast-check) | Figma plugin that checks WCAG 2.2 text contrast (Dark/Light modes resolved). Claude runs the same check |
 | [`brand-hub/`](brand-hub) | Brand Hub web app (Next.js static export): guidelines, logo and social tools, Brand Agent |
