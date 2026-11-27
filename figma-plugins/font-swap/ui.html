@@ -1,0 +1,126 @@
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 16px;
+    font: 12px/1.45 Inter, system-ui, sans-serif;
+    color: var(--figma-color-text, #1e1e1e);
+    background: var(--figma-color-bg, #fff);
+  }
+  h1 { font-size: 13px; font-weight: 600; margin: 0 0 4px; }
+  p.lead { margin: 0 0 14px; color: var(--figma-color-text-secondary, #666); }
+  label.field { display: block; margin-bottom: 10px; }
+  label.field span { display: block; margin-bottom: 4px; font-weight: 500; }
+  .row { display: flex; gap: 8px; align-items: flex-end; }
+  .row label.field { flex: 1; margin: 0; }
+  input[type=text] {
+    width: 100%; height: 30px; padding: 0 8px; font: inherit;
+    border: 1px solid var(--figma-color-border, #ddd); border-radius: 4px;
+    background: var(--figma-color-bg, #fff); color: inherit;
+  }
+  input[type=text]:focus { outline: 2px solid var(--figma-color-border-brand-strong, #0d99ff); outline-offset: -1px; }
+  button { font: inherit; cursor: pointer; border-radius: 4px; }
+  #flip {
+    height: 30px; width: 34px; border: 1px solid var(--figma-color-border, #ddd);
+    background: transparent; color: inherit; font-size: 14px;
+  }
+  fieldset { border: 0; padding: 0; margin: 14px 0; }
+  legend { font-weight: 500; margin-bottom: 6px; padding: 0; }
+  .opt { display: flex; gap: 8px; align-items: flex-start; padding: 4px 0; }
+  .opt small { display: block; color: var(--figma-color-text-secondary, #666); }
+  #run {
+    width: 100%; height: 34px; border: 0; font-weight: 600;
+    background: var(--figma-color-bg-brand, #0d99ff); color: var(--figma-color-text-onbrand, #fff);
+  }
+  #run:disabled { opacity: .5; cursor: default; }
+  .presets { display: flex; gap: 6px; margin-bottom: 12px; }
+  .presets button {
+    flex: 1; height: 26px; border: 1px solid var(--figma-color-border, #ddd);
+    background: transparent; color: inherit;
+  }
+  #out { margin-top: 12px; white-space: pre-wrap; color: var(--figma-color-text-secondary, #666); }
+  #out.err { color: var(--figma-color-text-danger, #e03e1a); }
+  #out.ok { color: var(--figma-color-text-success, #14ae5c); }
+</style>
+
+<h1>Temporal Font Swap</h1>
+<p class="lead">Swap one font family for another. Weights are matched (Light → Light, Medium → Medium). Other fonts, like Space Mono, are left alone.</p>
+
+<div class="presets">
+  <button data-from="Inter" data-to="Aeonik">Inter → Aeonik</button>
+  <button data-from="Aeonik" data-to="Inter">Aeonik → Inter</button>
+</div>
+
+<div class="row">
+  <label class="field"><span>From</span><input id="from" type="text" list="families" value="Inter"></label>
+  <button id="flip" title="Swap direction">⇄</button>
+  <label class="field"><span>To</span><input id="to" type="text" list="families" value="Aeonik"></label>
+</div>
+<datalist id="families"></datalist>
+
+<fieldset>
+  <legend>Where</legend>
+  <label class="opt"><input type="radio" name="scope" value="selection" checked>
+    <span>Selection <small id="selinfo">Frames you selected, e.g. one banner. Styled text may lose its style link.</small></span></label>
+  <label class="opt"><input type="radio" name="scope" value="page">
+    <span>Current page <small>Every text layer on this page.</small></span></label>
+  <label class="opt"><input type="radio" name="scope" value="file">
+    <span>Whole file <small>Every text layer on every page. Can take a while.</small></span></label>
+  <label class="opt"><input type="radio" name="scope" value="styles">
+    <span>Text styles <small>Changes the local text styles, so all linked text updates. Swap back to Inter before Claude builds again.</small></span></label>
+</fieldset>
+
+<button id="run">Swap fonts</button>
+<div id="out"></div>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+  const out = $('out');
+  const show = (text, cls) => { out.textContent = text; out.className = cls || ''; };
+
+  document.querySelectorAll('.presets button').forEach((b) => b.onclick = () => {
+    $('from').value = b.dataset.from; $('to').value = b.dataset.to;
+  });
+  $('flip').onclick = () => { const f = $('from').value; $('from').value = $('to').value; $('to').value = f; };
+
+  $('run').onclick = () => {
+    $('run').disabled = true;
+    show('Working…');
+    const scope = document.querySelector('input[name=scope]:checked').value;
+    parent.postMessage({ pluginMessage: { type: 'swap', from: $('from').value, to: $('to').value, scope } }, '*');
+  };
+
+  onmessage = (e) => {
+    const msg = e.data.pluginMessage;
+    if (!msg) return;
+    if (msg.type === 'init') {
+      $('families').innerHTML = msg.families.map((f) => `<option value="${f.replace(/"/g, '&quot;')}">`).join('');
+      const s = msg.settings || {};
+      if (s.from) $('from').value = s.from;
+      if (s.to) $('to').value = s.to;
+      if (s.scope) { const r = document.querySelector(`input[name=scope][value="${s.scope}"]`); if (r) r.checked = true; }
+      if (!msg.families.some((f) => /aeonik/i.test(f))) {
+        show('Aeonik is not installed on this computer, so swaps to Aeonik will fail here.', 'err');
+      }
+      setSel(msg.selectionCount);
+    }
+    if (msg.type === 'selection') setSel(msg.count);
+    if (msg.type === 'done') {
+      $('run').disabled = false;
+      const r = msg.result;
+      const lines = [r.summary + '.'];
+      const map = Object.entries(r.mapping || {}).map(([a, b]) => `${a} → ${b}`);
+      if (map.length) lines.push('Weights: ' + map.join(', '));
+      if (r.detached) lines.push(r.detached + ' layer(s) lost their text style link.');
+      if (r.skipped && r.skipped.length) lines.push('Skipped: ' + r.skipped.slice(0, 8).join('; ') + (r.skipped.length > 8 ? '…' : ''));
+      show(lines.join('\n'), r.skipped && r.skipped.length ? '' : 'ok');
+    }
+    if (msg.type === 'error') { $('run').disabled = false; show(msg.message, 'err'); }
+  };
+
+  function setSel(n) {
+    $('selinfo').textContent = n
+      ? `${n} layer${n === 1 ? '' : 's'} selected. Styled text may lose its style link.`
+      : 'Nothing selected yet. Select a banner or frame first.';
+  }
+</script>
