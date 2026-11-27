@@ -53,6 +53,7 @@ These apply to every asset, every format and every partner, with no exceptions f
 - **Clear hierarchy.** Order is headline, then support, then label or CTA. Each level is clearly smaller or quieter than the one above.
 - **Align to the grid.** Every text block and image edge sits on the layout grid. Use the outer margins of 96 px on web, 128 px on slides and 64 px on social (these numbers are a draft).
 - **Keep copy in the safe area.** Keep text and the logo out of platform UI zones. On stories, that's 250 px at the top and the bottom.
+- **Sharp corners.** Buttons, cards, panels and image frames use `radius/none`, like temporal.io. Pills are only for tags, status dots and avatars, never for buttons.
 - **Logo placement.** One logo per asset, usually in a top or bottom corner, with clear space of at least half the mark height on every side.
 - **Consistent left edge.** Default to left-aligned text. Centre it only on single-line titles and closing slides.
 - **Short lines.** Headlines are 2 to 3 lines at most. Body text is 45 to 75 characters per line, and no more than 3 lines on social.
@@ -179,7 +180,6 @@ The full list, with recommendations and IDs to answer by, is in [open-questions.
 - **(draft)** `color/accent/signal` is lime on dark, which contradicts "lime not for small decoration". Keep it, or remap it to mint?
 - **(draft)** Colour ratio 70/20/10: per composition or per campaign?
 - **(draft)** Blue and violet as large text on dark (3.1 and 4.0:1 at most): allow or ban?
-- **(draft)** Button radius: pill (today) or sharp like the cards?
 - **(draft)** Collage on light backgrounds: allowed, or dark-only signature?
 - **(draft)** Orbit: the signature brand mark, or one element among many?
 - **(draft)** Slides: one direction or two, and the page size (1920×1080 or Google's 10×5.625 in)?

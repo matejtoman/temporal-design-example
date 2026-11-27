@@ -17,7 +17,6 @@ When a question is answered, the answer goes into the right doc or token, and th
 ## Layout and components
 - **Q08 · Grid margins.** 96 px on web, 128 px on slides and 64 px on social. Confirm, or give other values.
 - **Q09 · Grid variants.** Should the grid components get tone, density and accent options, or stay fixed per component? Recommendation: add a density option only.
-- **Q10 · Button shape.** Pill (as today) or sharp corners like the cards? Recommendation: sharp. It matches the grid and pixel blocks better.
 - **Q11 · Collage on light backgrounds.** Allowed, or a dark-only signature? Recommendation: allowed, with the light-friendly pieces only.
 - **Q12 · Orbit.** Is it the signature brand mark, or one element among many? Recommendation: signature, with at most one per asset.
 - **Q13 · Badge colours per ticket type** (attendee, speaker, sponsor, staff). Confirm the colours on page 08.
@@ -47,6 +46,7 @@ When a question is answered, the answer goes into the right doc or token, and th
 - **Q29 · Illustrator connector.** Build it now, or after the first print job goes through InDesign?
 
 ## Answered
+- **Q10 · Button shape** → sharp corners (`radius/none`), like the cards and like temporal.io. Decided 2026-11-27.
 - **Brand Hub preview** → Vercel, team `info-matejtomancs-projects`, project `temporal-brand-hub`.
 - **CMYK values** → added (`tokens/print.md`, draft until proofed).
 - **Upscaling for print** → in the backlog.

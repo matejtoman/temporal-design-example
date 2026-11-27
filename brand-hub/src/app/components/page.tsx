@@ -1,9 +1,9 @@
-import { PageHeader, Section, FigmaFigure, Rules, Callout } from "@/components/ui";
+import { PageHeader, Section, FigmaFigure, Rules } from "@/components/ui";
 
 export const metadata = { title: "Components" };
 
 const ITEMS = [
-  ["/figma/comp-buttons.webp", "Buttons: Primary, Secondary, Ghost, Link in M and L", "Button · Primary / Secondary / Ghost / Link × M / L", "12:1603", "Primary (lime) once per view, for the main action. Secondary for the rest."],
+  ["/figma/comp-buttons.webp", "Buttons: Primary, Secondary, Ghost, Link in M and L", "Button · Primary / Secondary / Ghost / Link × M / L", "12:1603", "Sharp corners (radius/none), like the cards. Primary (lime) once per view, for the main action. Secondary for the rest."],
   ["/figma/comp-tags.webp", "Tags in 8 accent colors plus outline, and eyebrows", "Tag (8 accents + Outline) · Eyebrow", "12:1641", "Tags label a category or ticket type. Eyebrows sit above every headline."],
   ["/figma/comp-cards.webp", "Feature, blog, event and resource cards", "Card · Feature / Blog / Event / Resource", "12:2280", "Sharp corners. One accent marker per card."],
   ["/figma/comp-stats-quotes.webp", "Stat blocks and quotes", "Stat block · Quote · Large / Card", "12:2348", "Stats and quotes are placeholders until real, approved numbers exist."],
@@ -17,7 +17,6 @@ export default function ComponentsPage() {
       <PageHeader eyebrow="Build · 01" title="Components">
         <p>The building blocks for web, social and slides: buttons, tags, eyebrows, cards, stats, quotes, logo walls, nav and footer. All of them are bound to tokens, so Dark/Light switches for free.</p>
       </PageHeader>
-      <Callout tone="draft">Button radius is a <strong>draft</strong>: pill today, sharp would match the cards (rule 18).</Callout>
       {ITEMS.map(([src, alt, cap, node, note]) => (
         <Section key={node} title={cap.split(" · ")[0]}>
           <p>{note}</p>
