@@ -6,6 +6,8 @@ Measured from the Figma layers, not eyeballed.
 
 Reference builds: LinkedIn cover style test on page `10 · Generated` (node `33:2452`); page 05 usage compositions (Dark `12:5738`, Light `12:5839`).
 
+Quick checklist version: [dos-and-donts.md](dos-and-donts.md).
+
 Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on page 05 (frame `39:2633`), `Grid/Node field` on page 02 (`39:3206`), `Pixel blocks/*` on page 05.
 
 ## Base
