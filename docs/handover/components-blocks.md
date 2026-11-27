@@ -1,4 +1,27 @@
-# Components + content blocks (pages 06 and 07): hand-over (iteration 2)
+# Components + content blocks (pages 06 and 07): hand-over (iteration 3)
+
+## Iteration 3: Deck restyle (style-dna.md)
+- **Components (edited in place, IDs unchanged):**
+  - Button: sharp, Space Mono uppercase label (Eyebrow/S for M, /L for L). Primary is lime with an ink label; Secondary is a hairline outline; Ghost is a #1E1E1E panel.
+  - Tag: square, with a mono marker ("■ WEBINAR") and a new `Show marker` prop.
+  - Card, Stat, Quote: #1E1E1E panels with a hairline `border/default` and no radius.
+    - Feature icon: mint glyph on an outlined tile.
+    - Event card: dark date band.
+    - Resource card: night cover with grid, nodes and an `Atmosphere/Planet`.
+    - Stat Line: `grid/line` rule plus a teal `Mark/Node`.
+    - Quote mark: mint (`accent/highlight`).
+- **Blocks:** each variant now has a `Graphic` layer (bottom) and a `Texture/Grain` instance (top, Dark or Light mode). Recipe:
+  - **Dark + Graphic On:** `Atmosphere/Starfield` (full size), `Glow warm` and/or `Glow cool`, `Grid/Node field` (desktop at native size; mobile at 0.5×, x −330), `Mark/Orbit arc`, plus `Asteroid`/`Planet`/`Shooting star` where they fit, and 2 crosshairs.
+  - **Light + Graphic On:** `Atmosphere/Holographic light`, `Grid/Node field`, `Pixel blocks/Corner light` + `Edge stack`, and a crosshair.
+  - **Graphic Off:** a thin `grid/line` grid on the right 60% (135px cells desktop, 78px mobile) plus grain.
+  - **Block/CTA:** the scene lives inside `Panel`. The Lime panel gets `Pixel blocks/Stepped bars` + `Corner light`, with Dark grain on the colour.
+  - **Headlines:** one word in `color/accent/highlight` (mint on dark, blue on light): Hero "invincible", Feature "every", Stats "cosmic", CTA "keeps running", Blog "cosmos".
+  - **Eyebrows:** block eyebrows switched to Muted grey with no marker, like the Deck labels.
+- **WCAG 2.2 AA:** page 06 has 200 pass / 0 fail / 0 check; page 07 has 895 pass / 0 fail / 0 check.
+  - The audit can't see the image layers inside `Graphic` (it measures against the canvas).
+  - Text over the glows was checked by eye. The weakest spot is the grey body copy over the warm glow in Hero Dark/On (desktop and mobile).
+
+## Iteration 2 (still current)
 
 These are pages 06 and 07 of Figma file GnCOLptVmEvva3lS6BU3rT. All IDs below are component sets unless marked otherwise.
 

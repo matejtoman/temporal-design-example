@@ -1,31 +1,52 @@
-# 08 · Applications: hand-over note
+# 08 · Applications: hand-over note (iteration 3: Deck look)
 
-Page `10:99`, file `GnCOLptVmEvva3lS6BU3rT`. Boards stacked top to bottom:
+Page `10:99`, file `GnCOLptVmEvva3lS6BU3rT`.
 
 | Board | Node |
 |---|---|
-| Applications / 00 Header | 12:2383 |
-| Applications / 01 Events · Durable Futures | 12:3018 |
-| Applications / 02 Social posts | 12:7501 |
-| Applications / 03 One-pagers | 12:9296 |
-| Applications / 04 Blog + email headers | 12:11415 |
-| Applications / 99 Local kit (swap for shared components) | 12:2387 |
+| 00 Header | 12:2383 |
+| 01 Events | 12:3018 |
+| 02 Social | 12:7501 |
+| 03 One-pagers | 12:9296 |
+| 04 Blog + email | 12:11415 |
+| 99 Local kit | 12:2387 |
 
-## Local components to swap for shared ones
-Pages 02, 03, 05 and 06 were empty when this page was built, so these were made locally on 10:99:
-- `Logo/Temporal wordmark` 12:2390 (vector from Deck, fill bound to text/primary)
-- `Tag/Pill` 12:2401, `Button/CTA block` 12:2403, `Card/Speaker` 12:2510, `Card/Recipe` 12:2521 → page 06
-- `Element/Node grid` 12:2412, `Element/Perspective floor` 12:2452 → page 02
-- `Element/Orbit arc` 12:2497, `Element/Glow` 12:2500, `Element/Pixel cluster` 12:2405, `Element/Code window` 12:2514 → page 05
-- `Cutout/Asteroid` 12:2502, `Cutout/Moon surface` 12:2504, `Texture/Starfield` 12:2506, `Texture/Holo light` 12:2508 → page 03/05
+All 20 asset frames kept their IDs. Their contents were rebuilt from the shared library after `temporal-design/docs/style-dna.md`. Each asset's `Card/Recipe` was rewritten: Lead, Grid, Elements, Color, Type and Notes name the exact components and styles.
 
-Swap: select all instances of a local main component, then use "Swap instance" to the shared one. Overrides used: fill on Tag/CTA, glow ellipse fill, floor stroke color (B2), logo vector fill (S3).
+## Recipe every asset follows
+1. **Base.**
+   - Dark: frame fill `color/bg/canvas` (night). Add `Atmosphere/Starfield` sized W × max(1.35H, 0.5625W) and rotated 180° (x=W, y=H), so the photo's red planet sits top-right instead of under text.
+   - Light: explicit Light mode, fill `bg/deep`, plus `Atmosphere/Holographic light` full-bleed.
+2. **One corner glow.** `Atmosphere/Glow cool` (top-right) and/or `Glow warm` (bottom-left), large and partly off-canvas.
+3. **Structure.**
+   - `Grid/Node field` (page 02), scaled uniformly and right-aligned, covering the right 60%.
+   - Or `Grid/Horizon plane` in a clip frame (floor crop: instance height = W·810/1440, y = −0.452·H).
+4. **One orbit.** `Mark/Orbit arc` across the full width.
+5. **Imagery.** `Atmosphere/Asteroid`, `Planet` (cropped at an edge) and `Shooting star`, used sparingly. Collage uses `Collage/Cutout` (Float on dark; Torn paper or Stepped otherwise).
+6. **Type.**
+   - Inter Light headline built as auto-layout lines. One word is highlighted: either mint text (`color/accent/highlight`, via setRangeFills) or a lime box (`accent/primary` fill, `text/on-light` text, padding 0.1em).
+   - Mono uppercase labels in `text/secondary`.
+7. **UI pieces.** Lime `Button` (Primary L, icon off), `Tag` Blue/Lime, `Logo/Temporal` (Full, Auto).
+8. **Pixel blocks.** One `Pixel blocks/*` instance: Stepped bars, Edge stack, Timeline, or Corner light (light assets).
+9. **Grain.** `Texture/Grain` (Dark or Light variant) as the top layer, full size.
 
-## Recipes
-Every asset has a `Card/Recipe` instance to its right. Its text properties are ID, Title, Format, Lead, Grid, Elements, Color, Type and Notes, so they can be read by code.
+## One-pagers (Deck collateral 5:46577)
+- Light page (`bg/surface`) with a holographic cover band, a blue mono eyebrow, a Light H3, 2 body columns and ink icon squares.
+- Stats sit on a dark band in mint Mono/Display. Mint is never used on white, because it fails contrast.
+- The case study has a dark stat panel, a violet bar chart on `border/default` tracks, a warm glow along the top edge and a violet quote rule.
 
-## Gotchas found
-- Asteroid image has a black background. Use blend SCREEN on dark; on light assets put it inside a dark "space window" frame.
-- Moon-surface image: the visible strip sits in the lower part of the image and nearly vanishes on black.
-- Dark-mode frames nested inside Light-mode frames: text bound to text/primary rendered with the paint's fallback color (black) in screenshots. Fix: give the bound paint a white fallback color.
-- Display/XL (120) is too small for large-format print (backdrop at full size needs ~240) and for stat-led social.
+## Local leftovers
+- `Element/Code window` (12:2514), restyled: `bg/surface` fill, `grid/line` border, node-colour dots.
+- `Card/Recipe` (12:2521).
+
+Deleted in this iteration: `Texture/Starfield`, `Texture/Holo light` and `Card/Speaker`. The speaker headshots are now plain image rectangles; this is a candidate for a shared `Card/Speaker` on page 06.
+
+## WCAG (core.js, AA)
+535 pass, 0 fail, 0 check.
+- The audit can't see image layers inside instances, so I also checked text over the glows and photos visually.
+- Grey labels over the warm glow were moved or switched to `text/primary` where they got close.
+
+## Gotchas
+- **Paint fallback colors:** create bound paints with `color` set to `variable.resolveForConsumer(node).value`, or screenshots render the fallback.
+- **Highlight-box punctuation:** keep trailing punctuation inside the box (`[next?]`, `[remembers,]`); otherwise the line's itemSpacing leaves a gap.
+- **Torn paper image:** use the page-03 image "Moon surface + lander" (`2cfb3752…`). The Deck moon strip is mostly transparent and reads as blank paper.
