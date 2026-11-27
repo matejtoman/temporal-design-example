@@ -47,9 +47,12 @@ the LinkedIn cover style test (node `33:2452` on `10 · Generated`) and the page
 
 ## Brand rules (mandatory, they override recipes)
 Read `docs/dos-and-donts.md` (repo root) before planning. Three parts bind every variant:
-- **Channel rules.** The number of CTA buttons depends on the format: web banner or ad has exactly 1, web hero 1, slide 1 (closing slide only), one-pager 1 (as a URL or QR).
-  Social posts (square, portrait, story, LinkedIn 1200×627), event social, email headers, blog headers, backdrops, signage and badges get **no button**.
-  Some page 08 recipes (SO-01, SO-03, SO-06, EV-04–EV-07) still list `Button Primary L`. For social formats, drop the button and use a mono label or tag with the facts (date, time with time zone, place) instead. Put the CTA text in the report as suggested post copy.
+- **Channel rules.** The number of CTA buttons depends on the format:
+  - One button: web banner or ad, web hero, **social share card** (the Open Graph image shown when a web page is shared, 1200×627 or 1200×630), and one-pager (as a URL or QR code).
+  - Closing slide only: slides.
+  - **No button:** social posts (feed square, portrait or landscape, stories, profile covers), event social, email headers, blog headers, backdrops, signage and badges.
+  - A 1200×627 request is ambiguous. If it's for sharing a page, it's a share card with one CTA. If it's an image posted to the feed (for example an event agenda), it's a social post with no button. The lint allows 1 at that size, so you have to apply the rule yourself.
+  - For social posts, drop the button and use a mono label or tag with the facts (date, time with time zone, place) instead. Put the CTA text in the report as suggested post copy.
 - **One world.** Only space-world objects (stars, planets, asteroids, rockets, satellites, astronauts, orbits, brand marks) plus product proof such as code windows. Use no objects from other themes and no mixed metaphors. If the request asks for one, say so in the report and offer a space-world alternative.
 - **Brand colours only.** Every colour comes from a `color/...` token or a library instance: no raw hex, no gradients you made yourself, no off-palette photo colours (use the mono, duotone or halftone treatments). Third-party logos are white or ink only.
 - **Protect the brand.** Use the logo component as is, text styles only, and Ziggy only as official artwork supplied by the user (never draw or generate Ziggy).

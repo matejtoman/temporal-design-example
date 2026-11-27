@@ -15,7 +15,7 @@ export function Sidebar() {
     <aside className={`sidebar ${open ? "open" : ""}`}>
       <div className="sidebar-top">
         <Link href="/" className="brand" aria-label="Temporal Brand Hub home">
-          <Logo height={22} mark="var(--color-accent-signal)" />
+          <Logo height={22} />
           <span className="ts-eyebrow-s brand-sub">Brand Hub</span>
         </Link>
         <button className="menu-btn ts-eyebrow-s" aria-expanded={open} aria-controls="nav" onClick={() => setOpen(!open)}>
