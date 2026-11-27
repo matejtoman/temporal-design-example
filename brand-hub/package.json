@@ -1,0 +1,26 @@
+{
+  "name": "temporal-brand-hub",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "sync:tokens": "node scripts/sync-tokens.mjs",
+    "predev": "npm run sync:tokens",
+    "prebuild": "npm run sync:tokens",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "lint:tokens": "node scripts/lint-tokens.mjs"
+  },
+  "dependencies": {
+    "html-to-image": "^1.11.11",
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "5.8"
+  }
+}
