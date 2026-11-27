@@ -13,7 +13,7 @@ Work that's agreed but not started. Newest decisions first. When you pick an ite
 
 ## Figma review
 - **Trigger the review from Figma.** Figma can send a webhook when someone comments (`FILE_COMMENT`) or when a version is saved (`FILE_VERSION_UPDATE`); there is no webhook for annotations. A webhook could start a cloud Claude routine that runs `docs/figma-review.md`. First check that the cloud routine can reach the Figma connector. Until then, use "Run now" or ask Claude.
-- **More run times for the US team.** Today the runs are on weekdays at 11:00 and 17:00 CET. Add a US afternoon run when the US team starts using it.
+- **More run times for the US team.** Today the runs are every day at 11:00 and 17:00 CET. Add a US afternoon run when the US team starts using it.
 
 ## Brand Hub
 - **Lock the Brand Hub preview** if it needs to stay private. It runs at https://temporal-brand-hub.vercel.app and is public on the Hobby plan; Vercel's password protection needs a paid plan.

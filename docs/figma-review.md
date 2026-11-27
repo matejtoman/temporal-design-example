@@ -1,7 +1,7 @@
 # Figma review: annotations and comments → fixes
 
 The Figma file `GnCOLptVmEvva3lS6BU3rT` is the source of truth. The team asks for changes by leaving
-**annotations** (preferred) or **comments** on the canvas. A scheduled Claude run checks the file on weekdays at 11:00 and 17:00 Central European time
+**annotations** (preferred) or **comments** on the canvas. A scheduled Claude run checks the file every day at 11:00 and 17:00 Central European time
 (the `figma-review` task on Matej's machine, which runs only while the Claude app is open) and works through what's new. Any session can run the same
 procedure when someone says "check Figma" or "zapracuj komentáre".
 
