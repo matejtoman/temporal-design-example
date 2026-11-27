@@ -1,0 +1,37 @@
+# Temporal Brand Hub
+
+Self-serve brand portal for the **Cosmic Pop** marketing system: logo, color, type, grids, collage,
+graphic elements, components, content blocks, templates, accessibility, rules, plus small tools
+(logo exporter, social card generator, email signature). Inspired by Lovable's Brand Hub
+(`../docs/lovable-insights.md`).
+
+Static Next.js app (App Router, TypeScript, `output: "export"`). No backend, no auth.
+
+```bash
+cd brand-hub
+npm install
+npm run dev          # http://localhost:3000
+npm run build        # static site in out/
+npm run lint:tokens  # fails on raw hex / rgb() / hsl() outside tokens/
+```
+
+## Where things come from
+
+| What | Source |
+|---|---|
+| Colors, sizes, text styles | `../tokens/tokens.css` and `tokens.json` (exported from Figma). `npm run sync:tokens` copies them into `src/tokens/` (git-ignored) before every dev/build. **Never hard-code a color**: use `var(--color-…)` in CSS or `tokens.json` in code. |
+| Logo | `src/data/logo.ts`: paths exported from Figma `Logo/Temporal` (16:3252) with `exportAsync({format:'SVG_STRING'})`. Fills are applied from tokens at render time. |
+| Templates | `src/data/recipes.json`: the 20 `Card/Recipe` instances on Figma page 08 (text properties). |
+| Rules index | `src/data/rules.ts`: Figma page 04 › 08 Rules index. |
+| Images | `public/figma/`: screenshots of key frames from the Figma file (`get_screenshot`). Re-export when the file changes. |
+| Brand Agent formats | `src/data/formats.ts` mirrors `skills/temporal-asset/catalog/formats.json`. |
+
+## Fonts
+
+Inter + Space Mono from Google Fonts until Aeonik is licensed for web. Change `--font-sans` in
+`src/app/globals.css` (and load the font) to switch.
+
+## Hosting
+
+Any static host works (`out/`). For a sub-path (e.g. GitHub Pages) build with
+`NEXT_PUBLIC_BASE_PATH=/repo-name npm run build`. Not deployed yet.

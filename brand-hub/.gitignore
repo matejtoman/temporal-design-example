@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+# Copied from ../tokens by scripts/sync-tokens.mjs on dev/build
+src/tokens/
