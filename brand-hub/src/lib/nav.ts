@@ -38,7 +38,8 @@ export const NAV: { group: string; items: NavItem[] }[] = [
     group: "Tools",
     items: [
       { href: "/tools/logo-exporter/", label: "Logo exporter" },
-      { href: "/tools/social-card/", label: "Social card" },
+      { href: "/tools/social-card/", label: "Social share card" },
+      { href: "/tools/social-posts/", label: "Social posts" },
       { href: "/tools/email-signature/", label: "Email signature" },
     ],
   },

@@ -33,5 +33,7 @@ Inter + Space Mono from Google Fonts until Aeonik is licensed for web. Change `-
 
 ## Hosting
 
-Any static host works (`out/`). For a sub-path (e.g. GitHub Pages) build with
-`NEXT_PUBLIC_BASE_PATH=/repo-name npm run build`. Not deployed yet.
+Deployed on Vercel as `temporal-brand-hub` (team `info-matejtomancs-projects`): https://temporal-brand-hub.vercel.app.
+Root directory `brand-hub`. Every push to `main` redeploys production, and every PR gets a preview URL.
+The production URL is public on the Hobby plan, so don't put anything confidential in the Brand Hub.
+Any other static host works too (`out/`); for a sub-path build with `NEXT_PUBLIC_BASE_PATH=/repo-name npm run build`.

@@ -69,8 +69,9 @@ A CTA button only makes sense where people can click it. On an image inside a fe
 | Channel | CTA button in the design | Rules |
 |---|---|---|
 | **Web banner / display ad** | **Exactly one** | Short headline (about 6 words), logo, one button. No body paragraph, no second link. |
+| **Social share card** (Open Graph image for a web page, 1200×627 / 1200×630) | **One** | It's what people see when a Temporal page is shared. It isn't a social post. Logo, short message, one CTA. The platform shows the page title under it, so don't repeat it word for word. |
 | **Web hero / landing section** | **One primary**, plus an optional text link | The button says what happens next ("Start free", "Register"). |
-| **LinkedIn, X, Instagram, Facebook feed posts** (square, portrait, 1200×627 link card) and **profile covers** (1584×396, 1500×500) | **None** | The CTA goes in the post copy or the platform's link preview. No fake buttons, no "click here", no long URLs in the image. |
+| **Social posts**: LinkedIn, X, Instagram, Facebook feed posts (square, portrait, landscape) and **profile covers** (1584×396, 1500×500) | **None** | The CTA goes in the post copy or the platform's link preview. No fake buttons, no "click here", no long URLs in the image. |
 | **Stories** (1080×1920) | **None drawn** | Leave the bottom 250 px free for the platform's link sticker, and keep text out of the top 250 px. |
 | **Event social** (speaker card, countdown, agenda) | **None** | Show the facts instead: date, time with time zone, place, speaker. Put the registration link in the post. |
 | **Email header** | **None** | The button lives in the email body as HTML. Images can be blocked, so the header can't be the only place the message is. |

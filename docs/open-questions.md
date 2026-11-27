@@ -43,11 +43,11 @@ When a question is answered, the answer goes into the right doc or token, and th
 - **Q27 · Old slide template.** The link was missing in the brief. Can we get it?
 
 ## Tools and hosting
-- **Q28 · Vercel.** Which account should the Brand Hub preview run under (see backlog)?
+- **Q28 · Brand Hub privacy.** The preview at https://temporal-brand-hub.vercel.app is public. Is that OK for testing, or should we pay for password protection?
 - **Q29 · Illustrator connector.** Build it now, or after the first print job goes through InDesign?
 
 ## Answered
-- **Brand Hub preview** → Vercel, not a Claude artifact. The artifact can't run the interactive tools.
+- **Brand Hub preview** → Vercel, team `info-matejtomancs-projects`, project `temporal-brand-hub`.
 - **CMYK values** → added (`tokens/print.md`, draft until proofed).
 - **Upscaling for print** → in the backlog.
 - **Print tool** → InDesign as one option; an Illustrator connector if it is technically possible (backlog).

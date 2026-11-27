@@ -12,8 +12,8 @@ const insideInstance = (n, root) => { for (let q = n.parent; q && q !== root; q 
 // Channel rules (docs/dos-and-donts.md): CTA buttons allowed per format, keyed by frame size.
 // 0 = social, event social, email/blog headers, backdrops, signage, badges. 1 = web, slides (closing), print.
 const MAX_BUTTONS = { '1440x810': 1, '390x844': 1, '1920x1080': 1, '816x1056': 1, '794x1123': 1,
-  '1080x1080': 0, '1080x1350': 0, '1080x1920': 0, '1200x627': 0, '1600x900': 0, '1200x400': 0,
-  '3000x2000': 0, '600x900': 0, '1200x1800': 0, '1584x396': 0, '1500x500': 0 };
+  '1080x1080': 0, '1080x1350': 0, '1080x1920': 0, '1200x627': 1, '1600x900': 0, '1200x400': 0,
+  '3000x2000': 0, '600x900': 0, '1200x1800': 0, '1584x396': 0, '1500x500': 0, '1200x630': 1 };
 const report = [];
 for (const v of sec.children) {
   if (v.type !== 'FRAME') continue;

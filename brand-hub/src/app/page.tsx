@@ -9,7 +9,7 @@ const QUICK = [
   { href: "/color/", t: "Color", d: "Palette, Dark/Light tokens, contrast checker." },
   { href: "/typography/", t: "Typography", d: "All 28 text styles, web vs slides vs print." },
   { href: "/templates/", t: "Templates", d: "20 recipes: events, social, one-pagers, headers." },
-  { href: "/tools/social-card/", t: "Social card", d: "LinkedIn and square cards, export PNG." },
+  { href: "/tools/social-card/", t: "Social share card", d: "Share image for web pages, export PNG." },
   { href: "/tools/logo-exporter/", t: "Logo exporter", d: "Any variant, color, size and ratio." },
   { href: "/tools/email-signature/", t: "Email signature", d: "Fill in, copy, paste into Gmail." },
   ];
@@ -18,7 +18,7 @@ export default function Home() {
   return (
     <>
       <DnaStage minHeight={560}>
-        <Logo height={36} mark="var(--color-accent-signal)" />
+        <Logo height={36} />
         <p className="eyebrow ts-eyebrow-l">Temporal Brand Hub</p>
         <h1 className="ts-display-l page-title" style={{ fontSize: "clamp(44px, 7vw, 96px)" }}>Cosmic <Hl>Pop</Hl></h1>
         <p className="ts-body-l muted">

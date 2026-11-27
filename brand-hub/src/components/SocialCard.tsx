@@ -19,8 +19,7 @@ const P = {
 };
 
 const SIZES = {
-  linkedin: { w: 1200, h: 627, label: "LinkedIn / X 1200×627" },
-  square: { w: 1080, h: 1080, label: "Square 1080×1080" },
+  linkedin: { w: 1200, h: 627, label: "Share image (Open Graph) 1200×627" },
 } as const;
 type SizeId = keyof typeof SIZES;
 
@@ -152,6 +151,7 @@ export function SocialCard() {
   }
 
   const Card = tpl === "grid" ? GridCard : tpl === "stat" ? StatCard : TypeCard;
+  // A share image (shown when someone shares a web page) may carry one CTA (docs/dos-and-donts.md › Channel rules).
   const show = { eyebrow: true, headline: true, support: tpl !== "grid", stat: tpl === "stat", cta: tpl !== "stat" };
 
   return (
@@ -178,7 +178,7 @@ export function SocialCard() {
       <div className="tool-preview" ref={wrapRef}>
         <div style={{ width: w * scale, height: h * scale, overflow: "hidden", border: "var(--stroke-hairline) solid var(--color-border-default)" }}>
           <div style={{ transform: `scale(${scale})`, transformOrigin: "top left", width: w, height: h }}>
-            <div ref={cardRef}><Card f={f} w={w} h={h} /></div>
+            <div ref={cardRef}><Card f={show.cta ? f : { ...f, cta: "" }} w={w} h={h} /></div>
           </div>
         </div>
         <p className="ts-body-s muted">Preview at {Math.round(scale * 100)}%. Export is {w} × {h} px.</p>
