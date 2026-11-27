@@ -67,6 +67,9 @@ Original brief: `/Users/matejtoman/temporal/docs/brief.md`
     open questions for the team, AI image credits used.
 
 ## Brand: Cosmic Pop
+
+**Style source of truth: `docs/style-dna.md`** (measured from the Deck). Background is near-black `#141414`, not blue-black.
+
 Narrative: Temporal as a cosmic space brand. Durable execution = things that keep running across time and space.
 Look: deep space dark base, bright pop accents, grids, noise/3D textures, retro-future, vintage space collage.
 

@@ -35,6 +35,13 @@ Skill folder (`<skill>` below) = the folder this file is in. Repo root = the fol
 - **Real copy.** No lorem ipsum, no "Title", no component defaults left behind (check nested instances: Stat block's eyebrow says "Reliability" until you change it). If the request lacks a fact you need (date, time, speaker), write a plausible one and flag it in the report as **placeholder to confirm**.
 - Aeonik is not available to Figma MCP. Text styles use Inter/Space Mono; the team runs Font Swap → Aeonik before export.
 
+## Style DNA (mandatory)
+Read `docs/style-dna.md` (repo root) before planning. Every variant must look like the brand Deck, not like flat UI:
+near-black `color/bg/canvas`, `Texture/Noise` effect style on the root frame, real starfield/asteroid/glow imagery from
+the Deck (copy `imageHash` from frame `5:38224`, see style-dna), thin `color/grid/line` grid on part of the canvas with
+scattered `color/node/*` squares (teal most), one `color/orbit` arc, one highlighted word (`color/accent/highlight` or a
+lime box). The LinkedIn cover style test (node `33:2452` on `10 · Generated`) is the reference to match.
+
 ## Workflow
 
 ### 1 · Parse the request

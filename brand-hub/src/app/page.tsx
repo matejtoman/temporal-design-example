@@ -40,7 +40,7 @@ export default function Home() {
         <h2 className="ts-headline-h3 section-title">The brand in four lines</h2>
         <div className="grid grid-4">
           {[
-            ["Deep space base", "Deep Space and Space 950 carry about 70% of every layout. Light mode uses Moonlight White."],
+            ["Near-black base", "Near-black (Night 900) carries about 70% of every layout, with a real starfield, thin grid and grain. Light mode uses a holographic wash over Moonlight White."],
             ["Pop accents", "Aurora Lime is the signature. Blue, violet, pink, orange, yellow, lilac and sage pop on top."],
             ["Grids and orbits", "Node grids, horizon planes and orbit lines give structure and motion."],
             ["Vintage space collage", "Cutouts, tape and labels add warmth and a human, handmade edge."],

@@ -7,10 +7,10 @@ import { downloadDataUrl } from "@/lib/download";
 // Cards use fixed brand primitives (not the Dark/Light semantic tokens), so an exported card
 // looks the same whatever theme the Brand Hub is in.
 const P = {
-  deep: "var(--prim-space-900)",
-  deep950: "var(--prim-space-950)",
+  deep: "var(--prim-night-900)",
+  deep950: "var(--prim-night-950)",
   white: "var(--prim-brand-moonlight-white)",
-  lilacGrey: "var(--prim-space-300)",
+  lilacGrey: "var(--prim-night-300)",
   line: "var(--prim-alpha-white-16)",
   lime: "var(--prim-brand-aurora-lime)",
   blue: "var(--prim-brand-neptune-blue)",

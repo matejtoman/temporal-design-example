@@ -8,13 +8,13 @@ import { ratioOf } from "@/lib/contrast";
 
 const COLORWAYS = [
   { id: "on-dark", label: "On dark (white)", mark: "brand/moonlight-white", word: "brand/moonlight-white" },
-  { id: "on-light", label: "On light (deep space)", mark: "brand/deep-space", word: "brand/deep-space" },
+  { id: "on-light", label: "On light (ink)", mark: "night/ink", word: "night/ink" },
   { id: "accent", label: "Accent (lime mark)", mark: "brand/aurora-lime", word: "brand/moonlight-white" },
 ];
 const BACKGROUNDS = [
   { id: "none", label: "Transparent", token: null },
-  { id: "deep", label: "Deep Space", token: "brand/deep-space" },
-  { id: "950", label: "Space 950", token: "space/950" },
+  { id: "deep", label: "Night 900", token: "night/900" },
+  { id: "950", label: "Night 950", token: "night/950" },
   { id: "white", label: "Moonlight White", token: "brand/moonlight-white" },
   { id: "lime", label: "Aurora Lime", token: "brand/aurora-lime" },
   { id: "blue", label: "Neptune Blue", token: "brand/neptune-blue" },
@@ -97,7 +97,7 @@ export function LogoExporter() {
           <div className="callout callout-missing ts-body-s"><strong>Low contrast ({contrast.toFixed(1)} : 1).</strong> The logo needs at least 3 : 1 against its background. Try a different color or background.</div>
         )}
         {colorway === "accent" && b.token && !["deep", "950"].includes(bg) && (
-          <div className="callout callout-draft ts-body-s">The Accent (lime mark) version is meant for Deep Space backgrounds only.</div>
+          <div className="callout callout-draft ts-body-s">The Accent (lime mark) version is meant for near-black backgrounds only.</div>
         )}
       </div>
     </div>

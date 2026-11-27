@@ -20,7 +20,7 @@ const ROLE: Record<string, string> = {
 
 const COMBOS: { name: string; bg: string; text: string; accent: string }[] = [
   { name: "Deep space", bg: "brand/deep-space", text: "brand/moonlight-white", accent: "brand/aurora-lime" },
-  { name: "Space 950", bg: "space/950", text: "brand/moonlight-white", accent: "brand/supernova-pink" },
+  { name: "Night 950", bg: "night/950", text: "brand/moonlight-white", accent: "brand/supernova-pink" },
   { name: "Lime field", bg: "brand/aurora-lime", text: "brand/deep-space", accent: "brand/neptune-blue" },
   { name: "Neptune field", bg: "brand/neptune-blue", text: "brand/moonlight-white", accent: "brand/aurora-lime" },
   { name: "Violet field", bg: "brand/nebula-violet", text: "brand/moonlight-white", accent: "brand/aurora-lime" },
@@ -52,7 +52,7 @@ export default function ColorPage() {
           ))}
         </div>
         <Rules kind="note" items={[
-          <>Ratio (draft): about <strong>70% deep space, 20% supporting, 10% pop</strong>. Not every accent in one piece: pick one lead accent and one support.</>,
+          <>Ratio (draft): about <strong>70% near-black, 20% supporting, 10% pop</strong>. Not every accent in one piece: pick one lead accent and one support.</>,
           <>Small accents (lines, markers, sparkles) use <code>color/accent/signal</code>: lime on dark, Neptune blue on light, so they stay visible.</>,
         ]} />
       </Section>
