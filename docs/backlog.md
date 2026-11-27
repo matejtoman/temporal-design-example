@@ -12,7 +12,8 @@ Work that's agreed but not started. Newest decisions first. When you pick an ite
 - **Pantone and spot inks** for lime, mint, blue and violet, chosen with the printer (see [open-questions.md](open-questions.md)).
 
 ## Figma review
-- **Trigger the review from Figma.** Figma can send a webhook when someone comments (`FILE_COMMENT`) or when a version is saved (`FILE_VERSION_UPDATE`); there is no webhook for annotations. A webhook could start a cloud Claude routine that runs `docs/figma-review.md`. First check that the cloud routine can reach the Figma connector. Until then, use "Run now" or ask Claude.
+- **Trigger the review from Figma.** Figma can send a webhook when someone comments (`FILE_COMMENT`) or when a version is saved (`FILE_VERSION_UPDATE`); there is no webhook for annotations. A webhook could start the existing cloud routine `figma-review` (it already reaches Figma through the connector). Until then, use "Run now" or ask Claude.
+- **Summer time:** the routine's cron is in UTC (`0 10,16 * * *`). Move it to `0 9,15 * * *` when Europe switches to summer time (late March) to keep 11:00 and 17:00.
 - **More run times for the US team.** Today the runs are every day at 11:00 and 17:00 CET. Add a US afternoon run when the US team starts using it.
 
 ## Brand Hub
