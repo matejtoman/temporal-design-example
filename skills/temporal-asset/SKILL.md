@@ -36,11 +36,14 @@ Skill folder (`<skill>` below) = the folder this file is in. Repo root = the fol
 - Aeonik is not available to Figma MCP. Text styles use Inter/Space Mono; the team runs Font Swap → Aeonik before export.
 
 ## Style DNA (mandatory)
-Read `docs/style-dna.md` (repo root) before planning. Every variant must look like the brand Deck, not like flat UI:
-near-black `color/bg/canvas`, a `Texture/Grain` instance (Mode Dark/Light) as the top layer resized to the full frame (never the deprecated `Texture/Noise` effect), real starfield/asteroid/glow imagery from
-the Deck (copy `imageHash` from frame `5:38224`, see style-dna), thin `color/grid/line` grid on part of the canvas with
-scattered `color/node/*` squares (teal most), one `color/orbit` arc, one highlighted word (`color/accent/highlight` or a
-lime box). The LinkedIn cover style test (node `33:2452` on `10 · Generated`) is the reference to match.
+Read `docs/style-dna.md` (repo root) before planning. Every variant must look like the brand Deck, not like flat UI.
+The default build (`references/layouts.md › Default Deck build`, all via kit helpers and library instances):
+night `color/bg/canvas` (Light: `color/bg/deep`) → `Atmosphere/Starfield` rotated 180° (Light: `Atmosphere/Holographic light`)
+→ one corner glow (`Atmosphere/Glow cool`/`warm`) → `Grid/Node field` or a `Grid/Horizon plane` floor → one `Mark/Orbit arc`
+→ sparing imagery (`Atmosphere/Asteroid`, `Planet`, `Shooting star`) → Inter Light headline with **one** highlighted word
+(lime box or mint `color/accent/highlight`) → grey copy, lime CTA → one `Pixel blocks/*` → **`Texture/Grain` on top**.
+Never the deprecated `Texture/Noise` effect style. Use library instances, not raw `imageHash` copies. References to match:
+the LinkedIn cover style test (node `33:2452` on `10 · Generated`) and the page 08 assets (`recipes.json › example`).
 
 ## Workflow
 
@@ -52,29 +55,32 @@ Extract: **format/size**, **message** (headline + support line + CTA), **lead de
 
 ### 2 · Pick recipes and plan 3 variants
 - Find recipes for the format in `formats.json › recipes`, then read them in `recipes.json` (`lead`, `grid`, `elements`, `color`, `type`, `notes`). Recipes of a different size are fine to adapt; their `notes` hold hard-won rules (safe zones, max words).
-- Plan **3 variants that differ in lead device or composition**, not just color. The requested lead device is variant A; B and C are the two strongest contrasts to it (usually one Dark, one Light or accent-field). Name them `A · <Lead>-led · <Mode/field>`, e.g. `B · Grid-led · Light`.
+- Plan **3 variants that differ in lead device or composition**, not just color. The requested lead device is variant A; B and C are the two strongest contrasts to it (usually two Dark with different structure, e.g. floor vs node field, and one Holographic Light). Name them `A · <Lead>-led · <Mode/field>`, e.g. `B · Grid-led · Light`.
 - For each variant write down the components (ids from the quickref), text styles and color tokens before coding. Max one Primary button and one hero graphic per variant.
 
 ### 3 · Build
 One `use_figma` call per request is normal (all 3 variants; ~10–20 KB of code). Structure:
 ```js
-// <paste scripts/kit.figma.js without its comment header>
+// <paste scripts/kit.figma.js from `async function kit()` down>
 const k = await kit();
 await k.generatedPage();
 const sec = k.section('YYYY-MM-DD · <Format W×H> · <Message>', W, H);   // today's date
-{ const v = k.variant(sec, 'A · Collage-led · Dark', W, H, 0, 'Dark'); /* … */ }
-{ const v = k.variant(sec, 'B · …', W, H, 1, 'Light'); /* … */ }
-{ const v = k.variant(sec, 'C · …', W, H, 2, 'Dark'); /* … */ }
+{ const v = k.variant(sec, 'A · Perspective-led · Dark', W, H, 0, 'Dark');
+  await k.atmosphere(v); await k.glow(v, 'cool'); await k.floor(v, 430); await k.orbit(v, { y: 400 });
+  /* imagery, logo, tag, */ await k.headline(v, 'Headline/H1', ['Durable Execution', '[101]'], { x: 64, y: 186 });
+  /* body, button, pixel blocks */ await k.grain(v); }
+{ const v = k.variant(sec, 'B · Grid-led · Dark', W, H, 1, 'Dark'); /* … */ await k.grain(v); }
+{ const v = k.variant(sec, 'C · Holographic · Light', W, H, 2, 'Light'); /* … */ await k.grain(v); }
 return { section: sec.id, A, B, C };
 ```
-- Layer order = paint order: background graphics first (grid, pattern fill, glow orb), then collage pieces, then text and buttons last.
+- Layer order = paint order: atmosphere, glow, structure, orbit, imagery, copy, pixel blocks, and `k.grain(v)` always last.
 - Use the format's margin (`formats.json › margin`) for every edge-aligned element; respect `safeZone`.
 - Group related text (eyebrow + headline + body + button) in `k.stack` auto-layout so it reflows.
 - A failed call rolls back completely; fix and re-run the whole call (no cleanup needed). If a call *succeeded* and you rebuild, delete the old section first or `k.section` returns the existing one.
 
 ### 4 · Check every variant
-1. **Screenshot** each variant (`await node.screenshot({ scale: 0.4–0.5 })` in one call). Fix clipped or overflowing text, text crossing busy lines (horizons, constellation lines, rings), cramped margins, default placeholder copy, and marks/labels sitting on a color they don't contrast with (the audit can't see vector marks). Targeted fixes only, then one re-screenshot.
-2. **Audit**: one `use_figma` call = the contents of `<repo>/figma-plugins/contrast-check/core.js` + `scripts/lint.figma.js` with `__SECTION_ID__` replaced. It returns per variant WCAG AA `pass/fail/check`, `rawPaints` and `unstyledText`. **Fix every fail and every rawPaint/unstyledText**, re-run until all are 0. `check` = text on an image or gradient: look at it; add a `color/overlay/scrim` panel behind the text if it is hard to read.
+1. **Screenshot** each variant (`await node.screenshot({ scale: 0.4–0.5 })` in one call). Compare with `33:2452` and the matching page 08 example. Fix clipped or overflowing text, text crossing the orbit or horizon, glows behind body copy, two moons, cramped margins, default placeholder copy, and marks/labels sitting on a color they don't contrast with (the audit can't see vector marks). Targeted fixes only, then one re-screenshot.
+2. **Audit**: one `use_figma` call = the contents of `<repo>/figma-plugins/contrast-check/core.js` + `scripts/lint.figma.js` with `__SECTION_ID__` replaced. It returns per variant WCAG AA `pass/fail/check`, `rawPaints`, `unstyledText`, `grainOnTop` and `noiseStyle`. **Fix every fail, rawPaint, unstyledText and noiseStyle, and make `grainOnTop` true**, re-run until clean. `check` = text on an image or gradient: look at it; add a `color/overlay/scrim` panel behind the text if it is hard to read.
 
 ### 5 · Report
 For the request, in chat:

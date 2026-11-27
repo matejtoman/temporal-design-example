@@ -6,7 +6,7 @@
     {
       "id": "10:93",
       "name": "02 · Grid exploration",
-      "count": 10
+      "count": 11
     },
     {
       "id": "10:94",
@@ -16,7 +16,7 @@
     {
       "id": "10:96",
       "name": "05 · Graphic elements",
-      "count": 58
+      "count": 74
     },
     {
       "id": "10:97",
@@ -29,7 +29,7 @@
       "count": 8
     }
   ],
-  "count": 107,
+  "count": 124,
   "components": [
     {
       "name": "Grid/Golden spiral",
@@ -43,7 +43,7 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "Golden ratio rectangle (1:1.618) subdivided into squares with a quarter-arc spiral in accent. Use for hero and cover layouts where one big message sits in the largest square and supporting content steps down in size. Best on 16:9 (web hero, slides, blog header). Works dark and light."
+      "description": "Golden rectangle (1:1.618) split into squares with a pink golden-spiral arc. Use for covers and heroes with one dominant message and stepped supporting content. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
     },
     {
       "name": "Grid/Fibonacci modular",
@@ -57,7 +57,7 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "Modular layout grid whose columns follow 1·1·2·3·5·8·13 and rows 1·1·2·3·5·8. The accent growth curve is a chain of quarter arcs, one per Fibonacci cell, so it grows by the same ratio as the grid. Use for bento feature grids, one-pagers and stat walls where content has a size hierarchy. Dark and light."
+      "description": "Modular grid with Fibonacci columns (1·1·2·3·5·8·13) and rows (1·1·2·3·5·8); the pink growth curve is one quarter arc per cell. Use for bento feature grids, one-pagers and stat walls. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
     },
     {
       "name": "Grid/Horizon plane",
@@ -71,7 +71,7 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "Perspective floor grid running to a single vanishing point on the horizon, with a rising planet arc and a star field above. Use for launch moments, event key visuals and 'the future' messaging. Text sits in the sky; cards can stand on the floor. Best on wide formats (web hero, backdrop, slides). Dark mode first."
+      "description": "Perspective floor to one vanishing point with a horizon line and a rising pink planet arc; nodes sit on the near floor. Use for launches, event key visuals and webinar covers. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
     },
     {
       "name": "Grid/Gravity well",
@@ -85,7 +85,7 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "Square grid that sags into a funnel around one mass, with an accent orbit and event-horizon ring at the bottom of the well. Use when one product or idea is the center of gravity (Temporal Cloud, a keynote, a single stat). Dark first; light works for diagrams."
+      "description": "Square grid sagging into a funnel around one mass, with a pink orbit and a ring at the bottom of the well. Use when one product, speaker or stat is the center of gravity. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
     },
     {
       "name": "Grid/Polar orbit",
@@ -99,7 +99,7 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "Polar coordinate grid (concentric rings and 15° spokes) with tilted accent orbits and nodes. Use to show an ecosystem: use cases, integrations or SDKs orbiting one platform. Works on 16:9 and square. Dark and light."
+      "description": "Polar grid (rings and 30° spokes) with one tilted pink orbit and a white marker. Use for ecosystems: use cases, integrations or SDKs around one platform. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
     },
     {
       "name": "Grid/Constellation map",
@@ -113,7 +113,7 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "Curved celestial chart grid (declination arcs and meridians from an off-canvas pole) with a seeded star field and three accent constellations. Use for customer maps, community and pattern stories, and as a quiet texture behind section headers. Works in dark and light: stars use color/text/primary, so they print as deep-space dots on light."
+      "description": "Celestial chart arcs and meridians with a star field; constellations are hairlines with colored nodes on the stars. Use for customer, community and pattern stories. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
     },
     {
       "name": "Grid/Time rings",
@@ -127,7 +127,7 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "Concentric time-scale rings with tick marks; thick accent arcs show durations from seconds to years. Use for durability, uptime, long-running workflow and history/timeline stories. The center holds one stat. Square and 16:9. Dark and light."
+      "description": "Concentric time-scale rings with 12 ticks each; two pink arcs mark durations. Use for durability, uptime, long-running workflows and timelines; put one stat in the center. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
     },
     {
       "name": "Grid/Isometric depth",
@@ -141,7 +141,7 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "Isometric (30°) triangular lattice with outlined cubes in accent and structure colors. Use for architecture, layers and 'how it works' explainers, and as a technical texture in docs and one-pagers. Works especially well in light mode."
+      "description": "Isometric lattice (96px cells) with two outlined cubes and nodes on their corners. Use for architecture, layers and how-it-works explainers. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
     },
     {
       "name": "Grid/Wormhole tunnel",
@@ -155,7 +155,7 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "Rectangular perspective tunnel (nested frames plus converging rails) with an accent portal frame. Use for events, conference countdowns and 'through time and space' hero moments; center the headline in the portal. Dark first; in light mode the rails go quiet and only the portal stays strong."
+      "description": "Rectangular perspective tunnel with converging rails, nodes on the frame corners and crosshairs at the edges. Use for events, conference countdowns and stage screens; headline in the center. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
     },
     {
       "name": "Grid/Galaxy spiral",
@@ -169,7 +169,21 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "Phyllotaxis star field (golden angle 137.5°) with two accent spiral arms. Use for growth, scale and community stories, or as a rich cropped accent on social posts. Keep text off the dense core. Works in dark and light (dots use color/text/primary)."
+      "description": "Golden-angle star field with one pink spiral arm and nodes along it. Use for growth, scale and community stories, or as a cropped accent on social. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
+    },
+    {
+      "name": "Grid/Node field",
+      "type": "component",
+      "page": "02 · Grid exploration",
+      "pageId": "10:93",
+      "id": "39:3206",
+      "key": "3a516df9956940b13677fa967b11a4f31a7a1fda",
+      "size": [
+        1440,
+        810
+      ],
+      "frame": "Grid / 00 Components",
+      "description": "The Deck cover grid: thin grid/line cells (135px at 1440) on the right 60% of the canvas, scattered square nodes in node/teal (most), yellow, pink and orange, white crosshairs at the field corners and one white square marker. Use behind any hero, cover, social or event piece; the left 40% stays clear for type. Flip horizontally to put the field on the left. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
     },
     {
       "name": "Collage/Cutout",
@@ -609,7 +623,7 @@
         200
       ],
       "frame": "GFX / 02 Shapes",
-      "description": "Gradient planet, lime body with blue terminator. The default hero planet on dark backgrounds."
+      "description": "Gradient planet, lime body with blue terminator. The default hero planet on dark backgrounds. Flat illustration style: for Deck-style dark compositions prefer Atmosphere/Planet (moon with pink rim)."
     },
     {
       "name": "Shape/Planet/Blue",
@@ -623,7 +637,7 @@
         200
       ],
       "frame": "GFX / 02 Shapes",
-      "description": "Gradient planet in violet/blue. Use as the secondary planet next to a lime one, or alone on light backgrounds."
+      "description": "Gradient planet in violet/blue. Use as the secondary planet next to a lime one, or alone on light backgrounds. Flat illustration style: for Deck-style dark compositions prefer Atmosphere/Planet (moon with pink rim)."
     },
     {
       "name": "Shape/Planet/Pink",
@@ -637,7 +651,7 @@
         200
       ],
       "frame": "GFX / 02 Shapes",
-      "description": "Gradient planet in pink. Warm accent; pairs with lime sparkles."
+      "description": "Gradient planet in pink. Warm accent; pairs with lime sparkles. Flat illustration style: for Deck-style dark compositions prefer Atmosphere/Planet (moon with pink rim)."
     },
     {
       "name": "Shape/Planet/Sun",
@@ -651,7 +665,7 @@
         200
       ],
       "frame": "GFX / 02 Shapes",
-      "description": "Yellow-to-orange sun. Use for \"energy / launch\" moments, events and CTAs."
+      "description": "Yellow-to-orange sun. Use for \"energy / launch\" moments, events and CTAs. Flat illustration style: for Deck-style dark compositions prefer Atmosphere/Planet (moon with pink rim)."
     },
     {
       "name": "Shape/Glow orb",
@@ -861,7 +875,7 @@
         120
       ],
       "frame": "GFX / 02 Shapes",
-      "description": "Comet with fading lime tail and speed streaks. Signals momentum, launches, \"always running\". Rotate to follow reading direction."
+      "description": "Comet with a warm fading tail and speed streaks. For a photo-real look prefer Atmosphere/Shooting star; use this flat version on light or illustrated layouts."
     },
     {
       "name": "Shape/Orbit mark",
@@ -875,7 +889,7 @@
         320
       ],
       "frame": "GFX / 02 Shapes",
-      "description": "The Temporal \"orbit mark\": lime sun, three orbits and colored planets. Signature graphic for covers, section openers, event backdrops and stickers. Do not rearrange planets; scale as one unit."
+      "description": "The Temporal \"orbit mark\": a warm sun (node yellow → orange) with three thin pink orbits (color/orbit) and small node-coloured planets. Signature graphic for covers, section openers, backdrops and stickers. Scale as one unit; pair with Atmosphere/Starfield."
     },
     {
       "name": "Frame/Corner brackets",
@@ -937,16 +951,17 @@
       "id": "12:4790",
       "key": "ebf87d17eb9f3924280df9483cf9cdf43224ed05",
       "size": [
-        585,
+        784,
         27
       ],
       "frame": "GFX / 03 Frames & marks",
-      "description": "Small Space Mono tag for eyebrows, categories, event tracks and photo captions. Variants: Outline (default on dark), Solid (lime, highest emphasis, max one per layout), Ghost (subtle, color/overlay/subtle fill). Text is the Label property.",
+      "description": "Small Space Mono tag for eyebrows, categories, event tracks and CTAs. Variants: Outline (default on dark), Solid (lime, highest emphasis, CTA/tag only, max one per layout), Ghost (subtle, overlay/subtle), Blue (category tags such as WEBINAR, white text). Text is the Label property.",
       "variants": {
         "Style": [
           "Outline",
           "Solid",
-          "Ghost"
+          "Ghost",
+          "Blue"
         ]
       },
       "defaultVariant": "Style=Outline",
@@ -1350,6 +1365,246 @@
       "defaultVariant": "Size=1440×810"
     },
     {
+      "name": "Atmosphere/Starfield",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "39:2639",
+      "key": "9a324a7b19ce230da71ea5877903459c7e4d644a",
+      "size": [
+        1440,
+        810
+      ],
+      "frame": "GFX / 07 Atmosphere & marks",
+      "description": "Deck starfield photo over the near-black canvas (90%). Resizes to fill. Keep the canvas #141414 underneath."
+    },
+    {
+      "name": "Atmosphere/Glow warm",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "39:2643",
+      "key": "ef5a03ffec6a53850343911b3902963b232317f2",
+      "size": [
+        800,
+        760
+      ],
+      "frame": "GFX / 07 Atmosphere & marks",
+      "description": "Warm Deck glow: pink → orange → yellow gradient ellipse with Glow/Soft blur (180), the recipe from the Deck cover. Place large and partly off-canvas, usually bottom-left, 60–90% opacity. Never centre it behind text. Google Slides: export as PNG."
+    },
+    {
+      "name": "Atmosphere/Glow cool",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "39:2648",
+      "key": "01ad5efa337ea6d6a3f5a44baa27b53f1c3d7241",
+      "size": [
+        800,
+        760
+      ],
+      "frame": "GFX / 07 Atmosphere & marks",
+      "description": "Cool Deck glow: the Deck glow image (imageHash c21728…, pink/teal) in an ellipse with Glow/Soft blur (180). Place large and partly off-canvas, usually top-right, 45–70% opacity. Never centre it behind text. Google Slides: export as PNG."
+    },
+    {
+      "name": "Atmosphere/Asteroid",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "39:2653",
+      "key": "1a5a2528cc9741e759ad0b19aa1cf0d5f9bd0a35",
+      "size": [
+        300,
+        226
+      ],
+      "frame": "GFX / 07 Atmosphere & marks",
+      "description": "Engraved asteroid from the Deck (imageHash 759980…), blend Lighten so its black background disappears on dark canvases. Hero object: crop it off a top edge or corner, rotate freely. Dark backgrounds only."
+    },
+    {
+      "name": "Atmosphere/Planet",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "39:2658",
+      "key": "0f15b0b2cf50e074df0c735c9e2b168ad341f447",
+      "size": [
+        240,
+        240
+      ],
+      "frame": "GFX / 07 Atmosphere & marks",
+      "description": "Moon with a pink rim light and faint crater texture, like the moon on the Deck cover. Crop it off a bottom or side edge (show 40–70%). One per layout. Dark backgrounds."
+    },
+    {
+      "name": "Atmosphere/Shooting star",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "39:2663",
+      "key": "2653a248e926319766b26d814a8b9b8bd7c0d374",
+      "size": [
+        360,
+        140
+      ],
+      "frame": "GFX / 07 Atmosphere & marks",
+      "description": "Warm shooting star: a fading trail and a glowing four-point head, as on the Deck cover. Use once per composition, small, crossing empty sky diagonally. Rotate to taste."
+    },
+    {
+      "name": "Atmosphere/Holographic light",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "39:2670",
+      "key": "4742e7db600c7c0cd3d9b2590ff12f0f587bc1db",
+      "size": [
+        1440,
+        810
+      ],
+      "frame": "GFX / 07 Atmosphere & marks",
+      "description": "Light-background recipe: #F3F8F8 (color/bg/deep, Light mode locked) + holographic image (0a6928…) at 40% + one Deck glow in a corner + Texture/Noise. Use instead of flat white for light assets; add a grid in color/grid/line and pixel blocks along the edges."
+    },
+    {
+      "name": "Mark/Orbit arc",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "39:2676",
+      "key": "3e12ae71b0c9fa53b6f455997618067edfc2ae69",
+      "size": [
+        1600,
+        400
+      ],
+      "frame": "GFX / 07 Atmosphere & marks",
+      "description": "One thin pink orbit (color/orbit, 1.2px) sweeping across the composition, as on every Deck slide. Stretch the instance across the full frame width; keep exactly one per layout. Put a Mark/Marker on it."
+    },
+    {
+      "name": "Mark/Crosshair",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "39:2681",
+      "key": "9047215bbdd4add3645adbaa974e8d5d2606232c",
+      "size": [
+        17,
+        17
+      ],
+      "frame": "GFX / 07 Atmosphere & marks",
+      "description": "White + crosshair (color/text/primary, flips to ink in Light). Place on grid corners or frame corners, 2–3 per layout."
+    },
+    {
+      "name": "Mark/Marker",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "39:2687",
+      "key": "a4155c46f2f5a38295e5e1cfc7c7f48e14569f78",
+      "size": [
+        10,
+        10
+      ],
+      "frame": "GFX / 07 Atmosphere & marks",
+      "description": "Small white square that rides on the orbit arc or marks a point of interest. One per orbit."
+    },
+    {
+      "name": "Mark/Node",
+      "type": "set",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "39:2696",
+      "key": "e05e13fb4f33a0c0286e5ef28baa21d6aa81c827",
+      "size": [
+        92,
+        23
+      ],
+      "frame": "GFX / 07 Atmosphere & marks",
+      "description": "7×7 grid node in the four Deck node colours (color/node/*). Centre on grid intersections (offset −3px). Teal most often, then yellow; pink and orange sparingly. Leave many intersections empty. Never use as a big fill.",
+      "variants": {
+        "Color": [
+          "Teal",
+          "Yellow",
+          "Pink",
+          "Orange"
+        ]
+      },
+      "defaultVariant": "Color=Teal"
+    },
+    {
+      "name": "Pixel blocks/Stepped bars",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "40:2633",
+      "key": "6adf8e30c5f783793475d6033636be3de1894dd3",
+      "size": [
+        400,
+        184
+      ],
+      "frame": "GFX / 07 Atmosphere & marks",
+      "description": "Three stepped bars in muted block colours (slate, violet) ending in pops (orange, mint), plus a lime/blue base bar, as on the Deck LinkedIn/social slides. Anchor to an edge or corner, beside imagery; never behind text."
+    },
+    {
+      "name": "Pixel blocks/Edge stack",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "40:2644",
+      "key": "1fb3d286ffcfcdfccef634abbef4b1edf9030fbe",
+      "size": [
+        40,
+        320
+      ],
+      "frame": "GFX / 07 Atmosphere & marks",
+      "description": "Vertical stack that runs along a left or right edge (Deck social \"Never lose a workflow\" slide). Muted slate/violet/rose with an orange cap and a small checker. Stretch vertically to the frame height."
+    },
+    {
+      "name": "Pixel blocks/Timeline",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "40:2656",
+      "key": "daa8c57ec863bf2a81ff0b982439c88045951082",
+      "size": [
+        360,
+        120
+      ],
+      "frame": "GFX / 07 Atmosphere & marks",
+      "description": "Workflow/timeline blocks: short white bars plus a rose bar between a blue and a mint square (Deck social slide). Use as an abstract \"steps running\" graphic next to product messages."
+    },
+    {
+      "name": "Pixel blocks/Corner light",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "40:2671",
+      "key": "7f7e448baca158f6f81d05873b04ca0489cb80e2",
+      "size": [
+        240,
+        128
+      ],
+      "frame": "GFX / 07 Atmosphere & marks",
+      "description": "Corner cluster for light (holographic) layouts: lime, yellow, pink, violet, orange steps with a tiny checker, along a bottom or side edge (Deck events light banner)."
+    },
+    {
+      "name": "Texture/Grain",
+      "type": "set",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "50:2297",
+      "key": "3b02e585d331d7db5a4c269c6d03db115e63db18",
+      "size": [
+        880,
+        240
+      ],
+      "frame": "GFX / 08 Texture",
+      "description": "Film grain. Place as the TOP layer of an asset, resized to the full frame. Dark: Deck dust image Screen 35% + grain tile Soft light 80% (specks on black, grain on colour). Light: fine monotone noise 0.6, black 10%.",
+      "variants": {
+        "Mode": [
+          "Dark",
+          "Light"
+        ]
+      },
+      "defaultVariant": "Mode=Dark"
+    },
+    {
       "name": "Icon/Arrow right",
       "type": "component",
       "page": "06 · Components",
@@ -1442,10 +1697,10 @@
       "key": "113cda94c60e5fb3ab8b2d6272ce5600b9e860f2",
       "size": [
         1400,
-        187
+        212
       ],
       "frame": "Components / 02 Buttons",
-      "description": "Button. Style: Primary (lime, one per view), Secondary (outline), Ghost (surface fill, for busy/image backgrounds), Link (inline text action). Size M (nav, cards) or L (heroes, CTAs). Props: Label, Show icon, Icon (swap). Radius radius/sm; colors flip with the Color mode.",
+      "description": "Button, Deck style: sharp corners, Space Mono uppercase label (Eyebrow/S for M, Eyebrow/L for L). Primary = lime with ink label (one per view). Secondary = 1px outline. Ghost = #1E1E1E panel with hairline border. Link = mono text action. Props: Label, Show icon, Icon (swap).",
       "variants": {
         "Style": [
           "Primary",
@@ -1486,10 +1741,10 @@
       "key": "ff24c957a649290798c140664076573b3e173b48",
       "size": [
         1400,
-        148
+        152
       ],
       "frame": "Components / 03 Tags & eyebrows",
-      "description": "Tag / pill. Uppercase Space Mono (Eyebrow/S) on an accent fill, radius/full. Use for topics, content types and event labels. Max 2–3 per card. Blue/Violet use white text; others use color/on-accent. Outline for low emphasis.",
+      "description": "Tag, Deck style: square, small Space Mono uppercase with a square marker (\"■ WEBINAR\"). Lime = default/CTA-adjacent, Blue = category (Webinar, Event), Outline = low emphasis; other accents sparingly. Text color/text/on-light or on-dark. Props: Label, Show marker.",
       "variants": {
         "Color": [
           "Lime",
@@ -1508,6 +1763,12 @@
         "Label": {
           "key": "Label#12:27",
           "default": "Durable execution"
+        }
+      },
+      "bool": {
+        "Show marker": {
+          "key": "Show marker#56:0",
+          "default": true
         }
       }
     },
@@ -1557,10 +1818,10 @@
       "key": "9c6d8a501b591880b5b10b28bf7c162aec32198c",
       "size": [
         1500,
-        1006
+        1009
       ],
       "frame": "Components / 04 Cards",
-      "description": "Card. Type Feature (icon tile + title + text + link, for feature grids), Blog (16:9 image, tags, title, meta), Event (lime date band, Mono/Display date, register button), Resource (cover graphic, eyebrow, download link). Fixed 400 wide; set width to FILL inside grids. Props: Title, Description.",
+      "description": "Card, Deck style: #1E1E1E panel (color/bg/surface), 1px border/default, sharp corners. Feature (outlined icon tile, mint glyph), Blog (16:9 image, tags, title, meta), Event (dark date band, date in text/accent), Resource (night cover with grid lines, nodes and planet). Props: Title, Description.",
       "variants": {
         "Type": [
           "Feature",
@@ -1593,7 +1854,7 @@
         553
       ],
       "frame": "Components / 05 Stats & quotes",
-      "description": "Stat block. Line: 3px lime top rule, transparent, for rows of 3–4 stats on canvas. Filled: surface card for grids. Number uses Stat/Number; keep to ≤6 characters. Props: Number, Label.",
+      "description": "Stat block, Deck style: Inter Light Stat/Number, grey label. Line: thin grid/line top rule with a teal node at its start (sits on the grid). Filled: #1E1E1E panel with hairline border. Props: Number, Label.",
       "variants": {
         "Style": [
           "Line",
@@ -1717,7 +1978,7 @@
       "key": "4c353a9a6aaccd06163866a01f058efc26c23974",
       "size": [
         1504,
-        433
+        439
       ],
       "frame": "Components / 07 Navigation & footer",
       "description": "Website nav bar. Viewport Desktop (1440: logo, six links, Log in + Start for free) or Mobile (390: logo + menu icon). Style Solid (canvas fill + bottom border) or Transparent (over hero graphics/imagery). One Primary CTA only.",
@@ -1817,7 +2078,7 @@
       "key": "e3e41f87332f5e9bd8e24763cbae726618736b3d",
       "size": [
         3072,
-        2622
+        2737
       ],
       "frame": "Blocks / 01 Hero",
       "description": "Hero block, 1440 wide. Theme Dark/Light (Color mode), Graphic On (star field + ringed planet + orbit from 05 · Graphic elements; nav Transparent) or Off (nav Solid, type only). Edit Headline/Body text directly; keep one Primary button. Viewport: Desktop (1440) or Mobile (390, single column, 24px side padding).",
@@ -1846,7 +2107,7 @@
       "key": "680d72a7256c8babd17fde3e04b5fbfcf52d7433",
       "size": [
         3072,
-        4051
+        4059
       ],
       "frame": "Blocks / 02 Feature grid",
       "description": "Feature grid, 1440 wide: split header + 3×2 Card/Feature instances. Graphic On: crosshair grid + wireframe sphere top-right. Change card copy through the Card Title/Description props; swap the icon inside Icon tile. Viewport: Desktop (1440) or Mobile (390, single column, 24px side padding).",
@@ -1933,7 +2194,7 @@
       "key": "9597ab64f384d366749445a7da03707ae444aa9b",
       "size": [
         3072,
-        2595
+        2545
       ],
       "frame": "Blocks / 05 Stats",
       "description": "Stats, 1440 wide: H2 header + 3 Stat block (Line) instances. Graphic On: horizon arc (Shape/Arc/Half, scaled) + star field along the bottom. Numbers are placeholders; keep each ≤6 characters. Use 3 stats at 96px (4 do not fit 1440 at this size). Viewport: Desktop (1440) or Mobile (390, single column, 24px side padding).",
@@ -1962,7 +2223,7 @@
       "key": "a96cc35ab7141fb3957f6ce1955271b941e57f4a",
       "size": [
         3072,
-        5122
+        5132
       ],
       "frame": "Blocks / 06 CTA",
       "description": "CTA, 1440 wide: surface panel (border/default) with eyebrow, H1, Body/L and Primary + Secondary L buttons. Graphic On: glow orb, ringed planet, comet, pink planet inside the panel. Use as the last block before the footer. Panel: Surface (bordered surface panel) or Lime (color/accent/primary fill, all text color/text/on-light, inverted deep-space primary button). Use Lime once per page at most, for the loudest conversion moment. Viewport: Desktop (1440) or Mobile (390, single column, 24px side padding).",
@@ -1995,7 +2256,7 @@
       "key": "e5cb9fddd67c9aee34e2fc6a6f08e005b96cf345",
       "size": [
         3072,
-        3981
+        3990
       ],
       "frame": "Blocks / 07 Blog cards",
       "description": "Blog cards, 1440 wide: header (eyebrow + H2 + View all) and 3 Card/Blog instances. Graphic On: comet + crosshair field behind the header. Override Title and the Image fill per post. Viewport: Desktop (1440) or Mobile (390, single column, 24px side padding).",
