@@ -46,7 +46,7 @@ When a question is answered, the answer goes into the right doc or token, and th
 - **Q29 · Illustrator connector.** Build it now, or after the first print job goes through InDesign?
 
 ## Answered
-- **Q10 · Button and control shape** → sharp corners (`radius/none`) for buttons and every other UI control (switches, segmented pickers, inputs, selects, sliders, tags, chips, badges), like the cards and like temporal.io. Decided 2026-11-27.
+- **Q10 · Button and control shape** → no pills. Sharp corners (`radius/none`) for buttons and every other UI control (switches, segmented pickers, inputs, selects, sliders, tags), like the cards and like temporal.io. The one exception: status chips (Missing, Draft, Defined, New, Pass, Fail) stay pills (`radius/full`). Decided 2026-11-27.
 - **Brand Hub preview** → Vercel, team `info-matejtomancs-projects`, project `temporal-brand-hub`.
 - **CMYK values** → added (`tokens/print.md`, draft until proofed).
 - **Upscaling for print** → in the backlog.

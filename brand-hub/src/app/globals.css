@@ -24,9 +24,11 @@
   --sidebar-w: 248px;
   --content-max: 1120px;
   --focus-ring: var(--stroke-heavy) solid var(--ui-signal);
-  /* Every UI control is sharp: buttons, switches, segmented pickers, inputs, chips, marks.
-     Matches temporal.io and the Figma components (radius/none). Decorative circles stay round. */
+  /* No pills: every UI control is sharp (buttons, switches, segmented pickers, inputs, tags, marks),
+     like temporal.io and the Figma components (radius/none). The one exception is status chips
+     (.chip: Missing, Draft, Defined, New, Pass, Fail), which stay pills. Decorative circles stay round. */
   --control-radius: var(--radius-none);
+  --status-radius: var(--radius-full);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -142,7 +144,7 @@ input[type="range"]:focus-visible { outline: var(--focus-ring); outline-offset: 
 .seg input:checked + span { background: var(--color-text-primary); color: var(--color-text-inverse); border-color: var(--color-text-primary); }
 .seg input:focus-visible + span { outline: var(--focus-ring); outline-offset: 2px; }
 
-.chip { font-family: "Space Mono", monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 8px; border-radius: var(--control-radius); white-space: nowrap; border: var(--stroke-hairline) solid currentColor; }
+.chip { font-family: "Space Mono", monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 8px; border-radius: var(--status-radius); white-space: nowrap; border: var(--stroke-hairline) solid currentColor; }
 .chip-defined { background: var(--ui-primary); color: var(--ui-on-primary); border-color: var(--ui-primary-solid); }
 .chip-draft { background: var(--color-accent-yellow); color: var(--color-text-on-light); border-color: var(--color-accent-yellow); }
 .chip-missing { background: var(--color-accent-pink); color: var(--color-text-on-light); border-color: var(--color-accent-pink); }

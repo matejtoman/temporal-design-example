@@ -91,7 +91,7 @@ Light versions: set the frame's explicit variable mode for collection "Color" to
 
 ### Spacing & radius (collection "Spacing & Radius")
 `spacing/2xs` 4, `xs` 8, `sm` 12, `md` 16, `lg` 24, `xl` 32, `2xl` 48, `3xl` 64, `4xl` 96, `5xl` 128, `6xl` 160.
-`radius/none` 0, `sm` 4, `md` 8, `lg` 16, `full` 999. The brand is sharp: `none` for cards, panels, images and every UI control (buttons, inputs, switches, tags, chips, badges). `sm` only for code blocks and embedded UI mockups, `full` only for status dots and avatars.
+`radius/none` 0, `sm` 4, `md` 8, `lg` 16, `full` 999. The brand is sharp, with no pills: `none` for cards, panels, images and every UI control (buttons, inputs, switches, tags). `sm` only for code blocks and embedded UI mockups. `full` only for status chips (Missing, Draft, Defined, New, Pass, Fail), status dots and avatars.
 
 ### Text styles
 Display/XL 120, Display/L 96, Headline/H1 72, Headline/H2 56, Headline/H3 40, Headline/H4 28 (Inter Light/Regular),
