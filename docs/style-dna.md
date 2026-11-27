@@ -11,7 +11,7 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
 ## Base
 - **Background is near-black, neutral, not blue**: `#141414` (`night/900`, token `color/bg/canvas`), panels `#1E1E1E`
   (`night/800`). `#1F203F` Deep Space is a palette color, not a background.
-- **Grain on everything**: effect style `Texture/Noise` on the root frame of every asset (dark and light). It lifts blacks slightly; check the canvas still reads near-black.
+- **Grain on everything**: a `Texture/Grain` instance (page 05, set `50:2297`) as the **top layer** of every asset, resized to the full frame. `Mode=Dark`: Deck dust image, Screen 30%. `Mode=Light`: grain tile, Multiply 6%. Don't use the Figma noise effect (`Texture/Noise`, now deprecated and empty): it looks digital, turns into a maze at larger sizes and disappears on white.
 - **Atmosphere comes from imagery, not flat shapes**: a real starfield photo over the black, an engraved asteroid
   (blend `Lighten` so its black disappears), a planet/moon, a shooting star.
 - **Soft colour glows in corners**: the Deck's glow image (pink → orange → yellow, or teal), large and partly off-canvas,
@@ -46,13 +46,14 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
 ## Image hashes (Figma, reuse by `imageHash`)
 | Image | Hash | Use |
 |---|---|---|
-| **Starfield (use this)** | `4050d53cce354489a6665ca64d3e252bbf34a0ec` | Dark backgrounds: image fill with paint blend **Screen**, filters exposure 0.08 and shadows 1, over `#141414`. Copy the layer setup of Deck node `5:38240`, or use `Atmosphere/Starfield` (page 05, `39:2639`) |
-| Starfield (hidden in Deck) | `216dd6c791c75918ae39812e99b2d71160ead958` | Don't use as a plain Normal fill: it turns dark canvases mid-grey |
+| **Starfield** | `216dd6c791c75918ae39812e99b2d71160ead958` | Dark backgrounds, Normal at ~90% over `#141414`. Easiest: `Atmosphere/Starfield` (page 05, `39:2639`) |
+| Starfield (Deck's screen layer) | `4050d53cce354489a6665ca64d3e252bbf34a0ec` | Only as a paint with blend Screen exactly as Deck node `5:38240`; rendered white when moved into a component, so prefer the one above |
 | Starfield 2 | `541884b2c9162af8dc2913ab7f2c4c12cfbb7e95` | Texture over light (Exclusion, ~13%) |
 | Glow (pink/orange/teal) | `c21728b220006717f58e473d90d7e8c979e89f8d` | Corner glows, in an ellipse, 45–90% |
 | Asteroid (engraving) | `759980bf3c4a1406339d53b10699f1e65c610b3a` | Hero object, blend `Lighten` |
 | Holographic | `0a6928e52a048315c0820e4a138210bebb890d7c` | Light backgrounds at 40% over `#F3F8F8` |
-| Dust/grain overlay | `fa0e2a9709f5b25bf18db9548ba0af63928c0bab` | Optional texture overlay |
+| Dust/grain overlay | `fa0e2a9709f5b25bf18db9548ba0af63928c0bab` | Dark grain: Screen 30% (inside `Texture/Grain` Dark) |
+| Grain tile | `2f1cb95b62cdc74d5b6009cc7845c9c6405144d5` | Light grain: Tile 0.35, Multiply 6% (inside `Texture/Grain` Light) |
 | Speaker photo (sample) | `fc0123d6a4ed365cae490e4ca125f96d96d540d3` | Placeholder headshot only |
 
 ## Don't

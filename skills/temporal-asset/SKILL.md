@@ -37,7 +37,7 @@ Skill folder (`<skill>` below) = the folder this file is in. Repo root = the fol
 
 ## Style DNA (mandatory)
 Read `docs/style-dna.md` (repo root) before planning. Every variant must look like the brand Deck, not like flat UI:
-near-black `color/bg/canvas`, `Texture/Noise` effect style on the root frame, real starfield/asteroid/glow imagery from
+near-black `color/bg/canvas`, a `Texture/Grain` instance (Mode Dark/Light) as the top layer resized to the full frame (never the deprecated `Texture/Noise` effect), real starfield/asteroid/glow imagery from
 the Deck (copy `imageHash` from frame `5:38224`, see style-dna), thin `color/grid/line` grid on part of the canvas with
 scattered `color/node/*` squares (teal most), one `color/orbit` arc, one highlighted word (`color/accent/highlight` or a
 lime box). The LinkedIn cover style test (node `33:2452` on `10 · Generated`) is the reference to match.
