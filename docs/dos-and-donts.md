@@ -175,6 +175,13 @@ Clear space (half the mark height) and minimum size (96 px full logo, 24 px mark
 | Flatten atmosphere, grid and grain into one background image per layout, and keep text as editable placeholders. | Rebuild the grain or glows from Slides shapes. |
 | Give content slides lighter atmosphere than title slides. | Use a title-slide amount of atmosphere behind body text or charts. |
 
+## Deprecated
+Elements and patterns the team has retired. Don't use them, and replace any you find. Each entry has the date, what to use instead, and its changelog row in [figma-changelog.md](figma-changelog.md).
+
+| Retired | Since | Use instead |
+|---|---|---|
+| `Texture/Noise` effect style | 2026-11-27 | `Texture/Grain` |
+
 ## Not decided yet
 The full list, with recommendations and IDs to answer by, is in [open-questions.md](open-questions.md).
 - **(draft)** `color/accent/signal` is lime on dark, which contradicts "lime not for small decoration". Keep it, or remap it to mint?
