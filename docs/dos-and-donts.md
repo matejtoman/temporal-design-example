@@ -189,6 +189,7 @@ The full list, with recommendations and IDs to answer by, is in [open-questions.
 - **(draft)** Blue and violet as large text on dark (3.1 and 4.0:1 at most): allow or ban?
 - **(draft)** Collage on light backgrounds: allowed, or dark-only signature?
 - **(draft)** Orbit: the signature brand mark, or one element among many?
+- **(draft)** Grain over content boxes (Q30): keep grain as the top layer of everything, or put it under the content so cards, panels and inputs stay clean?
 - **(draft)** Slides: one direction or two, and the page size (1920×1080 or Google's 10×5.625 in)?
 - **Missing:** official Ziggy artwork and usage guide from the Temporal brand team (Ziggy isn't in the Figma file yet). Ask for approved poses and file formats.
 - **Missing:** logo clear space and minimum size, tone of voice, motion, print specs, photo licensing, Replay co-branding, social safe zones per platform.
