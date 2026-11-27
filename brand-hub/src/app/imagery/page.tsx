@@ -16,7 +16,7 @@ export default function ImageryPage() {
           "Treat photos the same way in one piece: Mono, Duotone (one accent) or Halftone, plus grain.",
           "People: real speakers, customers and team at Temporal events. Square crops, no rounded corners.",
           "Space photos: vintage NASA-era feel (film grain, warm blacks), not glossy sci-fi renders. The Deck starfield sits behind every dark asset.",
-          "Grain on top of everything (Texture/Grain). The engraved asteroid uses blend Lighten so its black disappears.",
+          "Grain (Texture/Grain) over the background and under the content, so cards and text boxes stay clean. The engraved asteroid uses blend Lighten so its black disappears.",
           "Text over an image always sits on color/overlay/scrim or a solid area.",
         ]} />
         <Rules kind="dont" items={["No stock photos of people pointing at screens.", "No glossy 3D astronauts or neon sci-fi cities.", "Don't use Replay's images in Temporal work."]} />

@@ -42,6 +42,10 @@ These apply to every asset, every format and every partner, with no exceptions f
 - Third-party logos (customers, partners) appear in white or ink only, never in their own brand colours, and only with approval.
 - The contrast audit and the asset lint flag colour that isn't bound to a token. Treat a flag as an error, not a warning.
 
+**Co-branding** (Replay, partners, customers)
+- Put the Temporal logo first, then a × in the middle, then the second logo. Both logos are the same visual height, with clear space around each.
+- Don't merge the two logos into one mark, and don't put the partner logo first.
+
 **Name and claims**
 - Write "Temporal", with a capital T, as a single word.
 - Don't change, abbreviate or pluralise the name, and don't use it as a verb.
@@ -51,14 +55,14 @@ These apply to every asset, every format and every partner, with no exceptions f
 - **One message per asset.** One headline, one supporting line, and as many CTAs as the channel allows (see the next section).
 - **One focal point.** Choose a hero object or a big headline, not both at full strength.
 - **Clear hierarchy.** Order is headline, then support, then label or CTA. Each level is clearly smaller or quieter than the one above.
-- **Align to the grid.** Every text block and image edge sits on the layout grid. Use the outer margins of 96 px on web, 128 px on slides and 64 px on social (these numbers are a draft).
+- **Align to the grid.** Every text block and image edge sits on the layout grid. Use the outer margins of 96 px on web, 128 px on slides and 64 px on social.
 - **Keep copy in the safe area.** Keep text and the logo out of platform UI zones. On stories, that's 250 px at the top and the bottom.
 - **Sharp corners, no pills.** Cards, panels, image frames and every UI control use `radius/none`, like temporal.io: buttons, switches, segmented pickers, inputs, selects, sliders and tags. The one pill exception is status chips, the small state labels such as Missing, Draft, Defined, New, Pass and Fail (`radius/full`). Status dots, avatars and decorative shapes (planets, glows, orbits) are round.
 - **Logo placement.** One logo per asset, usually in a top or bottom corner, with clear space of at least half the mark height on every side.
 - **Consistent left edge.** Default to left-aligned text. Centre it only on single-line titles and closing slides.
 - **Short lines.** Headlines are 2 to 3 lines at most. Body text is 45 to 75 characters per line, and no more than 3 lines on social.
 - **Leave breathing room.** Keep at least a third of the canvas calm: dark ground, starfield or grid only.
-- **Layer order is fixed.** Paint atmosphere first, then glow, structure, orbit, imagery, copy and pixel blocks, with grain always on top.
+- **Layer order is fixed.** Paint atmosphere first, then glow, structure, orbit, imagery and grain, then the content (panels, cards, copy) and pixel blocks. Grain never sits on a text box.
 - **Use few elements.** One hero object, one orbit, one or two glows and a few nodes. Leave something out if in doubt.
 - **Keep the format consistent.** In a campaign, keep the same accent colour, highlight method and layout across all sizes.
 - **Use real content.** Use no lorem ipsum and no placeholder faces in anything that ships.
@@ -94,6 +98,7 @@ Cosmic Pop is a **space** world. Every element in an asset has to belong to it.
 These are easy to make when you're not a designer, or when you ask an AI to "make it pop".
 - **Don't fill empty space.** Empty dark space is part of the look. Don't add text, icons or decorations because "it feels empty".
 - **Don't add more copy.** If the message doesn't fit in a headline and one line, the asset is the wrong format. Move the rest to the post copy, the page or the email.
+- **Keep the 70 / 20 / 10 colour ratio per composition.** About 70% base, 20% supporting colour and 10% accent.
 - **Don't use more than one accent colour.** Use one accent per asset (lime, mint, blue, pink…), plus the small node colours.
 - **Don't write headlines in ALL CAPS** and don't use exclamation marks. Caps are only for the small mono labels.
 - **Don't put emoji, hashtags or @handles in the image.** They belong in the post copy.
@@ -109,7 +114,7 @@ These are easy to make when you're not a designer, or when you ask an AI to "mak
 | Do | Don't |
 |---|---|
 | Start dark assets on near-black `#141414` (`color/bg/canvas`, night/900), with panels in `#1E1E1E` (night/800). | Use blue-black backgrounds. Deep Space `#1F203F` is a palette colour, not a background. |
-| Put a `Texture/Grain` instance on every asset as the **top layer**, stretched to the full frame: `Mode=Dark` on dark and `Mode=Light` on light. | Use the Figma noise effect or the deprecated `Texture/Noise`. It looks digital, turns into a maze at large sizes and disappears on white. |
+| Put a `Texture/Grain` instance on every asset, full frame, **under the content layer**: `Mode=Dark` on dark and `Mode=Light` on light. Cards, panels, inputs and other text boxes stay clean. | Use the Figma noise effect or the deprecated `Texture/Noise`. It looks digital, turns into a maze at large sizes and disappears on white. |
 | Make light assets on `#F3F8F8` with the holographic image at 40%, a glow and ink text `#171616`. | Use a flat white background with nothing on it. |
 
 ## Atmosphere
@@ -125,16 +130,16 @@ These are easy to make when you're not a designer, or when you ask an AI to "mak
 |---|---|
 | Use thin grid lines (1 px or less) in `color/grid/line` (white 16%), with big cells about ¼ of the height, usually on one side. | Use thick or bright grid lines, or cover the whole canvas with grid. |
 | Put small node squares (7×7 at 1600 px) on some intersections in teal, yellow, pink and orange, with teal most often. | Fill every intersection, or use node colours as big fills. |
-| Use **one** thin pink orbit arc (`color/orbit`, 1.2 px) across the composition. | Use several orbits, or let the orbit cross the headline or body text. |
+| Use at most **one** thin pink orbit arc (`color/orbit`, 1.2 px) across the composition, when it helps. It is one element among many, not a signature mark. | Use several orbits, or let the orbit cross the headline or body text. |
 | Add white `+` crosshairs at grid corners and a small white square on the orbit. | Scatter marks at random with no grid underneath. |
 | Make pixel blocks mostly muted (`block/slate`, `violet`, `rose`) with one or two pops. | Build pixel blocks only from bright colours, or with lime as the main tone. |
 
 ## Colour
 | Do | Don't |
 |---|---|
-| Use lime `#CFFF0D` for CTA buttons, tags and the highlight box. | Use lime everywhere, or for grids and small decoration. |
+| Use lime `#CFFF0D` for CTA buttons, tags and the highlight box. Small accents (lines, markers, stat rules) use `color/accent/signal`: mint on dark, blue on light. | Use lime everywhere, or for grids and small decoration. |
 | Use mint `#59FDA0` for the one highlighted word on dark. | Use mint on white, because it fails contrast. |
-| Use blue `#444CE7` for category tags (Webinar) with white text (`color/text/on-dark`). | Put dark text on blue or violet (2.6:1). |
+| Use blue `#444CE7` for category tags (Webinar) with white text (`color/text/on-dark`). | Put dark text on blue or violet (2.6:1), or use blue or violet as text on dark below 24 px. |
 | Use semantic tokens (`color/...`) so Dark and Light switch automatically. | Hardcode hex values, or set opacity on a bound paint by hand (use the alpha tokens instead). |
 
 ## Typography
@@ -152,7 +157,7 @@ These are easy to make when you're not a designer, or when you ask an AI to "mak
 |---|---|
 | Follow the collage 8-rule recipe (page 03): cut-out imagery, overlapping frames, labels, tape, on the Deck base. | Use a centred stock layout with no grid, orbit or imagery. |
 | Keep halftone and duotone treatments consistent within one asset. | Use the lime duotone rocket, lime stamps or hand-drawn node grids (removed in the restyle). |
-| On light backgrounds, use the light-friendly collage pieces (torn paper, stepped, arch). | Use Float tone (`Lighten` on black) on light backgrounds, where it doesn't work. |
+| Collage is allowed on light backgrounds: use the light-friendly pieces (torn paper, stepped, arch). | Use Float tone (`Lighten` on black) on light backgrounds, where it doesn't work. |
 
 ## Logo
 | Do | Don't |
@@ -160,7 +165,7 @@ These are easy to make when you're not a designer, or when you ask an AI to "mak
 | Use the `Logo/Temporal` component (page 06) or the Brand Hub export. It matches the official temporal.io SVG. | Redraw, retype or stretch the wordmark, or use a stand-in. |
 | Colour it with tokens (`color/text/primary` on dark, ink on light). | Recolour it in accent colours. |
 
-Clear space (half the mark height) and minimum size (96 px full logo, 24 px mark) are **drafts** from the Brand Hub. The full logo rules are listed under "Protect the brand" above.
+Clear space is half the mark height on every side. The minimum size is 96 px for the full logo and 24 px for the mark (decided 2026-11-28, Q21). The full logo rules are listed under "Protect the brand" above.
 
 ## Accessibility (WCAG 2.2 AA)
 | Do | Don't |
@@ -184,12 +189,5 @@ Elements and patterns the team has retired. Don't use them, and replace any you 
 
 ## Not decided yet
 The full list, with recommendations and IDs to answer by, is in [open-questions.md](open-questions.md).
-- **(draft)** `color/accent/signal` is lime on dark, which contradicts "lime not for small decoration". Keep it, or remap it to mint?
-- **(draft)** Colour ratio 70/20/10: per composition or per campaign?
-- **(draft)** Blue and violet as large text on dark (3.1 and 4.0:1 at most): allow or ban?
-- **(draft)** Collage on light backgrounds: allowed, or dark-only signature?
-- **(draft)** Orbit: the signature brand mark, or one element among many?
-- **(draft)** Grain over content boxes (Q30): keep grain as the top layer of everything, or put it under the content so cards, panels and inputs stay clean?
-- **(draft)** Slides: one direction or two, and the page size (1920×1080 or Google's 10×5.625 in)?
 - **Missing:** official Ziggy artwork and usage guide from the Temporal brand team (Ziggy isn't in the Figma file yet). Ask for approved poses and file formats.
-- **Missing:** logo clear space and minimum size, tone of voice, motion, print specs, photo licensing, Replay co-branding, social safe zones per platform.
+- **Missing:** tone of voice, motion, photo licensing, final print specs (printer and proof), social sizes and safe zones per platform.

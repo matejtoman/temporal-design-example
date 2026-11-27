@@ -3,7 +3,7 @@ import { asset } from "@/lib/asset";
 
 // Live, token-driven version of the Cosmic Pop style DNA (docs/style-dna.md):
 // near-black base + real starfield (holographic light in Light mode), thin grid on one side
-// with scattered colored nodes and crosshairs, one pink orbit arc, grain on top.
+// with scattered colored nodes and crosshairs, one pink orbit arc, grain over the background.
 const NODES: [number, number, "teal" | "yellow" | "pink" | "orange"][] = [
   [1, 1, "teal"], [3, 1, "yellow"], [2, 2, "teal"], [5, 2, "pink"], [1, 3, "orange"], [4, 3, "teal"], [6, 4, "teal"], [3, 4, "yellow"],
 ];

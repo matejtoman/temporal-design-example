@@ -10,7 +10,7 @@ export default function GfxPage() {
       </PageHeader>
 
       <Section title="Atmosphere and marks" eyebrow="Start here">
-        <p><code>Atmosphere/Starfield</code>, <code>Glow warm</code>, <code>Glow cool</code>, <code>Asteroid</code>, <code>Planet</code>, <code>Shooting star</code>, <code>Holographic light</code>; <code>Mark/Orbit arc</code>, <code>Crosshair</code>, <code>Marker</code>, <code>Node</code>. Finish every asset with <code>Texture/Grain</code> as the top layer.</p>
+        <p><code>Atmosphere/Starfield</code>, <code>Glow warm</code>, <code>Glow cool</code>, <code>Asteroid</code>, <code>Planet</code>, <code>Shooting star</code>, <code>Holographic light</code>; <code>Mark/Orbit arc</code>, <code>Crosshair</code>, <code>Marker</code>, <code>Node</code>. Put <code>Texture/Grain</code> over the background, under the content, so text boxes stay clean.</p>
         <FigmaFigure tall src="/figma/gfx-atmosphere.webp" alt="Atmosphere kit and marks: starfield, glows, asteroid, planet, shooting star, holographic light, orbit arc, crosshair, marker, nodes" caption="GFX / 07 Atmosphere & marks (scroll)" node="39:2633" />
       </Section>
 
