@@ -33,7 +33,7 @@ export function Sidebar() {
                   <li key={it.href}>
                     <Link href={it.href} aria-current={active ? "page" : undefined} className={active ? "active" : ""}>
                       {it.label}
-                      {it.badge && <span className="chip chip-missing">{it.badge}</span>}
+                      {it.badge && <span className={`chip ${it.badge === "New" ? "chip-defined" : "chip-missing"}`}>{it.badge}</span>}
                     </Link>
                   </li>
                 );

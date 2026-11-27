@@ -6,26 +6,35 @@ export default function GfxPage() {
   return (
     <>
       <PageHeader eyebrow="Graphics · 02" title="Graphic elements">
-        <p>53 ready-made pieces: patterns, planets and orbits, HUD frames, dividers and icons. Use them as they are (instances in Figma) instead of drawing your own.</p>
+        <p>Ready-made pieces: the <strong>atmosphere kit</strong> (starfield, glows, asteroid, planet, holographic light, grain) and marks, plus patterns, shapes, HUD frames, dividers and icons. Use instances in Figma instead of drawing your own.</p>
       </PageHeader>
+
+      <Section title="Atmosphere and marks" eyebrow="Start here">
+        <p><code>Atmosphere/Starfield</code>, <code>Glow warm</code>, <code>Glow cool</code>, <code>Asteroid</code>, <code>Planet</code>, <code>Shooting star</code>, <code>Holographic light</code>; <code>Mark/Orbit arc</code>, <code>Crosshair</code>, <code>Marker</code>, <code>Node</code>. Finish every asset with <code>Texture/Grain</code> as the top layer.</p>
+        <FigmaFigure tall src="/figma/gfx-atmosphere.jpg" alt="Atmosphere kit and marks: starfield, glows, asteroid, planet, shooting star, holographic light, orbit arc, crosshair, marker, nodes" caption="GFX / 07 Atmosphere & marks (scroll)" node="39:2633" />
+      </Section>
 
       <Section title="Patterns" eyebrow="10 seamless tiles">
         <p>Dot matrix, Star field, Crosshair grid, Node grid, Halftone gradient, Scanlines, Pixel stars, Orbit lines, Stipple noise, Diagonal hatch. 240 px transparent tiles.</p>
-        <FigmaFigure src="/figma/gfx-patterns.png" alt="Ten seamless pattern tiles" caption="GFX / 01 Patterns" node="12:1824" />
+        <FigmaFigure src="/figma/gfx-patterns.jpg" alt="Ten seamless pattern tiles" caption="GFX / 01 Patterns" node="12:1824" />
       </Section>
       <Section title="Shapes" eyebrow="20 shapes">
         <p>Planets, glow orb, ringed planet, wireframe sphere, orbits, sparkles, pixel shapes, arcs, comet and the <strong>Orbit mark</strong> (lime sun + planets).</p>
-        <FigmaFigure src="/figma/gfx-shapes.png" alt="Twenty space shapes: planets, orbits, sparkles, pixel shapes" caption="GFX / 02 Shapes" node="12:2545" />
+        <FigmaFigure src="/figma/gfx-shapes.jpg" alt="Twenty space shapes: planets, orbits, sparkles, pixel shapes" caption="GFX / 02 Shapes" node="12:2545" />
         <Callout tone="draft">Open question: is the Orbit mark an official brand mark or one graphic among many? (Rule 24.)</Callout>
       </Section>
       <Section title="Frames, marks, dividers and icons">
-        <FigmaFigure src="/figma/gfx-frames.png" alt="Corner brackets, registration mark, HUD, label tags, data callouts" caption="GFX / 03 Frames & marks" node="12:4744" />
-        <FigmaFigure src="/figma/gfx-dividers-icons.png" alt="Six dividers and twelve 24 px icons" caption="GFX / 04 Dividers & icons: 12 icons at 24 px, 1.5 stroke" node="12:4803" />
+        <FigmaFigure src="/figma/gfx-frames.jpg" alt="Corner brackets, registration mark, HUD, label tags, data callouts" caption="GFX / 03 Frames & marks" node="12:4744" />
+        <FigmaFigure src="/figma/gfx-dividers-icons.jpg" alt="Six dividers and twelve 24 px icons" caption="GFX / 04 Dividers & icons: 12 icons at 24 px, 1.5 stroke" node="12:4803" />
       </Section>
       <Section title="In use" eyebrow="Dark and light">
-        <FigmaFigure src="/figma/gfx-usage.png" alt="Example compositions using graphic elements in dark and light mode" caption="GFX / 05 Usage" node="12:5731" />
+        <div className="grid grid-2">
+          <FigmaFigure src="/figma/gfx-usage-dark.jpg" alt="Dark composition in the Deck cover style" caption="Usage · Dark (Deck cover)" node="12:5738" />
+          <FigmaFigure src="/figma/gfx-usage-light.jpg" alt="Light composition with holographic light" caption="Usage · Light (Deck social)" node="12:5839" />
+        </div>
         <Rules kind="do" items={[
-          "One hero shape plus a few small accents per piece.",
+          "One hero object (asteroid, planet) plus a few small accents per piece.",
+          "One soft corner glow, partly off-canvas. One orbit arc.",
           "Small accents (sparkles, markers, lines) use color/accent/signal so they show in Light mode.",
           "Patterns sit behind content at 40–70% layer opacity.",
         ]} />

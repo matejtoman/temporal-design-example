@@ -23,7 +23,7 @@ npm run lint:tokens  # fails on raw hex / rgb() / hsl() outside tokens/
 | Logo | `src/data/logo.ts`: paths exported from Figma `Logo/Temporal` (16:3252) with `exportAsync({format:'SVG_STRING'})`. Fills are applied from tokens at render time. |
 | Templates | `src/data/recipes.json`: the 20 `Card/Recipe` instances on Figma page 08 (text properties). |
 | Rules index | `src/data/rules.ts`: Figma page 04 › 08 Rules index. |
-| Images | `public/figma/`: screenshots of key frames from the Figma file (`get_screenshot`). Re-export when the file changes. |
+| Images | `public/figma/`: screenshots of key frames from the Figma file (`get_screenshot`), saved as JPEG (quality 62, max 1200 px; templates 640 px) to keep the repo small. Re-export when the file changes. |
 | Brand Agent formats | `src/data/formats.ts` mirrors `skills/temporal-asset/catalog/formats.json`. |
 
 ## Fonts

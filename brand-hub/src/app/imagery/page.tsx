@@ -15,13 +15,14 @@ export default function ImageryPage() {
         <Rules kind="do" items={[
           "Treat photos the same way in one piece: Mono, Duotone (one accent) or Halftone, plus grain.",
           "People: real speakers, customers and team at Temporal events. Square crops, no rounded corners.",
-          "Space photos: vintage NASA-era feel (film grain, warm blacks), not glossy sci-fi renders.",
+          "Space photos: vintage NASA-era feel (film grain, warm blacks), not glossy sci-fi renders. The Deck starfield sits behind every dark asset.",
+          "Grain on top of everything (Texture/Grain). The engraved asteroid uses blend Lighten so its black disappears.",
           "Text over an image always sits on color/overlay/scrim or a solid area.",
         ]} />
         <Rules kind="dont" items={["No stock photos of people pointing at screens.", "No glossy 3D astronauts or neon sci-fi cities.", "Don't use Replay's images in Temporal work."]} />
       </Section>
       <Section title="The full guide" eyebrow="From Figma">
-        <FigmaFigure tall src="/figma/imagery.png" alt="Imagery and illustration guide: materials, treatments, do and don't, recipes" caption="Foundations / 06 Imagery & illustration (scroll)" node="12:11190" />
+        <FigmaFigure tall src="/figma/imagery.jpg" alt="Imagery and illustration guide: materials, treatments, do and don't, recipes" caption="Foundations / 06 Imagery & illustration (scroll)" node="12:11190" />
       </Section>
     </>
   );
