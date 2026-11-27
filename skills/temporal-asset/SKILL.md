@@ -41,14 +41,23 @@ The default build (`references/layouts.md › Default Deck build`, all via kit h
 night `color/bg/canvas` (Light: `color/bg/deep`) → `Atmosphere/Starfield` rotated 180° (Light: `Atmosphere/Holographic light`)
 → one corner glow (`Atmosphere/Glow cool`/`warm`) → `Grid/Node field` or a `Grid/Horizon plane` floor → one `Mark/Orbit arc`
 → sparing imagery (`Atmosphere/Asteroid`, `Planet`, `Shooting star`) → Inter Light headline with **one** highlighted word
-(lime box or mint `color/accent/highlight`) → grey copy, lime CTA → one `Pixel blocks/*` → **`Texture/Grain` on top**.
+(lime box or mint `color/accent/highlight`) → grey copy → lime CTA **only where the channel allows one** → one `Pixel blocks/*` → **`Texture/Grain` on top**.
 Never the deprecated `Texture/Noise` effect style. Use library instances, not raw `imageHash` copies. References to match:
 the LinkedIn cover style test (node `33:2452` on `10 · Generated`) and the page 08 assets (`recipes.json › example`).
+
+## Brand rules (mandatory, they override recipes)
+Read `docs/dos-and-donts.md` (repo root) before planning. Three parts bind every variant:
+- **Channel rules.** The number of CTA buttons depends on the format: web banner or ad has exactly 1, web hero 1, slide 1 (closing slide only), one-pager 1 (as a URL or QR).
+  Social posts (square, portrait, story, LinkedIn 1200×627), event social, email headers, blog headers, backdrops, signage and badges get **no button**.
+  Some page 08 recipes (SO-01, SO-03, SO-06, EV-04–EV-07) still list `Button Primary L`. For social formats, drop the button and use a mono label or tag with the facts (date, time with time zone, place) instead. Put the CTA text in the report as suggested post copy.
+- **One world.** Only space-world objects (stars, planets, asteroids, rockets, satellites, astronauts, orbits, brand marks) plus product proof such as code windows. Use no objects from other themes and no mixed metaphors. If the request asks for one, say so in the report and offer a space-world alternative.
+- **Brand colours only.** Every colour comes from a `color/...` token or a library instance: no raw hex, no gradients you made yourself, no off-palette photo colours (use the mono, duotone or halftone treatments). Third-party logos are white or ink only.
+- **Protect the brand.** Use the logo component as is, text styles only, and Ziggy only as official artwork supplied by the user (never draw or generate Ziggy).
 
 ## Workflow
 
 ### 1 · Parse the request
-Extract: **format/size**, **message** (headline + support line + CTA), **lead device** (grid / collage / type / stat / quote / photo / perspective), **mode** (Dark default, Light), **accent** (lime default), facts (date, time, place, speakers, stats), audience.
+Extract: **format/size**, **message** (headline + support line + CTA, where the channel allows a button; otherwise the CTA becomes post copy), **lead device** (grid / collage / type / stat / quote / photo / perspective), **mode** (Dark default, Light), **accent** (lime default), facts (date, time, place, speakers, stats), audience.
 - Resolve the size from `catalog/formats.json` (`size`, `aliases`). Unknown size: use what was given and the nearest format's margins.
 - **Ask only if the format or the message is missing.** Everything else has a default. One short question, then build.
 - Brand Hub prompts arrive as labelled lines (`Format:`, `Message:`, `Lead:`, `Mode:`, `Accent:`, `Copy:`); take them literally.
@@ -56,7 +65,7 @@ Extract: **format/size**, **message** (headline + support line + CTA), **lead de
 ### 2 · Pick recipes and plan 3 variants
 - Find recipes for the format in `formats.json › recipes`, then read them in `recipes.json` (`lead`, `grid`, `elements`, `color`, `type`, `notes`). Recipes of a different size are fine to adapt; their `notes` hold hard-won rules (safe zones, max words).
 - Plan **3 variants that differ in lead device or composition**, not just color. The requested lead device is variant A; B and C are the two strongest contrasts to it (usually two Dark with different structure, e.g. floor vs node field, and one Holographic Light). Name them `A · <Lead>-led · <Mode/field>`, e.g. `B · Grid-led · Light`.
-- For each variant write down the components (ids from the quickref), text styles and color tokens before coding. Max one Primary button and one hero graphic per variant.
+- For each variant write down the components (ids from the quickref), text styles and color tokens before coding. Max one hero graphic per variant. Use the button count from the channel rules: 0 or 1, never more.
 
 ### 3 · Build
 One `use_figma` call per request is normal (all 3 variants; ~10–20 KB of code). Structure:
@@ -80,7 +89,7 @@ return { section: sec.id, A, B, C };
 
 ### 4 · Check every variant
 1. **Screenshot** each variant (`await node.screenshot({ scale: 0.4–0.5 })` in one call). Compare with `33:2452` and the matching page 08 example. Fix clipped or overflowing text, text crossing the orbit or horizon, glows behind body copy, two moons, cramped margins, default placeholder copy, and marks/labels sitting on a color they don't contrast with (the audit can't see vector marks). Targeted fixes only, then one re-screenshot.
-2. **Audit**: one `use_figma` call = the contents of `<repo>/figma-plugins/contrast-check/core.js` + `scripts/lint.figma.js` with `__SECTION_ID__` replaced. It returns per variant WCAG AA `pass/fail/check`, `rawPaints`, `unstyledText`, `grainOnTop` and `noiseStyle`. **Fix every fail, rawPaint, unstyledText and noiseStyle, and make `grainOnTop` true**, re-run until clean. `check` = text on an image or gradient: look at it; add a `color/overlay/scrim` panel behind the text if it is hard to read.
+2. **Audit**: one `use_figma` call = the contents of `<repo>/figma-plugins/contrast-check/core.js` + `scripts/lint.figma.js` with `__SECTION_ID__` replaced. It returns per variant WCAG AA `pass/fail/check`, `rawPaints`, `unstyledText`, `grainOnTop`, `noiseStyle`, `buttons` and `maxButtons` (from the channel rules, by frame size). **Fix every fail, rawPaint, offBrandGradient, unstyledText and noiseStyle, make `grainOnTop` true and keep `buttons` ≤ `maxButtons`**, re-run until clean. `check` = text on an image or gradient: look at it; add a `color/overlay/scrim` panel behind the text if it is hard to read.
 
 ### 5 · Report
 For the request, in chat:
