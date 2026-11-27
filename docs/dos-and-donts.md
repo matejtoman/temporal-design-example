@@ -34,13 +34,21 @@ These apply to every asset, every format and every partner, with no exceptions f
 - Don't apply Cosmic Pop treatments to Ziggy: no grain, halftone or duotone, and no cut-outs in collages.
 - Keep Ziggy whole and unobstructed. Don't crop Ziggy at the head or hide them behind text.
 
+**Colour**
+- Use only brand colours: the palette and night scale on page `04 · Foundations`, used through the `color/...` tokens. That rule covers every pixel, including text, shapes, gradients, glows, icons, charts and backgrounds.
+- Don't use colours that aren't in the palette: no "close enough" shades, no picker colours, no default Figma blue, no red/green traffic-light colours for charts.
+- Don't use gradients you made yourself. Use the library glows (`Atmosphere/Glow *`) or gradients whose every stop is a brand token.
+- Make photos and screenshots fit the palette: use the mono, duotone or halftone treatments from page 03, or choose images that already sit in the palette. Watch out for AI-generated imagery, which usually brings colours of its own.
+- Third-party logos (customers, partners) appear in white or ink only, never in their own brand colours, and only with approval.
+- The contrast audit and the asset lint flag colour that isn't bound to a token. Treat a flag as an error, not a warning.
+
 **Name and claims**
 - Write "Temporal", with a capital T, as a single word.
 - Don't change, abbreviate or pluralise the name, and don't use it as a verb.
 - Don't make up product claims, numbers or customer quotes. Use only approved copy and real data.
 
 ## Design rules
-- **One message per asset.** One headline, one supporting line and at most one CTA.
+- **One message per asset.** One headline, one supporting line, and as many CTAs as the channel allows (see the next section).
 - **One focal point.** Choose a hero object or a big headline, not both at full strength.
 - **Clear hierarchy.** Order is headline, then support, then label or CTA. Each level is clearly smaller or quieter than the one above.
 - **Align to the grid.** Every text block and image edge sits on the layout grid. Use the outer margins of 96 px on web, 128 px on slides and 64 px on social (these numbers are a draft).
@@ -54,6 +62,46 @@ These apply to every asset, every format and every partner, with no exceptions f
 - **Keep the format consistent.** In a campaign, keep the same accent colour, highlight method and layout across all sizes.
 - **Use real content.** Use no lorem ipsum and no placeholder faces in anything that ships.
 - **Check before export.** Run the contrast audit, the Font Swap plugin (Inter → Aeonik) and a screenshot review at 100%.
+
+## Channel rules: what belongs where
+A CTA button only makes sense where people can click it. On an image inside a feed, the click is the post itself, so the call to action goes in the post copy.
+
+| Channel | CTA button in the design | Rules |
+|---|---|---|
+| **Web banner / display ad** | **Exactly one** | Short headline (about 6 words), logo, one button. No body paragraph, no second link. |
+| **Web hero / landing section** | **One primary**, plus an optional text link | The button says what happens next ("Start free", "Register"). |
+| **LinkedIn, X, Instagram, Facebook feed posts** (square, portrait, 1200×627 link card) and **profile covers** (1584×396, 1500×500) | **None** | The CTA goes in the post copy or the platform's link preview. No fake buttons, no "click here", no long URLs in the image. |
+| **Stories** (1080×1920) | **None drawn** | Leave the bottom 250 px free for the platform's link sticker, and keep text out of the top 250 px. |
+| **Event social** (speaker card, countdown, agenda) | **None** | Show the facts instead: date, time with time zone, place, speaker. Put the registration link in the post. |
+| **Email header** | **None** | The button lives in the email body as HTML. Images can be blocked, so the header can't be the only place the message is. |
+| **Blog header** | **None** | The page already shows the title. Keep the image text short or leave it out. |
+| **Slides** | **Only on the closing slide** | One idea per slide. The closing slide can carry one next step or URL. |
+| **One-pager / print** | **One**, as a short URL or a QR code | People can't click paper. Spell out the URL (`temporal.io/...`) and add a QR code only if it is tested. |
+| **Stage backdrop, signage, badges** | **None** | They're read from a distance: big text, few words, no small print, no QR codes on a stage backdrop. |
+
+## Keep the theme: one world per asset
+Cosmic Pop is a **space** world. Every element in an asset has to belong to it.
+- **Do** use objects from that world: stars, planets, moons, asteroids, comets, orbits, rockets, satellites, astronauts, space-age photography and the brand marks (grid, nodes, pixel blocks).
+- **Do** include product proof when the message needs it, such as a code window, a workflow diagram or a UI screenshot. Frame it as part of the scene (mission control), not as a random object on top.
+- **Don't** mix in elements from other worlds: beaches, food, office stock photos, sports, cartoon animals, holiday clip art, emoji, 3D icons from other icon sets, generic AI-generated objects.
+- **Don't** mix metaphors in one asset, for example a rocket plus a lighthouse plus a puzzle piece. Choose one space metaphor and carry it through.
+- **Seasonal or partner themes** (holidays, Replay, a partner logo) are shown through the space world, for example a planet in the partner's colour or a constellation shaped like the date, never by switching worlds. Ziggy follows the brand team's own rules (see above).
+- If an idea needs an object from outside the space world to make sense, choose a different idea.
+
+## Common mistakes to avoid
+These are easy to make when you're not a designer, or when you ask an AI to "make it pop".
+- **Don't fill empty space.** Empty dark space is part of the look. Don't add text, icons or decorations because "it feels empty".
+- **Don't add more copy.** If the message doesn't fit in a headline and one line, the asset is the wrong format. Move the rest to the post copy, the page or the email.
+- **Don't use more than one accent colour.** Use one accent per asset (lime, mint, blue, pink…), plus the small node colours.
+- **Don't write headlines in ALL CAPS** and don't use exclamation marks. Caps are only for the small mono labels.
+- **Don't put emoji, hashtags or @handles in the image.** They belong in the post copy.
+- **Don't place text over faces** or over the busiest part of an image.
+- **Don't stretch or squash photos** or low-resolution screenshots. Crop them instead, and export at 2× for social and web.
+- **Don't put the logo twice**, and don't add a partner logo without approval.
+- **Always write event times with a time zone** (for example "10:00 PT / 18:00 GMT"). Temporal's audience is global.
+- **Don't use stock-photo clichés**: handshakes, people pointing at screens, glowing brains, padlocks, binary rain.
+- **Don't just scale one design to every format.** Build each format from its layout, with the same message, accent and hero.
+- **Ask, don't guess.** If the facts aren't there (date, speaker, URL), leave a clearly marked placeholder and ask. Don't invent them.
 
 ## Base and texture
 | Do | Don't |

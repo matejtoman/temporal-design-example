@@ -2,23 +2,38 @@
 // Audits every variant in one request section on "10 · Generated": WCAG contrast (core.js)
 // plus the token rules on the nodes the skill drew itself (no unbound solid paints, no text
 // without a text style; instances are skipped, they inherit the library's bindings) and the
-// Deck rules (Texture/Grain on top at full size, no Texture/Noise effect style).
+// Deck rules (Texture/Grain on top at full size, no Texture/Noise effect style), no off-brand colours
+// (unbound solids or gradient stops) and the CTA button count allowed for the format.
 const SECTION_ID = '__SECTION_ID__';
 const page = figma.root.children.find(p => p.name === '10 · Generated');
 await figma.setCurrentPageAsync(page);
 const sec = await figma.getNodeByIdAsync(SECTION_ID);
 const insideInstance = (n, root) => { for (let q = n.parent; q && q !== root; q = q.parent) if (q.type === 'INSTANCE') return true; return false; };
+// Channel rules (docs/dos-and-donts.md): CTA buttons allowed per format, keyed by frame size.
+// 0 = social, event social, email/blog headers, backdrops, signage, badges. 1 = web, slides (closing), print.
+const MAX_BUTTONS = { '1440x810': 1, '390x844': 1, '1920x1080': 1, '816x1056': 1, '794x1123': 1,
+  '1080x1080': 0, '1080x1350': 0, '1080x1920': 0, '1200x627': 0, '1600x900': 0, '1200x400': 0,
+  '3000x2000': 0, '600x900': 0, '1200x1800': 0, '1584x396': 0, '1500x500': 0 };
 const report = [];
 for (const v of sec.children) {
   if (v.type !== 'FRAME') continue;
   const a = await auditContrast(v, { level: 'AA', limit: 20 });
-  const rawPaints = [], unstyledText = [];
+  const rawPaints = [], unstyledText = [], offBrandGradients = [];
+  let buttons = 0;
   for (const n of v.findAll(() => true)) {
+    if (n.type === 'INSTANCE' && !insideInstance(n, v)) {
+      const mc = await n.getMainComponentAsync();
+      const setName = mc && mc.parent && mc.parent.type === 'COMPONENT_SET' ? mc.parent.name : (mc ? mc.name : n.name);
+      if (/^Button\b/.test(setName)) buttons++;
+    }
     if (n.type === 'INSTANCE' || insideInstance(n, v)) continue;
     const paints = [...(Array.isArray(n.fills) ? n.fills : []), ...(Array.isArray(n.strokes) ? n.strokes : [])];
+    // No off-brand colours: every solid and every gradient stop must be bound to a brand variable.
     if (paints.some(p => p.type === 'SOLID' && !(p.boundVariables && p.boundVariables.color))) rawPaints.push(n.id + ' ' + n.name);
+    if (paints.some(p => p.type && p.type.indexOf('GRADIENT') === 0 && p.gradientStops.some(s => !(s.boundVariables && s.boundVariables.color)))) offBrandGradients.push(n.id + ' ' + n.name);
     if (n.type === 'TEXT' && !n.textStyleId) unstyledText.push(n.id + ' ' + n.name);
   }
+  const maxButtons = MAX_BUTTONS[Math.round(v.width) + 'x' + Math.round(v.height)];
   // Deck rules: Texture/Grain is the top layer at full size; nothing uses the deprecated Texture/Noise effect style.
   const top = v.children[v.children.length - 1];
   const grainOnTop = !!(top && top.type === 'INSTANCE' && top.name === 'Texture/Grain' && Math.round(top.width) === Math.round(v.width) && Math.round(top.height) === Math.round(v.height));
@@ -27,6 +42,7 @@ for (const v of sec.children) {
     if (!n.effectStyleId) continue; const st = await figma.getStyleByIdAsync(n.effectStyleId);
     if (st && /noise/i.test(st.name)) noiseStyle.push(n.id + ' ' + n.name);
   }
-  report.push({ variant: v.name, id: v.id, ...a.counts, issues: a.results, rawPaints, unstyledText, grainOnTop, noiseStyle });
+  report.push({ variant: v.name, id: v.id, ...a.counts, issues: a.results, rawPaints, offBrandGradients, unstyledText, grainOnTop, noiseStyle,
+    buttons, maxButtons: maxButtons === undefined ? "unknown size: use the nearest format" : maxButtons });
 }
 return report;

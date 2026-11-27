@@ -39,6 +39,8 @@
 
 ## Audit
 - `rawPaints` counts unbound SOLID fills/strokes on nodes you drew (instances are skipped). Must be 0.
+- `offBrandGradients` counts gradients whose stops are not bound to brand tokens. Must be 0: use `Atmosphere/Glow *` instead.
+- `buttons` counts top-level `Button` instances; `maxButtons` comes from the frame size (social, headers, signage = 0; web, slides, print = 1).
 - `unstyledText` counts text without a text style. Must be 0.
 - `grainOnTop` must be true; `noiseStyle` must be empty.
 - `check` = text on an image/gradient: verify by eye and add a `color/overlay/scrim` panel if needed.
