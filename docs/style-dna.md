@@ -4,12 +4,14 @@ The source of truth for the look is the brand direction Deck (Figma page `01 · 
 and the current Temporal web (page `99 · Archive`). This file lists what makes an asset look like them.
 Measured from the Figma layers, not eyeballed.
 
-Reference build that follows these rules: LinkedIn cover style test on page `10 · Generated` (node `33:2452`).
+Reference builds: LinkedIn cover style test on page `10 · Generated` (node `33:2452`); page 05 usage compositions (Dark `12:5738`, Light `12:5839`).
+
+Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on page 05 (frame `39:2633`), `Grid/Node field` on page 02 (`39:3206`), `Pixel blocks/*` on page 05.
 
 ## Base
 - **Background is near-black, neutral, not blue**: `#141414` (`night/900`, token `color/bg/canvas`), panels `#1E1E1E`
   (`night/800`). `#1F203F` Deep Space is a palette color, not a background.
-- **Grain on everything**: effect style `Texture/Noise` on the root frame of every asset (dark and light).
+- **Grain on everything**: effect style `Texture/Noise` on the root frame of every asset (dark and light). It lifts blacks slightly; check the canvas still reads near-black.
 - **Atmosphere comes from imagery, not flat shapes**: a real starfield photo over the black, an engraved asteroid
   (blend `Lighten` so its black disappears), a planet/moon, a shooting star.
 - **Soft colour glows in corners**: the Deck's glow image (pink → orange → yellow, or teal), large and partly off-canvas,
@@ -44,7 +46,8 @@ Reference build that follows these rules: LinkedIn cover style test on page `10 
 ## Image hashes (Figma, reuse by `imageHash`)
 | Image | Hash | Use |
 |---|---|---|
-| Starfield (tall) | `216dd6c791c75918ae39812e99b2d71160ead958` | Dark backgrounds, `FILL`, 55–90% |
+| **Starfield (use this)** | `4050d53cce354489a6665ca64d3e252bbf34a0ec` | Dark backgrounds: image fill with paint blend **Screen**, filters exposure 0.08 and shadows 1, over `#141414`. Copy the layer setup of Deck node `5:38240`, or use `Atmosphere/Starfield` (page 05, `39:2639`) |
+| Starfield (hidden in Deck) | `216dd6c791c75918ae39812e99b2d71160ead958` | Don't use as a plain Normal fill: it turns dark canvases mid-grey |
 | Starfield 2 | `541884b2c9162af8dc2913ab7f2c4c12cfbb7e95` | Texture over light (Exclusion, ~13%) |
 | Glow (pink/orange/teal) | `c21728b220006717f58e473d90d7e8c979e89f8d` | Corner glows, in an ellipse, 45–90% |
 | Asteroid (engraving) | `759980bf3c4a1406339d53b10699f1e65c610b3a` | Hero object, blend `Lighten` |
