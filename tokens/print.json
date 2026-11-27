@@ -1,0 +1,705 @@
+{
+  "$generated": "tokens/print-cmyk.py",
+  "profiles": {
+    "GRACoL2006": "CoatedGRACoL2006.icc",
+    "FOGRA39": "CoatedFOGRA39.icc"
+  },
+  "colors": {
+    "brand/neptune-blue": {
+      "hex": "#434CE7",
+      "GRACoL2006": {
+        "cmyk": [
+          84,
+          71,
+          0,
+          0
+        ],
+        "totalInk": 155,
+        "rgbShift": 73
+      },
+      "FOGRA39": {
+        "cmyk": [
+          86,
+          72,
+          0,
+          0
+        ],
+        "totalInk": 158,
+        "rgbShift": 73
+      },
+      "outOfGamut": true
+    },
+    "brand/nebula-violet": {
+      "hex": "#6562D9",
+      "GRACoL2006": {
+        "cmyk": [
+          75,
+          67,
+          0,
+          0
+        ],
+        "totalInk": 142,
+        "rgbShift": 54
+      },
+      "FOGRA39": {
+        "cmyk": [
+          76,
+          68,
+          0,
+          0
+        ],
+        "totalInk": 144,
+        "rgbShift": 56
+      },
+      "outOfGamut": true
+    },
+    "brand/deep-space": {
+      "hex": "#1F203F",
+      "GRACoL2006": {
+        "cmyk": [
+          100,
+          100,
+          49,
+          57
+        ],
+        "totalInk": 306,
+        "rgbShift": 14
+      },
+      "FOGRA39": {
+        "cmyk": [
+          100,
+          96,
+          44,
+          62
+        ],
+        "totalInk": 302,
+        "rgbShift": 16
+      },
+      "outOfGamut": false
+    },
+    "brand/aurora-lime": {
+      "hex": "#CFFF0D",
+      "GRACoL2006": {
+        "cmyk": [
+          27,
+          0,
+          100,
+          0
+        ],
+        "totalInk": 127,
+        "rgbShift": 44
+      },
+      "FOGRA39": {
+        "cmyk": [
+          30,
+          0,
+          100,
+          0
+        ],
+        "totalInk": 130,
+        "rgbShift": 45
+      },
+      "outOfGamut": true
+    },
+    "brand/moonlight-white": {
+      "hex": "#F7FAFA",
+      "GRACoL2006": {
+        "cmyk": [
+          3,
+          2,
+          2,
+          0
+        ],
+        "totalInk": 7,
+        "rgbShift": 2
+      },
+      "FOGRA39": {
+        "cmyk": [
+          3,
+          2,
+          3,
+          0
+        ],
+        "totalInk": 8,
+        "rgbShift": 3
+      },
+      "outOfGamut": false
+    },
+    "brand/moondust-sage": {
+      "hex": "#DADFBF",
+      "GRACoL2006": {
+        "cmyk": [
+          16,
+          6,
+          29,
+          0
+        ],
+        "totalInk": 51,
+        "rgbShift": 1
+      },
+      "FOGRA39": {
+        "cmyk": [
+          18,
+          7,
+          31,
+          0
+        ],
+        "totalInk": 56,
+        "rgbShift": 2
+      },
+      "outOfGamut": false
+    },
+    "brand/solar-yellow": {
+      "hex": "#FFE44A",
+      "GRACoL2006": {
+        "cmyk": [
+          2,
+          6,
+          80,
+          0
+        ],
+        "totalInk": 88,
+        "rgbShift": 8
+      },
+      "FOGRA39": {
+        "cmyk": [
+          2,
+          7,
+          80,
+          0
+        ],
+        "totalInk": 89,
+        "rgbShift": 8
+      },
+      "outOfGamut": false
+    },
+    "brand/mars-orange": {
+      "hex": "#F86D43",
+      "GRACoL2006": {
+        "cmyk": [
+          0,
+          71,
+          76,
+          0
+        ],
+        "totalInk": 147,
+        "rgbShift": 11
+      },
+      "FOGRA39": {
+        "cmyk": [
+          0,
+          70,
+          76,
+          0
+        ],
+        "totalInk": 146,
+        "rgbShift": 12
+      },
+      "outOfGamut": false
+    },
+    "brand/stardust-lilac": {
+      "hex": "#F6BAF5",
+      "GRACoL2006": {
+        "cmyk": [
+          9,
+          31,
+          0,
+          0
+        ],
+        "totalInk": 40,
+        "rgbShift": 34
+      },
+      "FOGRA39": {
+        "cmyk": [
+          10,
+          35,
+          0,
+          0
+        ],
+        "totalInk": 45,
+        "rgbShift": 34
+      },
+      "outOfGamut": false
+    },
+    "brand/supernova-pink": {
+      "hex": "#F291C7",
+      "GRACoL2006": {
+        "cmyk": [
+          4,
+          54,
+          0,
+          0
+        ],
+        "totalInk": 58,
+        "rgbShift": 16
+      },
+      "FOGRA39": {
+        "cmyk": [
+          4,
+          56,
+          0,
+          0
+        ],
+        "totalInk": 60,
+        "rgbShift": 15
+      },
+      "outOfGamut": false
+    },
+    "night/950": {
+      "hex": "#0E0E0E",
+      "GRACoL2006": {
+        "cmyk": [
+          88,
+          79,
+          74,
+          99
+        ],
+        "totalInk": 340,
+        "rgbShift": 23
+      },
+      "FOGRA39": {
+        "cmyk": [
+          91,
+          79,
+          62,
+          98
+        ],
+        "totalInk": 330,
+        "rgbShift": 21
+      },
+      "outOfGamut": false
+    },
+    "night/900": {
+      "hex": "#141414",
+      "GRACoL2006": {
+        "cmyk": [
+          88,
+          78,
+          73,
+          98
+        ],
+        "totalInk": 337,
+        "rgbShift": 31
+      },
+      "FOGRA39": {
+        "cmyk": [
+          91,
+          79,
+          62,
+          98
+        ],
+        "totalInk": 330,
+        "rgbShift": 31
+      },
+      "outOfGamut": false
+    },
+    "night/800": {
+      "hex": "#1E1E1E",
+      "GRACoL2006": {
+        "cmyk": [
+          83,
+          75,
+          71,
+          93
+        ],
+        "totalInk": 322,
+        "rgbShift": 36
+      },
+      "FOGRA39": {
+        "cmyk": [
+          85,
+          76,
+          62,
+          94
+        ],
+        "totalInk": 317,
+        "rgbShift": 40
+      },
+      "outOfGamut": false
+    },
+    "night/700": {
+      "hex": "#2A2929",
+      "GRACoL2006": {
+        "cmyk": [
+          74,
+          71,
+          67,
+          81
+        ],
+        "totalInk": 293,
+        "rgbShift": 23
+      },
+      "FOGRA39": {
+        "cmyk": [
+          73,
+          68,
+          61,
+          84
+        ],
+        "totalInk": 286,
+        "rgbShift": 26
+      },
+      "outOfGamut": false
+    },
+    "night/500": {
+      "hex": "#767676",
+      "GRACoL2006": {
+        "cmyk": [
+          52,
+          44,
+          44,
+          20
+        ],
+        "totalInk": 160,
+        "rgbShift": 4
+      },
+      "FOGRA39": {
+        "cmyk": [
+          52,
+          42,
+          42,
+          27
+        ],
+        "totalInk": 163,
+        "rgbShift": 5
+      },
+      "outOfGamut": false
+    },
+    "night/300": {
+      "hex": "#BCBCBC",
+      "GRACoL2006": {
+        "cmyk": [
+          29,
+          23,
+          22,
+          1
+        ],
+        "totalInk": 75,
+        "rgbShift": 4
+      },
+      "FOGRA39": {
+        "cmyk": [
+          29,
+          23,
+          24,
+          4
+        ],
+        "totalInk": 80,
+        "rgbShift": 3
+      },
+      "outOfGamut": false
+    },
+    "neutral/100": {
+      "hex": "#F3F8F8",
+      "GRACoL2006": {
+        "cmyk": [
+          4,
+          1,
+          3,
+          0
+        ],
+        "totalInk": 8,
+        "rgbShift": 2
+      },
+      "FOGRA39": {
+        "cmyk": [
+          5,
+          2,
+          4,
+          0
+        ],
+        "totalInk": 11,
+        "rgbShift": 2
+      },
+      "outOfGamut": false
+    },
+    "neutral/200": {
+      "hex": "#DDE3E3",
+      "GRACoL2006": {
+        "cmyk": [
+          14,
+          7,
+          9,
+          0
+        ],
+        "totalInk": 30,
+        "rgbShift": 2
+      },
+      "FOGRA39": {
+        "cmyk": [
+          16,
+          8,
+          11,
+          0
+        ],
+        "totalInk": 35,
+        "rgbShift": 2
+      },
+      "outOfGamut": false
+    },
+    "node/teal": {
+      "hex": "#11C0BF",
+      "GRACoL2006": {
+        "cmyk": [
+          71,
+          0,
+          31,
+          0
+        ],
+        "totalInk": 102,
+        "rgbShift": 23
+      },
+      "FOGRA39": {
+        "cmyk": [
+          71,
+          0,
+          33,
+          0
+        ],
+        "totalInk": 104,
+        "rgbShift": 25
+      },
+      "outOfGamut": false
+    },
+    "node/yellow": {
+      "hex": "#FDC14E",
+      "GRACoL2006": {
+        "cmyk": [
+          0,
+          27,
+          78,
+          0
+        ],
+        "totalInk": 105,
+        "rgbShift": 6
+      },
+      "FOGRA39": {
+        "cmyk": [
+          0,
+          29,
+          79,
+          0
+        ],
+        "totalInk": 108,
+        "rgbShift": 9
+      },
+      "outOfGamut": false
+    },
+    "node/pink": {
+      "hex": "#DB4F90",
+      "GRACoL2006": {
+        "cmyk": [
+          9,
+          82,
+          5,
+          0
+        ],
+        "totalInk": 96,
+        "rgbShift": 6
+      },
+      "FOGRA39": {
+        "cmyk": [
+          9,
+          83,
+          6,
+          0
+        ],
+        "totalInk": 98,
+        "rgbShift": 7
+      },
+      "outOfGamut": false
+    },
+    "node/orange": {
+      "hex": "#F5784A",
+      "GRACoL2006": {
+        "cmyk": [
+          0,
+          66,
+          74,
+          0
+        ],
+        "totalInk": 140,
+        "rgbShift": 8
+      },
+      "FOGRA39": {
+        "cmyk": [
+          0,
+          65,
+          74,
+          0
+        ],
+        "totalInk": 139,
+        "rgbShift": 9
+      },
+      "outOfGamut": false
+    },
+    "brand/signal-mint": {
+      "hex": "#59FDA0",
+      "GRACoL2006": {
+        "cmyk": [
+          53,
+          0,
+          57,
+          0
+        ],
+        "totalInk": 110,
+        "rgbShift": 73
+      },
+      "FOGRA39": {
+        "cmyk": [
+          55,
+          0,
+          59,
+          0
+        ],
+        "totalInk": 114,
+        "rgbShift": 76
+      },
+      "outOfGamut": true
+    },
+    "muted/slate": {
+      "hex": "#374761",
+      "GRACoL2006": {
+        "cmyk": [
+          87,
+          71,
+          39,
+          29
+        ],
+        "totalInk": 226,
+        "rgbShift": 11
+      },
+      "FOGRA39": {
+        "cmyk": [
+          88,
+          70,
+          39,
+          32
+        ],
+        "totalInk": 229,
+        "rgbShift": 12
+      },
+      "outOfGamut": false
+    },
+    "muted/violet": {
+      "hex": "#595A99",
+      "GRACoL2006": {
+        "cmyk": [
+          77,
+          71,
+          7,
+          0
+        ],
+        "totalInk": 155,
+        "rgbShift": 6
+      },
+      "FOGRA39": {
+        "cmyk": [
+          78,
+          71,
+          9,
+          0
+        ],
+        "totalInk": 158,
+        "rgbShift": 7
+      },
+      "outOfGamut": false
+    },
+    "muted/rose": {
+      "hex": "#65474B",
+      "GRACoL2006": {
+        "cmyk": [
+          46,
+          68,
+          52,
+          45
+        ],
+        "totalInk": 211,
+        "rgbShift": 9
+      },
+      "FOGRA39": {
+        "cmyk": [
+          45,
+          66,
+          49,
+          51
+        ],
+        "totalInk": 211,
+        "rgbShift": 9
+      },
+      "outOfGamut": false
+    },
+    "night/600": {
+      "hex": "#5C5C5C",
+      "GRACoL2006": {
+        "cmyk": [
+          59,
+          51,
+          51,
+          36
+        ],
+        "totalInk": 197,
+        "rgbShift": 8
+      },
+      "FOGRA39": {
+        "cmyk": [
+          59,
+          50,
+          49,
+          42
+        ],
+        "totalInk": 200,
+        "rgbShift": 7
+      },
+      "outOfGamut": false
+    },
+    "brand/orbit-pink": {
+      "hex": "#F291C7",
+      "GRACoL2006": {
+        "cmyk": [
+          4,
+          54,
+          0,
+          0
+        ],
+        "totalInk": 58,
+        "rgbShift": 16
+      },
+      "FOGRA39": {
+        "cmyk": [
+          4,
+          56,
+          0,
+          0
+        ],
+        "totalInk": 60,
+        "rgbShift": 15
+      },
+      "outOfGamut": false
+    },
+    "night/ink": {
+      "hex": "#171616",
+      "GRACoL2006": {
+        "cmyk": [
+          87,
+          78,
+          73,
+          98
+        ],
+        "totalInk": 336,
+        "rgbShift": 35
+      },
+      "FOGRA39": {
+        "cmyk": [
+          91,
+          79,
+          62,
+          98
+        ],
+        "totalInk": 330,
+        "rgbShift": 35
+      },
+      "outOfGamut": false
+    }
+  }
+}
