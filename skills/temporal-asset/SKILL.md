@@ -1,0 +1,83 @@
+---
+name: temporal-asset
+description: Temporal asset generator. Builds finished, editable marketing assets (LinkedIn/social posts, stories, event graphics, blog and email headers, one-pagers, slides, banners) in the Temporal "Cosmic Pop" Figma file from the design system's own components, variables and text styles, always as 3 named variants, WCAG-audited. Also "address comments on <frame link>" to apply Figma comments to a generated asset. Use for any request like "make a LinkedIn banner for…", "event social for…", "blog header: …", "3 options for a webinar post", or prompts from the Temporal Brand Hub prompt builder.
+---
+
+# Temporal asset generator
+
+You turn a request ("LinkedIn banner 1200×627 announcing our Replay 2027 speakers, collage-led") into
+**3 named, editable variants** in Figma file `GnCOLptVmEvva3lS6BU3rT`, built only from library component
+instances, variables and text styles, then audit them and report.
+
+Skill folder (`<skill>` below) = the folder this file is in. Repo root = the folder that contains `figma-plugins/`.
+
+| File | Use |
+|---|---|
+| `catalog/formats.json` | Formats, sizes, margins, safe zones, which recipes fit |
+| `catalog/recipes.json` | 20 recipes from page 08 (lead, grid, elements, color, type, notes) + example asset node |
+| `catalog/components.json` | Every library component on pages 02/03/05/06/07: id, key, variants, text property keys, description |
+| `references/components-quickref.md` | The ~40 components you actually need, with ids and property keys. **Read this first**; open components.json only for something not listed |
+| `references/layouts.md` | Lead devices (grid / collage / type / stat / quote / photo / perspective) as placement recipes that worked |
+| `references/gotchas.md` | Plugin API and design-system traps found while testing. Read before your first build call |
+| `references/comment-mode.md` | The "address comments" workflow |
+| `scripts/kit.figma.js` | Helper prelude pasted at the top of every build call |
+| `scripts/lint.figma.js` | Audit block (paste after `figma-plugins/contrast-check/core.js`) |
+| `scripts/*.figma.js` + `build-catalog.mjs` | Regenerate the catalog (see README) |
+
+## Before the first Figma call
+1. Load the `figma:figma-use` and `figma:figma-generate-design` skills (mandatory for `use_figma`).
+2. `create_session` with fileKey `GnCOLptVmEvva3lS6BU3rT`; pass the sessionId on every call.
+3. Read `references/components-quickref.md`, `references/layouts.md`, `references/gotchas.md`, and `scripts/kit.figma.js`.
+
+## Hard rules
+- **Write only to page `10 · Generated`.** `k.generatedPage()` finds or creates it. Never edit, move or delete anything on pages 00–09 or 99. Reading them is fine.
+- **Only library instances, variables and text styles.** Every solid fill/stroke goes through `k.fill` / `k.stroke` / `k.rect` (bound variable); every text through `k.text` (text style). No raw hex, no `fontSize` overrides, no new styles, variables or components, no detaching instances. Simple token-bound frames, rectangles and ellipses (panels, markers, a code window) are allowed when no component exists; list them in the report.
+- **Real copy.** No lorem ipsum, no "Title", no component defaults left behind (check nested instances: Stat block's eyebrow says "Reliability" until you change it). If the request lacks a fact you need (date, time, speaker), write a plausible one and flag it in the report as **placeholder to confirm**.
+- Aeonik is not available to Figma MCP. Text styles use Inter/Space Mono; the team runs Font Swap → Aeonik before export.
+
+## Workflow
+
+### 1 · Parse the request
+Extract: **format/size**, **message** (headline + support line + CTA), **lead device** (grid / collage / type / stat / quote / photo / perspective), **mode** (Dark default, Light), **accent** (lime default), facts (date, time, place, speakers, stats), audience.
+- Resolve the size from `catalog/formats.json` (`size`, `aliases`). Unknown size: use what was given and the nearest format's margins.
+- **Ask only if the format or the message is missing.** Everything else has a default. One short question, then build.
+- Brand Hub prompts arrive as labelled lines (`Format:`, `Message:`, `Lead:`, `Mode:`, `Accent:`, `Copy:`); take them literally.
+
+### 2 · Pick recipes and plan 3 variants
+- Find recipes for the format in `formats.json › recipes`, then read them in `recipes.json` (`lead`, `grid`, `elements`, `color`, `type`, `notes`). Recipes of a different size are fine to adapt; their `notes` hold hard-won rules (safe zones, max words).
+- Plan **3 variants that differ in lead device or composition**, not just color. The requested lead device is variant A; B and C are the two strongest contrasts to it (usually one Dark, one Light or accent-field). Name them `A · <Lead>-led · <Mode/field>`, e.g. `B · Grid-led · Light`.
+- For each variant write down the components (ids from the quickref), text styles and color tokens before coding. Max one Primary button and one hero graphic per variant.
+
+### 3 · Build
+One `use_figma` call per request is normal (all 3 variants; ~10–20 KB of code). Structure:
+```js
+// <paste scripts/kit.figma.js without its comment header>
+const k = await kit();
+await k.generatedPage();
+const sec = k.section('YYYY-MM-DD · <Format W×H> · <Message>', W, H);   // today's date
+{ const v = k.variant(sec, 'A · Collage-led · Dark', W, H, 0, 'Dark'); /* … */ }
+{ const v = k.variant(sec, 'B · …', W, H, 1, 'Light'); /* … */ }
+{ const v = k.variant(sec, 'C · …', W, H, 2, 'Dark'); /* … */ }
+return { section: sec.id, A, B, C };
+```
+- Layer order = paint order: background graphics first (grid, pattern fill, glow orb), then collage pieces, then text and buttons last.
+- Use the format's margin (`formats.json › margin`) for every edge-aligned element; respect `safeZone`.
+- Group related text (eyebrow + headline + body + button) in `k.stack` auto-layout so it reflows.
+- A failed call rolls back completely; fix and re-run the whole call (no cleanup needed). If a call *succeeded* and you rebuild, delete the old section first or `k.section` returns the existing one.
+
+### 4 · Check every variant
+1. **Screenshot** each variant (`await node.screenshot({ scale: 0.4–0.5 })` in one call). Fix clipped or overflowing text, text crossing busy lines (horizons, constellation lines, rings), cramped margins, default placeholder copy, and marks/labels sitting on a color they don't contrast with (the audit can't see vector marks). Targeted fixes only, then one re-screenshot.
+2. **Audit**: one `use_figma` call = the contents of `<repo>/figma-plugins/contrast-check/core.js` + `scripts/lint.figma.js` with `__SECTION_ID__` replaced. It returns per variant WCAG AA `pass/fail/check`, `rawPaints` and `unstyledText`. **Fix every fail and every rawPaint/unstyledText**, re-run until all are 0. `check` = text on an image or gradient: look at it; add a `color/overlay/scrim` panel behind the text if it is hard to read.
+
+### 5 · Report
+For the request, in chat:
+- Link per variant: `https://www.figma.com/design/GnCOLptVmEvva3lS6BU3rT/Temporal-Design-System?node-id=<id with - instead of :>`; plus the section link.
+- Per variant: lead device, recipe(s) adapted (IDs), components used, mode/accent.
+- Audit counts per variant (pass / fail / check, rawPaints, unstyledText).
+- Placeholders to confirm (invented dates, numbers, names), token-built frames used, anything a designer should look at.
+- Always end with: **"Before export: run the Font Swap plugin (Inter → Aeonik) on the frame, then export."**
+
+## Comment mode
+Trigger: "address comments on <frame link>" (or "apply the feedback on …"). Follow `references/comment-mode.md`:
+read with `get_comments` (nodeId), change only what the comments ask, re-audit, add a change note in the section,
+and list per comment what changed so the user can resolve the threads (the Figma MCP cannot post replies).

@@ -1,0 +1,2048 @@
+{
+  "$generated": "2026-11-27",
+  "fileKey": "GnCOLptVmEvva3lS6BU3rT",
+  "usage": "All components live in this file, so instance them with (await figma.getNodeByIdAsync(id)) — a set needs .children.find(v => v.name === \"Prop=Value, ...\") or .defaultVariant, then .createInstance(). Set text with instance.setProperties({ [text.<Name>.key]: \"copy\" }).",
+  "pages": [
+    {
+      "id": "10:93",
+      "name": "02 · Grid exploration",
+      "count": 10
+    },
+    {
+      "id": "10:94",
+      "name": "03 · Collage explorations",
+      "count": 11
+    },
+    {
+      "id": "10:96",
+      "name": "05 · Graphic elements",
+      "count": 58
+    },
+    {
+      "id": "10:97",
+      "name": "06 · Components",
+      "count": 20
+    },
+    {
+      "id": "10:98",
+      "name": "07 · Content blocks",
+      "count": 8
+    }
+  ],
+  "count": 107,
+  "components": [
+    {
+      "name": "Grid/Golden spiral",
+      "type": "component",
+      "page": "02 · Grid exploration",
+      "pageId": "10:93",
+      "id": "12:4655",
+      "key": "09d1f14d18993767e196af892ab8733617a10144",
+      "size": [
+        1440,
+        810
+      ],
+      "frame": "Grid / 00 Components",
+      "description": "Golden ratio rectangle (1:1.618) subdivided into squares with a quarter-arc spiral in accent. Use for hero and cover layouts where one big message sits in the largest square and supporting content steps down in size. Best on 16:9 (web hero, slides, blog header). Works dark and light."
+    },
+    {
+      "name": "Grid/Fibonacci modular",
+      "type": "component",
+      "page": "02 · Grid exploration",
+      "pageId": "10:93",
+      "id": "12:4663",
+      "key": "0eb9218d3a28aea5b3fae84950d53f49725b0902",
+      "size": [
+        1440,
+        810
+      ],
+      "frame": "Grid / 00 Components",
+      "description": "Modular layout grid whose columns follow 1·1·2·3·5·8·13 and rows 1·1·2·3·5·8. The accent growth curve is a chain of quarter arcs, one per Fibonacci cell, so it grows by the same ratio as the grid. Use for bento feature grids, one-pagers and stat walls where content has a size hierarchy. Dark and light."
+    },
+    {
+      "name": "Grid/Horizon plane",
+      "type": "component",
+      "page": "02 · Grid exploration",
+      "pageId": "10:93",
+      "id": "12:4672",
+      "key": "01adf8ab1d5357bf169dc3edc59636a57077d983",
+      "size": [
+        1440,
+        810
+      ],
+      "frame": "Grid / 00 Components",
+      "description": "Perspective floor grid running to a single vanishing point on the horizon, with a rising planet arc and a star field above. Use for launch moments, event key visuals and 'the future' messaging. Text sits in the sky; cards can stand on the floor. Best on wide formats (web hero, backdrop, slides). Dark mode first."
+    },
+    {
+      "name": "Grid/Gravity well",
+      "type": "component",
+      "page": "02 · Grid exploration",
+      "pageId": "10:93",
+      "id": "12:4681",
+      "key": "35d56206074b808ea16fbb3fe62888c5042131d9",
+      "size": [
+        1440,
+        810
+      ],
+      "frame": "Grid / 00 Components",
+      "description": "Square grid that sags into a funnel around one mass, with an accent orbit and event-horizon ring at the bottom of the well. Use when one product or idea is the center of gravity (Temporal Cloud, a keynote, a single stat). Dark first; light works for diagrams."
+    },
+    {
+      "name": "Grid/Polar orbit",
+      "type": "component",
+      "page": "02 · Grid exploration",
+      "pageId": "10:93",
+      "id": "12:4691",
+      "key": "0cdc0f6e9352e143717cf0ff0e16170ef82ee2ad",
+      "size": [
+        1440,
+        810
+      ],
+      "frame": "Grid / 00 Components",
+      "description": "Polar coordinate grid (concentric rings and 15° spokes) with tilted accent orbits and nodes. Use to show an ecosystem: use cases, integrations or SDKs orbiting one platform. Works on 16:9 and square. Dark and light."
+    },
+    {
+      "name": "Grid/Constellation map",
+      "type": "component",
+      "page": "02 · Grid exploration",
+      "pageId": "10:93",
+      "id": "12:4701",
+      "key": "e01baf0194a308626c395b7dd035f420ec332197",
+      "size": [
+        1440,
+        810
+      ],
+      "frame": "Grid / 00 Components",
+      "description": "Curved celestial chart grid (declination arcs and meridians from an off-canvas pole) with a seeded star field and three accent constellations. Use for customer maps, community and pattern stories, and as a quiet texture behind section headers. Works in dark and light: stars use color/text/primary, so they print as deep-space dots on light."
+    },
+    {
+      "name": "Grid/Time rings",
+      "type": "component",
+      "page": "02 · Grid exploration",
+      "pageId": "10:93",
+      "id": "12:4711",
+      "key": "d380b4b1eb8a7ab721fffe53bda962ec87a87f2a",
+      "size": [
+        1440,
+        810
+      ],
+      "frame": "Grid / 00 Components",
+      "description": "Concentric time-scale rings with tick marks; thick accent arcs show durations from seconds to years. Use for durability, uptime, long-running workflow and history/timeline stories. The center holds one stat. Square and 16:9. Dark and light."
+    },
+    {
+      "name": "Grid/Isometric depth",
+      "type": "component",
+      "page": "02 · Grid exploration",
+      "pageId": "10:93",
+      "id": "12:4720",
+      "key": "493a81a1d31f2aa6035058ea050abe4b18883dc8",
+      "size": [
+        1440,
+        810
+      ],
+      "frame": "Grid / 00 Components",
+      "description": "Isometric (30°) triangular lattice with outlined cubes in accent and structure colors. Use for architecture, layers and 'how it works' explainers, and as a technical texture in docs and one-pagers. Works especially well in light mode."
+    },
+    {
+      "name": "Grid/Wormhole tunnel",
+      "type": "component",
+      "page": "02 · Grid exploration",
+      "pageId": "10:93",
+      "id": "12:4728",
+      "key": "96d42821727bdfad928badc79d2c69e79a4b3157",
+      "size": [
+        1440,
+        810
+      ],
+      "frame": "Grid / 00 Components",
+      "description": "Rectangular perspective tunnel (nested frames plus converging rails) with an accent portal frame. Use for events, conference countdowns and 'through time and space' hero moments; center the headline in the portal. Dark first; in light mode the rails go quiet and only the portal stays strong."
+    },
+    {
+      "name": "Grid/Galaxy spiral",
+      "type": "component",
+      "page": "02 · Grid exploration",
+      "pageId": "10:93",
+      "id": "12:4737",
+      "key": "815adfa106682761c95598a4e6d8b3879d4b7bd5",
+      "size": [
+        1440,
+        810
+      ],
+      "frame": "Grid / 00 Components",
+      "description": "Phyllotaxis star field (golden angle 137.5°) with two accent spiral arms. Use for growth, scale and community stories, or as a rich cropped accent on social posts. Keep text off the dense core. Works in dark and light (dots use color/text/primary)."
+    },
+    {
+      "name": "Collage/Cutout",
+      "type": "set",
+      "page": "03 · Collage explorations",
+      "pageId": "10:94",
+      "id": "12:5484",
+      "key": "d53f9ead3c7a0cbb27a7dcf9318556e13104fecc",
+      "size": [
+        1728,
+        3060
+      ],
+      "frame": "Collage / 03 Kit",
+      "description": "Shaped photo cutout, the core collage piece. Shape: Porthole (circle + ring; planets, hero subjects), Arch (rockets, vertical subjects), Torn paper (landscapes, moon surface; white paper edge), Stepped (pixel-stepped corners; tech/data subjects), Star (4-point accent; small sizes), Float (photo shot on pure black; LIGHTEN blend drops the black, dark grounds only). Tone: Mono (grayscale), Duotone (accent colour under a multiplied grayscale photo; rebind the solid fill to recolour), Halftone (grayscale + dot screen). Swap the photo on the layer \"Image\". 1 hero + 2–4 supports per composition. Light mode: the Torn paper \"Paper edge\" uses color/bg/inverse (white on dark); on Light grounds override it to color/accent/sage (or color/bg/canvas over a block). Float is dark-ground only.",
+      "variants": {
+        "Shape": [
+          "Porthole",
+          "Arch",
+          "Torn paper",
+          "Stepped",
+          "Star",
+          "Float"
+        ],
+        "Tone": [
+          "Mono",
+          "Duotone",
+          "Halftone"
+        ]
+      },
+      "defaultVariant": "Shape=Porthole, Tone=Mono"
+    },
+    {
+      "name": "Collage/Treatment",
+      "type": "set",
+      "page": "03 · Collage explorations",
+      "pageId": "10:94",
+      "id": "12:5506",
+      "key": "1183b10e0e18127355b23d66f48e9e3fa6fcb20c",
+      "size": [
+        1728,
+        1104
+      ],
+      "frame": "Collage / 03 Kit",
+      "description": "Approved photo treatments for collage imagery. Mono = grayscale +30% contrast (default). Duotone = brand accent under a multiplied grayscale photo (black shadows, accent highlights); one per composition. Halftone = grayscale with dot-screen tile (print feel). Grain = mono with film noise. Never use raw full-colour photos; that is Replay's look.",
+      "variants": {
+        "Treatment": [
+          "Mono",
+          "Duotone Lime",
+          "Duotone Blue",
+          "Duotone Pink",
+          "Duotone Orange",
+          "Duotone Lilac",
+          "Duotone Yellow",
+          "Halftone",
+          "Grain"
+        ]
+      },
+      "defaultVariant": "Treatment=Mono"
+    },
+    {
+      "name": "Collage/Label",
+      "type": "set",
+      "page": "03 · Collage explorations",
+      "pageId": "10:94",
+      "id": "12:7148",
+      "key": "828d14e0aeffde8ba60ea4664e4f71a1bd28fa06",
+      "size": [
+        1380,
+        50
+      ],
+      "frame": "Collage / 03 Kit",
+      "description": "Small Space Mono sticker label (uppercase). Use 1–3 per composition next to cutouts for timestamps, status (RUNNING / RETRY 03 · OK / COMPLETED), coordinates or event metadata. Lime = primary highlight; match other colours to the composition accent. White/Outline for neutral metadata.",
+      "variants": {
+        "Style": [
+          "Lime",
+          "Pink",
+          "Lilac",
+          "Yellow",
+          "White",
+          "Outline"
+        ]
+      },
+      "defaultVariant": "Style=Lime",
+      "text": {
+        "Text": {
+          "key": "Text#12:128",
+          "default": "T+00:12:04 · RUNNING"
+        }
+      }
+    },
+    {
+      "name": "Collage/Tape",
+      "type": "set",
+      "page": "03 · Collage explorations",
+      "pageId": "10:94",
+      "id": "12:7161",
+      "key": "5591d38818315bf4527179e5b94616f855dd8195",
+      "size": [
+        1082,
+        52
+      ],
+      "frame": "Collage / 03 Kit",
+      "description": "Translucent masking tape with zig-zag ends. Use to \"pin\" a cutout corner or a paper note to the canvas, rotated ±4–8°. Optional Space Mono text; clear it for plain tape.",
+      "variants": {
+        "Color": [
+          "Sage",
+          "Yellow",
+          "Lilac",
+          "Lime"
+        ]
+      },
+      "defaultVariant": "Color=Sage",
+      "text": {
+        "Text": {
+          "key": "Text#12:133",
+          "default": "MISSION LOG"
+        }
+      }
+    },
+    {
+      "name": "Collage/Ticket",
+      "type": "component",
+      "page": "03 · Collage explorations",
+      "pageId": "10:94",
+      "id": "12:7163",
+      "key": "ac1ba63485585981a5dd3a938009bb0d3a23604e",
+      "size": [
+        420,
+        150
+      ],
+      "frame": "Collage / 03 Kit",
+      "description": "Perforated ticket stub, Temporal's answer to Replay's badge/ticket motif. Use for event dates (Line 2 = date/time), run status or a CTA tag. One per composition, tilt ±3°. Stub stays Aurora Lime.",
+      "text": {
+        "Number": {
+          "key": "Number#12:134",
+          "default": "03"
+        },
+        "Line 1": {
+          "key": "Line 1#12:135",
+          "default": "WORKFLOW RUN · ORDER-8812"
+        },
+        "Line 2": {
+          "key": "Line 2#12:136",
+          "default": "T+00:12:04"
+        },
+        "Line 3": {
+          "key": "Line 3#12:137",
+          "default": "RETRY 03 · COMPLETED"
+        }
+      }
+    },
+    {
+      "name": "Collage/Stamp",
+      "type": "component",
+      "page": "03 · Collage explorations",
+      "pageId": "10:94",
+      "id": "12:7181",
+      "key": "e7186b39c453f6952e690cc5d8a7b6963b1e9b9a",
+      "size": [
+        200,
+        200
+      ],
+      "frame": "Collage / 03 Kit",
+      "description": "Round rubber-stamp seal in color/accent/signal (lime on dark, Neptune blue on light). Use once per composition as a \"verified / completed\" mark overlapping a cutout edge, rotated −8 to −15°. Center text: OK, 2027, 100%, a short number.",
+      "text": {
+        "Top": {
+          "key": "Top#12:138",
+          "default": "DURABLE"
+        },
+        "Center": {
+          "key": "Center#12:139",
+          "default": "OK"
+        },
+        "Bottom": {
+          "key": "Bottom#12:140",
+          "default": "EXECUTION"
+        }
+      }
+    },
+    {
+      "name": "Collage/Paper note",
+      "type": "component",
+      "page": "03 · Collage explorations",
+      "pageId": "10:94",
+      "id": "12:7187",
+      "key": "9873178af85d9247e822b300340fa8681c937011",
+      "size": [
+        440,
+        240
+      ],
+      "frame": "Collage / 03 Kit",
+      "description": "Torn paper scrap for a short quote, stat or note (max ~120 characters). Pin with Collage/Tape. Stays Moonlight White with dark text in both modes.",
+      "text": {
+        "Eyebrow": {
+          "key": "Eyebrow#12:141",
+          "default": "FIELD NOTE"
+        },
+        "Body": {
+          "key": "Body#12:142",
+          "default": "“Workflows that survive anything, from a pod restart to a re"
+        }
+      }
+    },
+    {
+      "name": "Collage/Block",
+      "type": "set",
+      "page": "03 · Collage explorations",
+      "pageId": "10:94",
+      "id": "12:7203",
+      "key": "351dcbceb0714f0d8eed341b891b43691809fadc",
+      "size": [
+        1442,
+        160
+      ],
+      "frame": "Collage / 03 Kit",
+      "description": "Flat colour block placed behind a cutout, offset by one grid module (48–96 px). Resize freely, keep sharp corners. One accent block colour per composition (plus lime if needed). Never gradients.",
+      "variants": {
+        "Color": [
+          "Lime",
+          "Blue",
+          "Violet",
+          "Pink",
+          "Orange",
+          "Lilac",
+          "Yellow",
+          "Sage"
+        ]
+      },
+      "defaultVariant": "Color=Lime"
+    },
+    {
+      "name": "Collage/Pixel steps",
+      "type": "set",
+      "page": "03 · Collage explorations",
+      "pageId": "10:94",
+      "id": "12:7252",
+      "key": "30e928093b36d74a8e304d5777395d3f7c80c67b",
+      "size": [
+        482,
+        96
+      ],
+      "frame": "Collage / 03 Kit",
+      "description": "Stepped pixel cluster (24 px squares) that breaks a cutout or block corner, a nod to Replay's glitch squares in flat brand colour. Place on a corner, rotate in 90° steps only. Max 2 per composition.",
+      "variants": {
+        "Color": [
+          "Lime",
+          "Pink",
+          "Blue",
+          "Orange"
+        ]
+      },
+      "defaultVariant": "Color=Lime"
+    },
+    {
+      "name": "Collage/Orbit",
+      "type": "component",
+      "page": "03 · Collage explorations",
+      "pageId": "10:94",
+      "id": "12:7253",
+      "key": "4db88d88b7c469fa15433f8db60897a4dd311c7c",
+      "size": [
+        560,
+        220
+      ],
+      "frame": "Collage / 03 Kit",
+      "description": "Thin elliptical orbit with a lime node and label. Wrap it around a Porthole cutout or connect two pieces to suggest movement across time. Scale freely; keep stroke 1–2 px.",
+      "text": {
+        "Label": {
+          "key": "Label#12:143",
+          "default": "ORBIT 02"
+        }
+      }
+    },
+    {
+      "name": "Collage/Node grid",
+      "type": "component",
+      "page": "03 · Collage explorations",
+      "pageId": "10:94",
+      "id": "12:7257",
+      "key": "e3562e7a6b8ed6b013329e25609e8b4f690be519",
+      "size": [
+        384,
+        288
+      ],
+      "frame": "Collage / 03 Kit",
+      "description": "Temporal node grid patch (96 px module, coloured intersection nodes) from the Cosmic Pop deck. Lay it under a collage so cutouts snap to modules; scale in 96 px steps. Replaces Replay's ruler lines."
+    },
+    {
+      "name": "Pattern/Dot matrix",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:1832",
+      "key": "ad10243d198eff70be55b7fcfe4dbc75a9915316",
+      "size": [
+        240,
+        240
+      ],
+      "frame": "GFX / 01 Patterns",
+      "description": "Seamless 240px dot grid, 12px pitch. Default quiet texture for cards, hero backgrounds and slide panels. Color: color/text/secondary."
+    },
+    {
+      "name": "Pattern/Star field",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:1840",
+      "key": "e3491c6ab81c87d38c9f86e8789bef7c9cbaeb66",
+      "size": [
+        240,
+        240
+      ],
+      "frame": "GFX / 01 Patterns",
+      "description": "Seamless random star field with a few lime sparkles. Use as deep-space background for heroes, event backdrops and social. Nothing crosses the tile edge, so it repeats cleanly. Small accents use color/accent/signal (lime on dark, Neptune blue on light)."
+    },
+    {
+      "name": "Pattern/Crosshair grid",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:1846",
+      "key": "cbc1f434ad3f7dd9a5be1ef159338458fe0b72ab",
+      "size": [
+        240,
+        240
+      ],
+      "frame": "GFX / 01 Patterns",
+      "description": "Seamless + marks on a 24px grid. Technical, blueprint feel; use behind data, stats and diagrams."
+    },
+    {
+      "name": "Pattern/Node grid",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:1868",
+      "key": "8b9e522b5d0d49a85cc3392f2040e07b836a4130",
+      "size": [
+        240,
+        240
+      ],
+      "frame": "GFX / 01 Patterns",
+      "description": "Seamless 60px line grid with colored nodes at intersections (from the Cosmic Pop texture slide). Signals \"connected system\"; good for architecture and workflow stories. Small accents use color/accent/signal (lime on dark, Neptune blue on light)."
+    },
+    {
+      "name": "Pattern/Halftone gradient",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:1874",
+      "key": "b2a553fd73c5fe781ad404a322725a687bc82c05",
+      "size": [
+        240,
+        240
+      ],
+      "frame": "GFX / 01 Patterns",
+      "description": "Halftone dots growing top to bottom. Tiles horizontally only; stretch the height or use as a band at the bottom of a hero or slide to fade into content."
+    },
+    {
+      "name": "Pattern/Scanlines",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:1880",
+      "key": "090a686ae461659c0f570ac0a767711182c67143",
+      "size": [
+        240,
+        240
+      ],
+      "frame": "GFX / 01 Patterns",
+      "description": "1px scanlines every 4px. Place over images or gradients for a retro screen / broadcast feel. Keep at the given low opacity."
+    },
+    {
+      "name": "Pattern/Pixel stars",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:1919",
+      "key": "4205cc5e0cb60d3f4c5d543a654ddabd7da387f1",
+      "size": [
+        240,
+        240
+      ],
+      "frame": "GFX / 01 Patterns",
+      "description": "8-bit pixel stars on an 8px grid in lime, pink, lilac and white. Playful, motion-friendly texture for social, events and the \"pop\" side of Cosmic Pop. Small accents use color/accent/signal (lime on dark, Neptune blue on light)."
+    },
+    {
+      "name": "Pattern/Orbit lines",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:1925",
+      "key": "9b9c71093b0ee63fca6df685879b02c16b0280fa",
+      "size": [
+        240,
+        240
+      ],
+      "frame": "GFX / 01 Patterns",
+      "description": "Concentric orbit rings centered on the tile corners; repeats into a ripple field. Use as subtle background for section intros and quote blocks."
+    },
+    {
+      "name": "Pattern/Stipple noise",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:1931",
+      "key": "c92b4706cb98680cac39d3c71a3e0a81f35e5d4b",
+      "size": [
+        240,
+        240
+      ],
+      "frame": "GFX / 01 Patterns",
+      "description": "Uniform stipple that reads as film grain or noise. Use over flat color blocks to add texture without an image. Vector, so it stays crisp in exports."
+    },
+    {
+      "name": "Pattern/Diagonal hatch",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:1937",
+      "key": "1661aeb8d74cdfacec1cd5567f83e29cc4066aa4",
+      "size": [
+        240,
+        240
+      ],
+      "frame": "GFX / 01 Patterns",
+      "description": "45° hatch lines every 10px. Use to mark an area (sidebar, offset block, collage backing) or as a texture strip."
+    },
+    {
+      "name": "Shape/Planet/Lime",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2553",
+      "key": "2b582adbe509b81bc4ca40fa4b79a1e1ece5c70e",
+      "size": [
+        200,
+        200
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Gradient planet, lime body with blue terminator. The default hero planet on dark backgrounds."
+    },
+    {
+      "name": "Shape/Planet/Blue",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2559",
+      "key": "c3398534ca4009fa8ee160eb4307f98446b3a37a",
+      "size": [
+        200,
+        200
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Gradient planet in violet/blue. Use as the secondary planet next to a lime one, or alone on light backgrounds."
+    },
+    {
+      "name": "Shape/Planet/Pink",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2565",
+      "key": "24300b4a70516647db2e86feb0e50fa9c8e4ce5c",
+      "size": [
+        200,
+        200
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Gradient planet in pink. Warm accent; pairs with lime sparkles."
+    },
+    {
+      "name": "Shape/Planet/Sun",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2571",
+      "key": "37c5e3a8c6f361316bca1a980f5b6536a87ba711",
+      "size": [
+        200,
+        200
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Yellow-to-orange sun. Use for \"energy / launch\" moments, events and CTAs."
+    },
+    {
+      "name": "Shape/Glow orb",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2577",
+      "key": "6c97f87aeb39512bed79d854dd7d8e89c4d8e20d",
+      "size": [
+        240,
+        240
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Soft blurred nebula orb (layer blur 32). Place behind cutouts, planets or headlines to add depth, like the 3D blur on the Texture slide. Overlap edges of frames. Google Slides cannot render layer blur: export this shape as a PNG (2x) and place it as an image."
+    },
+    {
+      "name": "Shape/Ringed planet",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2588",
+      "key": "7e7b7fd0be38e7ad2f83d912464b07e7689b99b2",
+      "size": [
+        280,
+        200
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Saturn-style planet with a lime ring passing behind and in front. Strong single hero shape for covers, event signage and social. Small accents use color/accent/signal (lime on dark, Neptune blue on light)."
+    },
+    {
+      "name": "Shape/Wireframe sphere",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2603",
+      "key": "b6113abc80832dac701fa89f56c21476e099b3a6",
+      "size": [
+        200,
+        200
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Wireframe globe in lime lines. Technical counterpart to the gradient planets; use with crosshair or node grid patterns."
+    },
+    {
+      "name": "Shape/Orbit/Ellipse",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2611",
+      "key": "fc2586edd644985e60c8ced1366cc28812807d99",
+      "size": [
+        320,
+        120
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Single tilted orbit with two bodies. Wrap it around a planet, a logo or a headline word to suggest motion."
+    },
+    {
+      "name": "Shape/Orbit/Atom",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2621",
+      "key": "e4a2ba54f56a7c4e8d4ce7981e47b83aea6bbb6c",
+      "size": [
+        200,
+        200
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Three crossing orbits around a lime core. Use for \"system / runtime / core\" ideas and as a small spot illustration."
+    },
+    {
+      "name": "Shape/Ring stack",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2634",
+      "key": "c5de9f1fd29c9aded84d82929610300391fb2aac",
+      "size": [
+        160,
+        200
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Stacked rings (coil). Reads as time, retries, durability. Use vertically beside text or as a column divider in collages."
+    },
+    {
+      "name": "Shape/Star/Sparkle",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2640",
+      "key": "5ca571a1f15b28636ff023765e9b164537fe4c19",
+      "size": [
+        64,
+        64
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Four-point sparkle. The main small accent: place 1–3 near headlines, planets or corners. Recolor via fill variable if needed. Small accents use color/accent/signal (lime on dark, Neptune blue on light)."
+    },
+    {
+      "name": "Shape/Star/Burst",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2646",
+      "key": "6fd62b4f2a09ad8b9fbe3707c41b42d364640cff",
+      "size": [
+        64,
+        64
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Eight-point burst. Use for highlights, \"new\" stickers and stat callouts."
+    },
+    {
+      "name": "Shape/Star/Twinkle",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2654",
+      "key": "fe80a96a54b4f28974efdc0c5a2b16c313272f1f",
+      "size": [
+        96,
+        96
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Cluster of three sparkles. Use as a ready-made accent group in corners of cards and slides."
+    },
+    {
+      "name": "Shape/Pixel/Star",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2668",
+      "key": "6a6846c78635be391313939b8a4421b0aeaf0202",
+      "size": [
+        40,
+        40
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "5×5 pixel star on an 8px grid. Pop/arcade accent; scale only in whole multiples (×2, ×3) to keep pixels crisp."
+    },
+    {
+      "name": "Shape/Pixel/Ring",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2713",
+      "key": "5406eb53c5585878b0a235004dcd297367056fb9",
+      "size": [
+        64,
+        64
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Pixel planet / donut in Neptune Blue (from the Motion slide). Use as a pixel-art planet or loading/orbit motif."
+    },
+    {
+      "name": "Shape/Pixel/Blocks",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2726",
+      "key": "136673a90404fef19c03a816af2427ee9541b479",
+      "size": [
+        160,
+        80
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Stepped pixel blocks with a checker and an orange key block (Texture slide). Use as a glitchy connector between image and text, or to anchor a corner."
+    },
+    {
+      "name": "Shape/Arc/Quarter",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2732",
+      "key": "aecc4169ca0ac32c88bd9122fed0e634e27be69b",
+      "size": [
+        160,
+        160
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Thick quarter arc. Frame a corner or echo a planet edge; pair with a planet of the same radius."
+    },
+    {
+      "name": "Shape/Arc/Half",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2741",
+      "key": "66b39855e221fa42374ceeeecbfaedfcaae9b58b",
+      "size": [
+        240,
+        128
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Half orbit arc with end nodes. Use as a trajectory between two items (e.g. \"from\" → \"to\"), or above a headline."
+    },
+    {
+      "name": "Shape/Comet",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2750",
+      "key": "844a0f1bca96b3f2e13f6889b8669e89c5f12a4e",
+      "size": [
+        280,
+        120
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "Comet with fading lime tail and speed streaks. Signals momentum, launches, \"always running\". Rotate to follow reading direction."
+    },
+    {
+      "name": "Shape/Orbit mark",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:2765",
+      "key": "c84222f3482ea90c25e94967c5e32fcd58f77eeb",
+      "size": [
+        320,
+        320
+      ],
+      "frame": "GFX / 02 Shapes",
+      "description": "The Temporal \"orbit mark\": lime sun, three orbits and colored planets. Signature graphic for covers, section openers, event backdrops and stickers. Do not rearrange planets; scale as one unit."
+    },
+    {
+      "name": "Frame/Corner brackets",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4755",
+      "key": "cc9e1762ebf358c60a27785ec681df46812c95f8",
+      "size": [
+        400,
+        240
+      ],
+      "frame": "GFX / 03 Frames & marks",
+      "description": "Four corner brackets that frame an image, video, stat or quote. Resize freely: corners are pinned. Default color text/primary; swap to accent/primary for emphasis."
+    },
+    {
+      "name": "Frame/Registration mark",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4762",
+      "key": "00675f0026ed5c7f580367b0544ed9326ef35f68",
+      "size": [
+        48,
+        48
+      ],
+      "frame": "GFX / 03 Frames & marks",
+      "description": "Printer registration mark. Place in 2–4 corners of a layout, or next to labels, for a print / technical feel."
+    },
+    {
+      "name": "Frame/HUD",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4774",
+      "key": "5373c15d54f83cbecca7f2c47e14c64e2b59dc7d",
+      "size": [
+        480,
+        300
+      ],
+      "frame": "GFX / 03 Frames & marks",
+      "description": "HUD / technical frame: corner brackets, tick ruler, side marks, status square and two Space Mono readouts (editable text properties). Use around a hero visual, product shot, speaker photo or key stat. Small accents use color/accent/signal (lime on dark, Neptune blue on light).",
+      "text": {
+        "Top label": {
+          "key": "Top label#12:113",
+          "default": "SYS·01 / DURABLE"
+        },
+        "Readout": {
+          "key": "Readout#12:114",
+          "default": "T+00:42:17"
+        }
+      }
+    },
+    {
+      "name": "Frame/Label tag",
+      "type": "set",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4790",
+      "key": "ebf87d17eb9f3924280df9483cf9cdf43224ed05",
+      "size": [
+        585,
+        27
+      ],
+      "frame": "GFX / 03 Frames & marks",
+      "description": "Small Space Mono tag for eyebrows, categories, event tracks and photo captions. Variants: Outline (default on dark), Solid (lime, highest emphasis, max one per layout), Ghost (subtle, color/overlay/subtle fill). Text is the Label property.",
+      "variants": {
+        "Style": [
+          "Outline",
+          "Solid",
+          "Ghost"
+        ]
+      },
+      "defaultVariant": "Style=Outline",
+      "text": {
+        "Label": {
+          "key": "Label#12:115",
+          "default": "Durable execution"
+        }
+      }
+    },
+    {
+      "name": "Frame/Data callout",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4797",
+      "key": "21399090eb62ec31d7535cca822cc1e822539e64",
+      "size": [
+        320,
+        96
+      ],
+      "frame": "GFX / 03 Frames & marks",
+      "description": "Leader line with a node and two text properties (label + value). Point at a detail of an image, planet or chart. Flip horizontally for left-pointing callouts. Small accents use color/accent/signal (lime on dark, Neptune blue on light).",
+      "text": {
+        "Label": {
+          "key": "Label#12:119",
+          "default": "P99 LATENCY"
+        },
+        "Value": {
+          "key": "Value#12:120",
+          "default": "Retries forever, safely"
+        }
+      }
+    },
+    {
+      "name": "Divider/Line",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4811",
+      "key": "048479d61a18c81872b09b070d602152cad9a85f",
+      "size": [
+        960,
+        1
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "1px hairline divider in border/default. Default section separator."
+    },
+    {
+      "name": "Divider/Dotted",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4817",
+      "key": "57c8a70653e48e0c50f568544a74d36b9a8a92d7",
+      "size": [
+        960,
+        2
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "Dotted divider (2px dots, 10px rhythm). Use between list items and in footers."
+    },
+    {
+      "name": "Divider/Ruler",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4824",
+      "key": "3bd6e6529781ea23bf210fe543e2c53acd7a4fb7",
+      "size": [
+        960,
+        17
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "Measurement ruler divider. Technical, timeline-like; use above stats, timelines and event agendas."
+    },
+    {
+      "name": "Divider/Orbit node",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4834",
+      "key": "e7ce52f250023e4f858b35fbc66f039b8b6aacc7",
+      "size": [
+        960,
+        24
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "Line with a lime orbit node in the center. Use as a hero/section transition or above a closing CTA. Small accents use color/accent/signal (lime on dark, Neptune blue on light)."
+    },
+    {
+      "name": "Divider/Pixel fade",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4879",
+      "key": "1b1dbf7207184f9bea2bfa3f609db9d3da7bdd53",
+      "size": [
+        960,
+        8
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "Row of pixel squares in accent colors fading left to right. Playful divider for social, events and newsletter sections."
+    },
+    {
+      "name": "Divider/Label",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4883",
+      "key": "ceb7f2411a10d672aafd633ac80b5aaf6d8f311f",
+      "size": [
+        960,
+        20
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "Centered Space Mono label between two hairlines. Use to open a section or number chapters in decks and one-pagers. Label is a text property; width is resizable.",
+      "text": {
+        "Label": {
+          "key": "Label#12:121",
+          "default": "// 02 · Section"
+        }
+      }
+    },
+    {
+      "name": "Icon/Planet",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4895",
+      "key": "62b13d4ad73e1956f314d2ba138bddbbd6f52acb",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "24px line icon, 1.5px stroke, round caps. Use for: space, product, platform. Size via icon/* tokens (sm 16, md 24, lg 32, xl 48); color via stroke variable (default text/primary)."
+    },
+    {
+      "name": "Icon/Orbit",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4904",
+      "key": "aefa75bb77607d83099752e3c7a8e2265ae67721",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "24px line icon, 1.5px stroke, round caps. Use for: systems, lifecycle, running workflows. Size via icon/* tokens (sm 16, md 24, lg 32, xl 48); color via stroke variable (default text/primary)."
+    },
+    {
+      "name": "Icon/Sparkle",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4911",
+      "key": "4c81994af97e5f365ab959c7ddf780c0d1b5f519",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "24px line icon, 1.5px stroke, round caps. Use for: new, highlights, AI. Size via icon/* tokens (sm 16, md 24, lg 32, xl 48); color via stroke variable (default text/primary)."
+    },
+    {
+      "name": "Icon/Rocket",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4920",
+      "key": "268c95f3d15aec6a7b3447383411fb2d9382f54a",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "24px line icon, 1.5px stroke, round caps. Use for: launch, get started, deploy. Size via icon/* tokens (sm 16, md 24, lg 32, xl 48); color via stroke variable (default text/primary)."
+    },
+    {
+      "name": "Icon/Satellite",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4929",
+      "key": "4009b4135a072f1306bb985434262f2c0b2da934",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "24px line icon, 1.5px stroke, round caps. Use for: integrations, cloud, signals. Size via icon/* tokens (sm 16, md 24, lg 32, xl 48); color via stroke variable (default text/primary)."
+    },
+    {
+      "name": "Icon/Comet",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4937",
+      "key": "95cde9df7aa09aa47973e163793fb0335393a05e",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "24px line icon, 1.5px stroke, round caps. Use for: speed, momentum, release. Size via icon/* tokens (sm 16, md 24, lg 32, xl 48); color via stroke variable (default text/primary)."
+    },
+    {
+      "name": "Icon/Moon",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4944",
+      "key": "6a0e4179681a491fc70340d84ed81d9fb4f6e9bc",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "24px line icon, 1.5px stroke, round caps. Use for: quiet periods, night jobs, long timers. Size via icon/* tokens (sm 16, md 24, lg 32, xl 48); color via stroke variable (default text/primary)."
+    },
+    {
+      "name": "Icon/Clock",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4952",
+      "key": "6c52527f2df22fe9470579ff042930954f1e7f0c",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "24px line icon, 1.5px stroke, round caps. Use for: time, schedules, durable timers. Size via icon/* tokens (sm 16, md 24, lg 32, xl 48); color via stroke variable (default text/primary)."
+    },
+    {
+      "name": "Icon/Retry",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4959",
+      "key": "424416646f2272544f970edf95adb20f3a18662c",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "24px line icon, 1.5px stroke, round caps. Use for: retries, reliability, durability. Size via icon/* tokens (sm 16, md 24, lg 32, xl 48); color via stroke variable (default text/primary)."
+    },
+    {
+      "name": "Icon/Workflow",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4969",
+      "key": "d137b51e55dfba9882a159524f75ffadf7bc4288",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "24px line icon, 1.5px stroke, round caps. Use for: workflows, orchestration, steps. Size via icon/* tokens (sm 16, md 24, lg 32, xl 48); color via stroke variable (default text/primary)."
+    },
+    {
+      "name": "Icon/Signal",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4977",
+      "key": "51c4600669185f8852bfb0d71c17292256526073",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "24px line icon, 1.5px stroke, round caps. Use for: events, signals, observability. Size via icon/* tokens (sm 16, md 24, lg 32, xl 48); color via stroke variable (default text/primary)."
+    },
+    {
+      "name": "Icon/Infinity",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "12:4984",
+      "key": "046f53bd5d141d3585b6e454a151a1e72d163a70",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "GFX / 04 Dividers & icons",
+      "description": "24px line icon, 1.5px stroke, round caps. Use for: durable execution, runs forever. Size via icon/* tokens (sm 16, md 24, lg 32, xl 48); color via stroke variable (default text/primary)."
+    },
+    {
+      "name": "Pattern/Dot matrix Fill",
+      "type": "set",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "16:3494",
+      "key": "3dde6c9c385ae713e4175e0bf285137a01a32c17",
+      "size": [
+        4634,
+        1146
+      ],
+      "frame": "GFX / 06 Pattern fills",
+      "description": "Full-bleed Dot matrix background, tiled from Pattern/Dot matrix (240px). Quiet default texture for heroes, cards and slide panels. Sizes: 1440×810 web hero, 1080×1080 social, 1920×1080 slides. Transparent; colors follow the frame's Dark/Light mode. Crop by resizing down; never scale up.",
+      "variants": {
+        "Size": [
+          "1440×810",
+          "1080×1080",
+          "1920×1080"
+        ]
+      },
+      "defaultVariant": "Size=1440×810"
+    },
+    {
+      "name": "Pattern/Star field Fill",
+      "type": "set",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "16:3857",
+      "key": "a78bbc360ca3f84e75dc46f7628f45310f6ab627",
+      "size": [
+        4634,
+        1146
+      ],
+      "frame": "GFX / 06 Pattern fills",
+      "description": "Full-bleed Star field background, tiled from Pattern/Star field (240px). Deep-space background for heroes, covers, event backdrops and social. Sizes: 1440×810 web hero, 1080×1080 social, 1920×1080 slides. Transparent; colors follow the frame's Dark/Light mode. Crop by resizing down; never scale up.",
+      "variants": {
+        "Size": [
+          "1440×810",
+          "1080×1080",
+          "1920×1080"
+        ]
+      },
+      "defaultVariant": "Size=1440×810"
+    },
+    {
+      "name": "Pattern/Node grid Fill",
+      "type": "set",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "16:5466",
+      "key": "8218d71faa4ed141b902713454bbab2a4ecf3b59",
+      "size": [
+        4634,
+        1146
+      ],
+      "frame": "GFX / 06 Pattern fills",
+      "description": "Full-bleed Node grid background, tiled from Pattern/Node grid (240px). Connected-system grid for architecture, workflow and platform stories. Sizes: 1440×810 web hero, 1080×1080 social, 1920×1080 slides. Transparent; colors follow the frame's Dark/Light mode. Crop by resizing down; never scale up.",
+      "variants": {
+        "Size": [
+          "1440×810",
+          "1080×1080",
+          "1920×1080"
+        ]
+      },
+      "defaultVariant": "Size=1440×810"
+    },
+    {
+      "name": "Pattern/Crosshair grid Fill",
+      "type": "set",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "16:5651",
+      "key": "d161cfbdb16c8b402cd0a96ef9cad96b896d96e1",
+      "size": [
+        4634,
+        1146
+      ],
+      "frame": "GFX / 06 Pattern fills",
+      "description": "Full-bleed Crosshair grid background, tiled from Pattern/Crosshair grid (240px). Technical blueprint feel behind stats, data and diagrams. Sizes: 1440×810 web hero, 1080×1080 social, 1920×1080 slides. Transparent; colors follow the frame's Dark/Light mode. Crop by resizing down; never scale up.",
+      "variants": {
+        "Size": [
+          "1440×810",
+          "1080×1080",
+          "1920×1080"
+        ]
+      },
+      "defaultVariant": "Size=1440×810"
+    },
+    {
+      "name": "Pattern/Stipple noise Fill",
+      "type": "set",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "16:5836",
+      "key": "ee7aa02d3f19c032cdf0ce2b1f91c7edfa276aff",
+      "size": [
+        4634,
+        1146
+      ],
+      "frame": "GFX / 06 Pattern fills",
+      "description": "Full-bleed Stipple noise background, tiled from Pattern/Stipple noise (240px). Film-grain texture over flat color blocks; adds depth without an image. Sizes: 1440×810 web hero, 1080×1080 social, 1920×1080 slides. Transparent; colors follow the frame's Dark/Light mode. Crop by resizing down; never scale up.",
+      "variants": {
+        "Size": [
+          "1440×810",
+          "1080×1080",
+          "1920×1080"
+        ]
+      },
+      "defaultVariant": "Size=1440×810"
+    },
+    {
+      "name": "Icon/Arrow right",
+      "type": "component",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:1592",
+      "key": "b4c5af4222b7a6b71f245d48e47e8a7e424a4029",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "Components / 01 Icons",
+      "description": "Arrow right icon, 20×20, 1.75 stroke bound to color/text/primary. Recolor the Glyph stroke per context."
+    },
+    {
+      "name": "Icon/Arrow up right",
+      "type": "component",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:1594",
+      "key": "97c7e87c744f180a929da9b336ff39f0474f0e9a",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "Components / 01 Icons",
+      "description": "Arrow up right icon, 20×20, 1.75 stroke bound to color/text/primary. Recolor the Glyph stroke per context."
+    },
+    {
+      "name": "Icon/Plus",
+      "type": "component",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:1596",
+      "key": "505aec23f3f51405b60c8abb148a7f34ec95570d",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "Components / 01 Icons",
+      "description": "Plus icon, 20×20, 1.75 stroke bound to color/text/primary. Recolor the Glyph stroke per context."
+    },
+    {
+      "name": "Icon/Play",
+      "type": "component",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:1598",
+      "key": "febf413185e99d665ec08e1b5142055b06db46aa",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "Components / 01 Icons",
+      "description": "Play icon, 20×20, 1.75 stroke bound to color/text/primary. Recolor the Glyph stroke per context."
+    },
+    {
+      "name": "Icon/Download",
+      "type": "component",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:1600",
+      "key": "8634664dafca8b6ad70e93eb0a38a52a955a5111",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "Components / 01 Icons",
+      "description": "Download icon, 20×20, 1.75 stroke bound to color/text/primary. Recolor the Glyph stroke per context."
+    },
+    {
+      "name": "Icon/Menu",
+      "type": "component",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "16:14307",
+      "key": "03ebede2f5d0cb82df9525c14bfd90d45938a229",
+      "size": [
+        24,
+        24
+      ],
+      "frame": "Components / 01 Icons",
+      "description": "Menu (hamburger) icon, 24×24 (icon/md), stroke/regular bound to color/text/primary. Used in Nav bar Viewport=Mobile."
+    },
+    {
+      "name": "Button",
+      "type": "set",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:1640",
+      "key": "113cda94c60e5fb3ab8b2d6272ce5600b9e860f2",
+      "size": [
+        1400,
+        187
+      ],
+      "frame": "Components / 02 Buttons",
+      "description": "Button. Style: Primary (lime, one per view), Secondary (outline), Ghost (surface fill, for busy/image backgrounds), Link (inline text action). Size M (nav, cards) or L (heroes, CTAs). Props: Label, Show icon, Icon (swap). Radius radius/sm; colors flip with the Color mode.",
+      "variants": {
+        "Style": [
+          "Primary",
+          "Secondary",
+          "Ghost",
+          "Link"
+        ],
+        "Size": [
+          "M",
+          "L"
+        ]
+      },
+      "defaultVariant": "Style=Primary, Size=M",
+      "text": {
+        "Label": {
+          "key": "Label#12:0",
+          "default": "Start for free"
+        }
+      },
+      "bool": {
+        "Show icon": {
+          "key": "Show icon#12:9",
+          "default": true
+        }
+      },
+      "swap": {
+        "Icon": {
+          "key": "Icon#12:18"
+        }
+      }
+    },
+    {
+      "name": "Tag",
+      "type": "set",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:1664",
+      "key": "ff24c957a649290798c140664076573b3e173b48",
+      "size": [
+        1400,
+        148
+      ],
+      "frame": "Components / 03 Tags & eyebrows",
+      "description": "Tag / pill. Uppercase Space Mono (Eyebrow/S) on an accent fill, radius/full. Use for topics, content types and event labels. Max 2–3 per card. Blue/Violet use white text; others use color/on-accent. Outline for low emphasis.",
+      "variants": {
+        "Color": [
+          "Lime",
+          "Blue",
+          "Violet",
+          "Yellow",
+          "Orange",
+          "Pink",
+          "Lilac",
+          "Sage",
+          "Outline"
+        ]
+      },
+      "defaultVariant": "Color=Lime",
+      "text": {
+        "Label": {
+          "key": "Label#12:27",
+          "default": "Durable execution"
+        }
+      }
+    },
+    {
+      "name": "Eyebrow",
+      "type": "set",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:1677",
+      "key": "0b523711f7aa232a80813586551507392769a6ce",
+      "size": [
+        1400,
+        86
+      ],
+      "frame": "Components / 03 Tags & eyebrows",
+      "description": "Eyebrow label above section headlines. Square lime marker + Space Mono uppercase. Tone Accent for primary sections, Muted for secondary. Size L for heroes/sections, S for cards.",
+      "variants": {
+        "Tone": [
+          "Accent",
+          "Muted"
+        ],
+        "Size": [
+          "L",
+          "S"
+        ]
+      },
+      "defaultVariant": "Tone=Accent, Size=L",
+      "text": {
+        "Label": {
+          "key": "Label#12:37",
+          "default": "Customer stories"
+        }
+      },
+      "bool": {
+        "Show marker": {
+          "key": "Show marker#12:42",
+          "default": true
+        }
+      }
+    },
+    {
+      "name": "Card",
+      "type": "set",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:2347",
+      "key": "9c6d8a501b591880b5b10b28bf7c162aec32198c",
+      "size": [
+        1500,
+        1006
+      ],
+      "frame": "Components / 04 Cards",
+      "description": "Card. Type Feature (icon tile + title + text + link, for feature grids), Blog (16:9 image, tags, title, meta), Event (lime date band, Mono/Display date, register button), Resource (cover graphic, eyebrow, download link). Fixed 400 wide; set width to FILL inside grids. Props: Title, Description.",
+      "variants": {
+        "Type": [
+          "Feature",
+          "Blog",
+          "Event",
+          "Resource"
+        ]
+      },
+      "defaultVariant": "Type=Feature",
+      "text": {
+        "Title": {
+          "key": "Title#12:73",
+          "default": "Code that survives anything"
+        },
+        "Description": {
+          "key": "Description#12:78",
+          "default": "Workflows resume exactly where they left off after crashes, "
+        }
+      }
+    },
+    {
+      "name": "Stat block",
+      "type": "set",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:2365",
+      "key": "f9b0447a666cd07a059cf53672828519b9ab2b51",
+      "size": [
+        800,
+        553
+      ],
+      "frame": "Components / 05 Stats & quotes",
+      "description": "Stat block. Line: 3px lime top rule, transparent, for rows of 3–4 stats on canvas. Filled: surface card for grids. Number uses Stat/Number; keep to ≤6 characters. Props: Number, Label.",
+      "variants": {
+        "Style": [
+          "Line",
+          "Filled"
+        ]
+      },
+      "defaultVariant": "Style=Line",
+      "text": {
+        "Number": {
+          "key": "Number#12:83",
+          "default": "99.99%"
+        },
+        "Label": {
+          "key": "Label#12:86",
+          "default": "Uptime SLA on Temporal Cloud, across every region"
+        }
+      }
+    },
+    {
+      "name": "Quote",
+      "type": "set",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:2382",
+      "key": "e1efea27253a3e6adb3018943b1e13d85a15bbde",
+      "size": [
+        1500,
+        788
+      ],
+      "frame": "Components / 05 Stats & quotes",
+      "description": "Quote / testimonial. Large: Quote style (40px), lime quote mark, for full-width testimonial blocks. Card: Body/L on surface, for testimonial grids. Swap the Avatar image fill. Props: Quote, Name, Role. Placeholder name — replace with the real customer.",
+      "variants": {
+        "Layout": [
+          "Large",
+          "Card"
+        ]
+      },
+      "defaultVariant": "Layout=Large",
+      "text": {
+        "Quote": {
+          "key": "Quote#12:89",
+          "default": "Durable execution is a core requirement for modern AI system"
+        },
+        "Name": {
+          "key": "Name#12:92",
+          "default": "Jordan Reyes"
+        },
+        "Role": {
+          "key": "Role#12:95",
+          "default": "Head of Platform, OpenAI"
+        }
+      }
+    },
+    {
+      "name": "Logo",
+      "type": "set",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:2846",
+      "key": "df52424cb34810be830edaa1cc46dbb851cda684",
+      "size": [
+        1400,
+        99
+      ],
+      "frame": "Components / 06 Logos",
+      "description": "Placeholder customer logo (fictional wordmarks, NOT real customers). Mark + wordmark in color/text/secondary so a wall reads as one tone. Replace with real customer SVGs, keep ~32px cap height.",
+      "variants": {
+        "Name": [
+          "Orbitly",
+          "Helixa",
+          "Quasar",
+          "Novalink",
+          "Pulsar",
+          "Vectra"
+        ]
+      },
+      "defaultVariant": "Name=Orbitly"
+    },
+    {
+      "name": "Logo wall",
+      "type": "set",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:2924",
+      "key": "654a203f63e04dbee58c4e8bdf2d6dfc9a9affea",
+      "size": [
+        1400,
+        629
+      ],
+      "frame": "Components / 06 Logos",
+      "description": "Logo wall. Row: one line of 6 logos, space-between, for the logo bar under heroes. Grid: 4×3 bordered cells for customer pages. Swap each Logo instance variant or replace with real SVGs.",
+      "variants": {
+        "Layout": [
+          "Row",
+          "Grid"
+        ]
+      },
+      "defaultVariant": "Layout=Row"
+    },
+    {
+      "name": "_Deprecated/Brand wordmark placeholder",
+      "type": "component",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:2930",
+      "key": "834eba453f3c0d08b1e5505ed3bca4a2d7c4c0f3",
+      "size": [
+        155,
+        35
+      ],
+      "frame": "Components / 07 Navigation & footer",
+      "deprecated": true,
+      "description": "DEPRECATED. Use Logo/Temporal (Type=Full, Color=Auto) instead. Kept only so instances on other pages do not break; delete once unused."
+    },
+    {
+      "name": "Nav bar",
+      "type": "set",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:2981",
+      "key": "4c353a9a6aaccd06163866a01f058efc26c23974",
+      "size": [
+        1504,
+        433
+      ],
+      "frame": "Components / 07 Navigation & footer",
+      "description": "Website nav bar. Viewport Desktop (1440: logo, six links, Log in + Start for free) or Mobile (390: logo + menu icon). Style Solid (canvas fill + bottom border) or Transparent (over hero graphics/imagery). One Primary CTA only.",
+      "variants": {
+        "Style": [
+          "Solid",
+          "Transparent"
+        ],
+        "Viewport": [
+          "Desktop",
+          "Mobile"
+        ]
+      },
+      "defaultVariant": "Style=Solid, Viewport=Desktop"
+    },
+    {
+      "name": "Footer/Link column",
+      "type": "component",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:2982",
+      "key": "e50d5b40e0ff4edd72c7e716c48213bb287f3a7c",
+      "size": [
+        200,
+        212
+      ],
+      "frame": "Components / 07 Navigation & footer",
+      "description": "Footer link column: Eyebrow/S heading + up to 6 Body/S links. Use 4–5 columns in Block/Footer.",
+      "text": {
+        "Heading": {
+          "key": "Heading#12:112",
+          "default": "Product"
+        }
+      }
+    },
+    {
+      "name": "Footer/Newsletter",
+      "type": "component",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:2989",
+      "key": "e59efb3a49ef6e4652a12d7d347c465e887f9d26",
+      "size": [
+        420,
+        162
+      ],
+      "frame": "Components / 07 Navigation & footer",
+      "description": "Footer newsletter signup: H4 title, Body/S line, input (border/strong outline) + Primary button. Static mock, not a form."
+    },
+    {
+      "name": "Footer/Bottom bar",
+      "type": "component",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "12:2999",
+      "key": "58794f12653a5871e9b376350224a28ae8f83264",
+      "size": [
+        1312,
+        61
+      ],
+      "frame": "Components / 07 Navigation & footer",
+      "description": "Footer bottom bar: legal links (Caption) left, social circles right, top border. 1312 wide (1440 minus 64 side padding)."
+    },
+    {
+      "name": "Logo/Temporal",
+      "type": "set",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "16:3252",
+      "key": "e6a189b0854f11c6ffb317038ed5346116adbc91",
+      "size": [
+        1000,
+        230
+      ],
+      "frame": "Components / 00b Logo",
+      "description": "Official Temporal logo (mark + wordmark), traced from the vector in the Deck (01 · Brand direction, node 5:41289, \"Website Primary Navigation - Example\"). VERIFY against the official SVG before production. Type: Full (mark + wordmark, 172×43) or Mark only (43×43). Color: On dark (color/text/on-dark, white), On light (color/text/on-light, deep space), Accent (lime mark color/accent/primary + white wordmark, dark backgrounds only), Auto (color/text/primary, flips with the Color mode; use in nav/footer components). Scale proportionally (hold Shift); keep clear space ≥ the mark height ÷ 2; minimum Full width 96px.",
+      "variants": {
+        "Type": [
+          "Full",
+          "Mark only"
+        ],
+        "Color": [
+          "On dark",
+          "On light",
+          "Accent",
+          "Auto"
+        ]
+      },
+      "defaultVariant": "Type=Full, Color=On dark"
+    },
+    {
+      "name": "Block/Hero",
+      "type": "set",
+      "page": "07 · Content blocks",
+      "pageId": "10:98",
+      "id": "12:6758",
+      "key": "e3e41f87332f5e9bd8e24763cbae726618736b3d",
+      "size": [
+        3072,
+        2622
+      ],
+      "frame": "Blocks / 01 Hero",
+      "description": "Hero block, 1440 wide. Theme Dark/Light (Color mode), Graphic On (star field + ringed planet + orbit from 05 · Graphic elements; nav Transparent) or Off (nav Solid, type only). Edit Headline/Body text directly; keep one Primary button. Viewport: Desktop (1440) or Mobile (390, single column, 24px side padding).",
+      "variants": {
+        "Theme": [
+          "Dark",
+          "Light"
+        ],
+        "Graphic": [
+          "On",
+          "Off"
+        ],
+        "Viewport": [
+          "Desktop",
+          "Mobile"
+        ]
+      },
+      "defaultVariant": "Theme=Dark, Graphic=On, Viewport=Desktop"
+    },
+    {
+      "name": "Block/Feature grid",
+      "type": "set",
+      "page": "07 · Content blocks",
+      "pageId": "10:98",
+      "id": "12:7125",
+      "key": "680d72a7256c8babd17fde3e04b5fbfcf52d7433",
+      "size": [
+        3072,
+        4051
+      ],
+      "frame": "Blocks / 02 Feature grid",
+      "description": "Feature grid, 1440 wide: split header + 3×2 Card/Feature instances. Graphic On: crosshair grid + wireframe sphere top-right. Change card copy through the Card Title/Description props; swap the icon inside Icon tile. Viewport: Desktop (1440) or Mobile (390, single column, 24px side padding).",
+      "variants": {
+        "Theme": [
+          "Dark",
+          "Light"
+        ],
+        "Graphic": [
+          "On",
+          "Off"
+        ],
+        "Viewport": [
+          "Desktop",
+          "Mobile"
+        ]
+      },
+      "defaultVariant": "Theme=Dark, Graphic=On, Viewport=Desktop"
+    },
+    {
+      "name": "Block/Logo bar",
+      "type": "set",
+      "page": "07 · Content blocks",
+      "pageId": "10:98",
+      "id": "12:7839",
+      "key": "992e4dd39f1b368a5ecf7db096979024d126b2c6",
+      "size": [
+        3072,
+        1103
+      ],
+      "frame": "Blocks / 03 Logo bar",
+      "description": "Logo bar, 1440 wide, ~260 tall. Eyebrow (Muted) + Logo wall Row. Graphic On: dot-matrix + sparkle bookends. Swap Logo instances for real customer SVGs. Viewport: Desktop (1440) or Mobile (390, single column, 24px side padding).",
+      "variants": {
+        "Theme": [
+          "Dark",
+          "Light"
+        ],
+        "Graphic": [
+          "On",
+          "Off"
+        ],
+        "Viewport": [
+          "Desktop",
+          "Mobile"
+        ]
+      },
+      "defaultVariant": "Theme=Dark, Graphic=On, Viewport=Desktop"
+    },
+    {
+      "name": "Block/Testimonial",
+      "type": "set",
+      "page": "07 · Content blocks",
+      "pageId": "10:98",
+      "id": "12:7998",
+      "key": "7907e902c58f9223eb7dfc993edd519d5274d278",
+      "size": [
+        3072,
+        2694
+      ],
+      "frame": "Blocks / 04 Testimonial",
+      "description": "Testimonial, 1440 wide. Quote (Large) + 440×520 customer photo. Graphic On: orbit mark + planet + star field behind the photo. Replace photo fill, quote and attribution (current name is a placeholder). Viewport: Desktop (1440) or Mobile (390, single column, 24px side padding).",
+      "variants": {
+        "Theme": [
+          "Dark",
+          "Light"
+        ],
+        "Graphic": [
+          "On",
+          "Off"
+        ],
+        "Viewport": [
+          "Desktop",
+          "Mobile"
+        ]
+      },
+      "defaultVariant": "Theme=Dark, Graphic=On, Viewport=Desktop"
+    },
+    {
+      "name": "Block/Stats",
+      "type": "set",
+      "page": "07 · Content blocks",
+      "pageId": "10:98",
+      "id": "12:8253",
+      "key": "9597ab64f384d366749445a7da03707ae444aa9b",
+      "size": [
+        3072,
+        2595
+      ],
+      "frame": "Blocks / 05 Stats",
+      "description": "Stats, 1440 wide: H2 header + 3 Stat block (Line) instances. Graphic On: horizon arc (Shape/Arc/Half, scaled) + star field along the bottom. Numbers are placeholders; keep each ≤6 characters. Use 3 stats at 96px (4 do not fit 1440 at this size). Viewport: Desktop (1440) or Mobile (390, single column, 24px side padding).",
+      "variants": {
+        "Theme": [
+          "Dark",
+          "Light"
+        ],
+        "Graphic": [
+          "On",
+          "Off"
+        ],
+        "Viewport": [
+          "Desktop",
+          "Mobile"
+        ]
+      },
+      "defaultVariant": "Theme=Dark, Graphic=On, Viewport=Desktop"
+    },
+    {
+      "name": "Block/CTA",
+      "type": "set",
+      "page": "07 · Content blocks",
+      "pageId": "10:98",
+      "id": "12:10120",
+      "key": "a96cc35ab7141fb3957f6ce1955271b941e57f4a",
+      "size": [
+        3072,
+        5122
+      ],
+      "frame": "Blocks / 06 CTA",
+      "description": "CTA, 1440 wide: surface panel (border/default) with eyebrow, H1, Body/L and Primary + Secondary L buttons. Graphic On: glow orb, ringed planet, comet, pink planet inside the panel. Use as the last block before the footer. Panel: Surface (bordered surface panel) or Lime (color/accent/primary fill, all text color/text/on-light, inverted deep-space primary button). Use Lime once per page at most, for the loudest conversion moment. Viewport: Desktop (1440) or Mobile (390, single column, 24px side padding).",
+      "variants": {
+        "Theme": [
+          "Dark",
+          "Light"
+        ],
+        "Graphic": [
+          "On",
+          "Off"
+        ],
+        "Panel": [
+          "Surface",
+          "Lime"
+        ],
+        "Viewport": [
+          "Desktop",
+          "Mobile"
+        ]
+      },
+      "defaultVariant": "Theme=Dark, Graphic=On, Panel=Surface, Viewport=Desktop"
+    },
+    {
+      "name": "Block/Blog cards",
+      "type": "set",
+      "page": "07 · Content blocks",
+      "pageId": "10:98",
+      "id": "12:10331",
+      "key": "e5cb9fddd67c9aee34e2fc6a6f08e005b96cf345",
+      "size": [
+        3072,
+        3981
+      ],
+      "frame": "Blocks / 07 Blog cards",
+      "description": "Blog cards, 1440 wide: header (eyebrow + H2 + View all) and 3 Card/Blog instances. Graphic On: comet + crosshair field behind the header. Override Title and the Image fill per post. Viewport: Desktop (1440) or Mobile (390, single column, 24px side padding).",
+      "variants": {
+        "Theme": [
+          "Dark",
+          "Light"
+        ],
+        "Graphic": [
+          "On",
+          "Off"
+        ],
+        "Viewport": [
+          "Desktop",
+          "Mobile"
+        ]
+      },
+      "defaultVariant": "Theme=Dark, Graphic=On, Viewport=Desktop"
+    },
+    {
+      "name": "Block/Footer",
+      "type": "set",
+      "page": "07 · Content blocks",
+      "pageId": "10:98",
+      "id": "12:10716",
+      "key": "2bbb6f784574842c2df239c409c2d3a89990bb2f",
+      "size": [
+        3072,
+        2960
+      ],
+      "frame": "Blocks / 08 Footer",
+      "description": "Footer, 1440 wide on color/bg/deep: wordmark + newsletter, four Footer/Link column instances, Footer/Bottom bar. Graphic On appends a 260px horizon zone (arc + star field + planet). Replace the placeholder wordmark with the official logo. Viewport: Desktop (1440) or Mobile (390, single column, 24px side padding).",
+      "variants": {
+        "Theme": [
+          "Dark",
+          "Light"
+        ],
+        "Graphic": [
+          "On",
+          "Off"
+        ],
+        "Viewport": [
+          "Desktop",
+          "Mobile"
+        ]
+      },
+      "defaultVariant": "Theme=Dark, Graphic=On, Viewport=Desktop"
+    }
+  ]
+}
