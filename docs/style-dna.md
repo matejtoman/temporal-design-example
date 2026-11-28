@@ -56,7 +56,7 @@ The DNA above is the **Enterprise** register, the default. **Community / DevRel*
 - **More collage:** the page 03 kit (`Collage/Cutout` on a `Collage/Block`, `Tape`, `Ticket`, `Label`) can lead the layout.
 - **Playful composition:** overlaps and small tilts (3 to 8°) on collage pieces and orbits; `Grid/Constellation map` is a good structure. Headline and body stay straight and readable.
 - **Signature traits** (the `Community` reference frame, page 00, `102:2741`): 8-bit pixel shapes (pixel rings, brackets, chevrons), colour-stripe barcodes, dot-matrix squares, scattered small colour squares, photo cut-outs in tilted cards on a glowing orbit ring with pink / violet haze, mono prompt labels like `REPL >>`. The pixel shapes and stripe barcodes are Community only; `Pixel blocks/*` stay in both registers.
-- **Ziggy** appears only here, as official artwork (Q20), whole and untreated. Never in Enterprise.
+- **Ziggy** appears only here, using the approved renders on `04 · Foundations › 11 Ziggy` (Q20), whole and untreated. Never in Enterprise.
 - Example pair: `08 · Applications › 05 Registers` (`111:2009`): enterprise webinar `111:2013` vs community meetup `111:2053`.
 
 ## Light version

@@ -27,8 +27,8 @@ These apply to every asset, every format and every partner, with no exceptions f
 
 **Ziggy (mascot)**
 - Use Ziggy **only in the Community / DevRel register** (see "Two registers" below). Never put Ziggy in an Enterprise asset.
-- Use only official Ziggy artwork supplied by the Temporal brand team. The reference renders on Figma page `00 · References` (`Ziggy reference`, `102:12768`) are for reference only until the official files arrive (Q20).
-- Don't redraw or restyle Ziggy: no other illustration style, 3D render, pixel art, AI-generated version or "inspired by" lookalike.
+- Use only the approved Ziggy renders on Figma page `04 · Foundations › 11 Ziggy` (approved by the team on 2026-11-28, Q20). Place them as they are.
+- Don't redraw or restyle Ziggy: no other illustration style, new 3D render, pixel art, AI-generated pose or "inspired by" lookalike. New poses go to the brand team first.
 - Don't show Ziggy damaged, broken, glitched, distorted, melting, injured, sad or scared.
 - Don't change Ziggy's proportions or colours, and don't add or remove features.
 - Don't put Ziggy in costumes, props or poses the brand team hasn't approved, or with other brands' mascots.
@@ -107,10 +107,10 @@ Temporal speaks in two registers inside the same Cosmic Pop world (decided 2026-
 | Feel | Calm, confident, precise | Fun, whimsical, bold. Still Temporal |
 | Colour | 70 / 20 / 10, one accent per asset | Same brand palette, no new colours. Up to three pops per asset, about 60 / 25 / 15 **(draft)** |
 | Accents | One highlighted word, one or two glows, small pixel blocks and nodes | Bigger accents: larger highlight boxes, `Pixel blocks/*` up to 2×, two stronger glows, more node colours **(draft)** |
-| Composition | On the grid, straight, one focal point, at least a third of the canvas calm | Collage-led and playful: overlaps, tilts of 3 to 8° **(draft)**, tape, tickets, labels. Still one message and one headline |
+| Composition | On the grid, straight, one focal point, at least a third of the canvas calm | Collage-led and playful: overlaps, tilts of 3 to 8° **(draft)**, tickets, labels. Still one message and one headline |
 | Collage | Sparing: one cut-out at most | Encouraged: the `Collage/*` kit from page 03 |
 | Signature traits | The Deck moves only: thin grid, nodes, one orbit, `Pixel blocks/*` stepped bars | Signature traits, from the `Community` reference frame on page `00 · References` (`102:2741`): 8-bit pixel shapes (pixel rings, brackets, chevrons), colour-stripe barcodes, dot-matrix squares, scattered small colour squares, photo cut-outs in tilted cards on a glowing orbit ring with pink / violet haze, and mono prompt labels such as `REPL >>`. **8-bit pixel shapes and stripe barcodes are Community only** |
-| Ziggy | **Never** | Allowed, only here, only official artwork (Q20) |
+| Ziggy | **Never** | Allowed, only here, only the approved renders (`04 · Foundations › 11 Ziggy`) |
 
 - **Same in both:** one space world, brand colours through tokens only, the logo, type and Ziggy protection rules, one message per asset, the channel CTA rules, `Texture/Grain` under the content, WCAG 2.2 AA.
 - **How to pick:** ask who the asset speaks to. Developers as a community (an event, a meetup, open source, contributors, a DevRel programme) → Community / DevRel. Buyers, teams and organisations (product, platform, sales, press) → Enterprise. If unsure, Enterprise.
@@ -243,8 +243,9 @@ Elements and patterns the team has retired. Don't use them, and replace any you 
 | `Collage/Cutout`, every shape (torn paper, porthole, arch, star, float, stepped) and tone | 2026-11-28 | Geometric collage: `Collage/Block` with `Atmosphere/Planet` or `Atmosphere/Asteroid`; `Collage/Treatment` tiles for people photos. [Changelog](figma-changelog.md) |
 | `Collage/Paper note` (torn-edge note) | 2026-11-28 | `Collage/Ticket` or a mono `Collage/Label` |
 | Real astronaut imagery, including `Source / AI · Astronaut EVA` | 2026-11-28 | Engraved or geometric space objects (`Atmosphere/*`, `Shape/*`) |
-| Real space photos: the six AI NASA-style source photos (astronaut, rocket launch, moon surface + lander, ringed planet, satellite, mission control dish) | 2026-11-28 | The engraved deck imagery: `Atmosphere/Starfield`, `Atmosphere/Asteroid`, `Atmosphere/Planet`, moon surface strip |
+| Real space photos: the six AI NASA-style source photos (astronaut, rocket launch, moon surface + lander, ringed planet, satellite, mission control dish) | 2026-11-28 | The engraved deck imagery: `Atmosphere/Starfield`, `Atmosphere/Asteroid`, `Atmosphere/Planet`, moon surface strip. `Atmosphere/Starfield` is stylised and stays (team decision). |
 | Cartoon cut-out pieces in collage, and the round `2027` stamp on the C05 poster | 2026-11-28 | Geometric pieces only (blocks, labels, tickets, pixel steps) |
+| `Collage/Tape` (zig-zag sticker tape) and `Collage/Stamp` (round badge) | 2026-11-28 | `Collage/Label`, `Collage/Ticket` or a `Collage/Block`. Decided by the team. |
 | `Grid/Golden spiral` (golden rectangle with a quarter-arc spiral, `12:4655`) and every golden-ratio (1:1.618) or golden-spiral construction | 2026-11-28 | `Grid/Node field`, or `Grid/Polar orbit` / `Grid/Time rings` for a round shape. Changelog: [figma-changelog.md](figma-changelog.md) rows 2026-11-28 "Deprecated". |
 | `Grid/Fibonacci modular` (Fibonacci columns and rows with a growth curve, `12:4663`) and any Fibonacci sequence layout | 2026-11-28 | `Grid/Node field` for bento and one-pager structure |
 | `Grid/Isometric depth` (isometric lattice with outlined cubes, `12:4720`) and isometric blocks or cubes anywhere | 2026-11-28 | `Grid/Node field`, or `Grid/Horizon plane` for depth. Isometric blocks don't read as space. |
@@ -254,9 +255,6 @@ Elements and patterns the team has retired. Don't use them, and replace any you 
 ## Not decided yet
 The full list, with recommendations and IDs to answer by, is in [open-questions.md](open-questions.md).
 - **Draft (Q31):** the Community / DevRel limits (up to three pops, about 60 / 25 / 15, Pixel blocks up to 2×, tilts of 3 to 8°). The two registers and "Ziggy only in Community / DevRel" are decided.
-- **Missing:** official Ziggy artwork and usage guide from the Temporal brand team (Ziggy isn't in the Figma file yet). Ask for approved poses and file formats.
-- **Draft:** `Collage/Tape` (zig-zag sticker tape) and `Collage/Stamp` (round badge) are no longer in the collage recipe but still exist in the kit. Retire them? A `⚠ Needs decision` note sits on both on Figma page 03; `08 › 05 Registers` still uses Tape.
-- **Draft:** does "no real space photos" also cover the deck `Atmosphere/Starfield`? It is stylised, not NASA-style, so it stays. A note sits on the Starfield source on page 03.
 - **Draft:** the Markdown rules in [markdown.md](markdown.md): MACHINE view link colour and mono font, the ASCII conversion tool, optional frontmatter fields and product tag slugs.
 - **Missing:** tone of voice, motion, photo licensing, final print specs (printer and proof), social sizes and safe zones per platform.
 - **Draft:** the dotted logomark (reference Concept 02) as a loading or build-up animation only. Confirm with the Temporal brand team before it ships.

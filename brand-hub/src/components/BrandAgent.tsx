@@ -6,7 +6,7 @@ import { CopyButton } from "./CopyButton";
 const REGISTERS = [
   { id: "auto", label: "Pick for me", line: "Register: pick from the request (Community / DevRel for meetups, events, OSS, contributors; otherwise Enterprise)." },
   { id: "enterprise", label: "Enterprise", line: "Register: Enterprise (default look, no Ziggy)." },
-  { id: "community", label: "Community / DevRel", line: "Register: Community / DevRel (bolder colour, bigger accents, collage; Ziggy only as official artwork)." },
+  { id: "community", label: "Community / DevRel", line: "Register: Community / DevRel (bolder colour, bigger accents, collage; Ziggy only as an approved render)." },
 ];
 const ACCENTS = ["Lime", "Blue", "Violet", "Pink", "Orange", "Yellow", "Lilac", "Sage"];
 
