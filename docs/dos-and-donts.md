@@ -134,6 +134,20 @@ These are easy to make when you're not a designer, or when you ask an AI to "mak
 | Add white `+` crosshairs at grid corners and a small white square on the orbit. | Scatter marks at random with no grid underneath. |
 | Make pixel blocks mostly muted (`block/slate`, `violet`, `rose`) with one or two pops. | Build pixel blocks only from bright colours, or with lime as the main tone. |
 
+## Rail, glyphs, schematics and people overlay
+Added 2026-11-28 from the references on Figma page `00 · References`. Components are in `05 · Graphic elements › GFX / 09 Reference elements`.
+
+| Do | Don't |
+|---|---|
+| Frame key visuals, slides and booth panels with `Frame/Rail`: inset hairline, ruler ticks, a mono side rail and the 4-square legend. Put the real `Logo/Temporal` mark in its slot. | Draw the rail by hand, or put a redrawn or dotted logomark in the slot. |
+| Use the line glyphs (`Glyph/Layer stack`, `Crossed orbits`, `Crosshair cluster`, `Starburst`) in white hairline, one or two per asset. | Fill glyphs with colour, mix them with flat `Shape/*` illustrations in one scene, or use `Glyph/Crossed orbits` as a logo. |
+| Put `Atmosphere/Etched horizon` on the bottom edge, cropped so only the ridge shows, under the content. | Let the terrain run behind the headline or body text. |
+| Use `Atmosphere/Comet glow` once per composition as a motion accent. | Use several comets, or put one behind text. |
+| Use `Texture/Code` as atmosphere: real, harmless code at 70% white with no window chrome. | Use texture code where people need to read code (use a code snippet), or show secrets, keys or customer data. |
+| Explain the product with the schematic kit: one `Schematic/Label` top-left, hairline geometry, `Schematic/Square` markers, `Schematic/Sample tag` leaders and `Schematic/Coordinate` values. | Let a square's colour carry meaning, or put more than one label chip in a diagram. |
+| Put graphics around and behind people with `Overlay/People grid`, over the untouched photo, with a dark scrim under the title. Keep the face clear. | Cut people out, recolour the photo, or put node squares or lines across the face. |
+| Use the dotted logomark (reference Concept 02) only as a loading or build-up animation that ends on the official logo. | Export, print or place the dotted version as a static logo. |
+
 ## Colour
 | Do | Don't |
 |---|---|
@@ -191,3 +205,5 @@ Elements and patterns the team has retired. Don't use them, and replace any you 
 The full list, with recommendations and IDs to answer by, is in [open-questions.md](open-questions.md).
 - **Missing:** official Ziggy artwork and usage guide from the Temporal brand team (Ziggy isn't in the Figma file yet). Ask for approved poses and file formats.
 - **Missing:** tone of voice, motion, photo licensing, final print specs (printer and proof), social sizes and safe zones per platform.
+- **Draft:** the dotted logomark (reference Concept 02) as a loading or build-up animation only. Confirm with the Temporal brand team before it ships.
+- **Draft:** the people overlay keeps sharp corners on thumbnails, although the reference shows rounded ones (sharp-corner rule, Q10).
