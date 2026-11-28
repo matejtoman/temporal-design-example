@@ -1,5 +1,7 @@
 # 02 · Grid exploration: hand-over (page 10:93), iteration 3 (Deck style)
 
+> **Update 2026-11-28:** `Grid/Golden spiral` (12:4655), `Grid/Fibonacci modular` (12:4663), `Grid/Isometric depth` (12:4720) and `Grid/Galaxy spiral` (12:4737) were retired by team annotations (no golden ratio, golden spiral, Fibonacci or isometric blocks). Their components, tiles and demo frames (`Grid / 01`, `02`, `08`, `10`) are gone; seven grids remain. See [dos-and-donts.md](../dos-and-donts.md) › Deprecated and [figma-changelog.md](../figma-changelog.md). The text below describes the original build.
+
 ## Components (edited in place, same IDs and names)
 - Grid/Golden spiral 12:4655 · Grid/Fibonacci modular 12:4663 · Grid/Horizon plane 12:4672 · Grid/Gravity well 12:4681 ·
   Grid/Polar orbit 12:4691 · Grid/Constellation map 12:4701 · Grid/Time rings 12:4711 · Grid/Isometric depth 12:4720 ·

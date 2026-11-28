@@ -8,7 +8,7 @@ const MOVES: { n: string; t: string; d: React.ReactNode; swatch?: string }[] = [
   { n: "02", t: "A real starfield", d: <>Atmosphere comes from imagery: the Deck starfield photo over the black, plus an engraved asteroid, a planet or a shooting star. Use <code>Atmosphere/*</code> in Figma.</> },
   { n: "03", t: "Thin node grid", d: <>Hairline grid lines (<code>color/grid/line</code>) with big cells, covering one side, not everything. Small squares on some intersections in teal, yellow, pink and orange; teal most often.</>, swatch: "var(--color-node-teal)" },
   { n: "04", t: "One orbit", d: <>A single thin pink arc (<code>color/orbit</code>) sweeps across the composition, sometimes with a small white square riding on it.</>, swatch: "var(--color-orbit)" },
-  { n: "05", t: "Grain on the background", d: <>A <code>Texture/Grain</code> layer covers the background of every asset (Dark or Light variant), under the content, so cards and text boxes stay clean. Without it the piece looks flat and digital.</> },
+  { n: "05", t: "Grain on the background", d: <>A <code>Texture/Grain</code> layer covers the background of every asset (Dark or Light variant), under the content, so cards and text boxes stay clean. It is deliberately subtle (toned down on 2026-11-28); without it the piece looks flat and digital, with too much it looks dirty.</> },
   { n: "06", t: "One highlighted word", d: <>Light, big headlines in near-white with <strong>one</strong> word picked out: mint text, or a lime box with dark text.</>, swatch: "var(--color-accent-highlight)" },
   { n: "07", t: "Holographic light", d: <>Light mode is not flat white: a pale base with the holographic image at 40%, a soft glow, and pixel blocks along the edges.</> },
   { n: "08", t: "Pixel blocks and glows", d: <>Stepped bars in muted slate, violet and rose with one or two pops. One soft corner glow (pink → orange → yellow, or teal), partly off-canvas.</>, swatch: "var(--color-block-violet)" },
@@ -54,7 +54,9 @@ export default function StyleDnaPage() {
           "Flat, vector-only scenes with no starfield or photo.",
           "Lime everywhere: it is for the CTA and one highlight.",
           "Thick or bright grid lines, or a node on every intersection.",
-          "Missing grain.",
+          "Missing grain, or heavy dirty grain.",
+          "Golden spirals, Fibonacci grids and isometric cubes (retired 2026-11-28).",
+          "Any graphic element behind the logo, inside its clear space, or behind a line of text.",
           "Centered stock layouts with no grid, orbit or imagery.",
         ]} />
       </Section>

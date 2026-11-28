@@ -18,7 +18,7 @@
 async function kit() {
   // Background layers: everything the grain may sit on top of. The first child that doesn't match is content.
   const BACKGROUND_LAYER = /^(Atmosphere\/|Grid\/|Grid · |Mark\/Orbit arc|Orbit arc|Starfield|Glow|Asteroid|Marker|\+$|Perspective floor|Holographic|Background)/;
-  const GRAIN_DARK_OPACITY = 0.7; // Dark grain is 70% of the component's strength; Light stays at 100%.
+  const GRAIN_DARK_OPACITY = 1; // The component carries the Dark grain strength (50% of the old values since 2026-11-28); keep the instance at 100%.
   const cols = await figma.variables.getLocalVariableCollectionsAsync();
   const colorCol = cols.find(c => c.name === 'Color');
   const V = {};
@@ -191,7 +191,7 @@ async function kit() {
     // Texture/Grain, full frame, UNDER the content (Q30, 2026-11-28): it sits right above the
     // background layers (atmosphere, glows, grids, orbit, background imagery) and below the first
     // content layer (logo, copy, tags, cards, panels, inputs, pixel blocks), so boxes that hold
-    // text stay clean. Safe to call at any point; it places itself. Dark grain at 70% opacity.
+    // text stay clean. Safe to call at any point; it places itself. The instance stays at 100%: the component is toned down.
     async grain(v) {
       const light = modes.get(v.id) === 'Light';
       const i = await k.inst(v, '50:2297', { variant: { Mode: light ? 'Light' : 'Dark' }, name: 'Texture/Grain' });

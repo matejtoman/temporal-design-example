@@ -13,7 +13,7 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
 ## Base
 - **Background is near-black, neutral, not blue**: `#141414` (`night/900`, token `color/bg/canvas`), panels `#1E1E1E`
   (`night/800`). `#1F203F` Deep Space is a palette color, not a background.
-- **Grain on the background, clean boxes**: a `Texture/Grain` instance (page 05, set `50:2297`) over the full frame, placed **under the content layer** (above the atmosphere). Cards, panels, inputs and any box that holds text stay clean, with no grain on them. Dark grain runs at about 70% of its original strength. On dark assets the page background directly around a content panel stays clean black. `Mode=Light`: fine monotone noise 0.6, black 10%. Don't use the Figma noise effect (`Texture/Noise`, deprecated and empty). (Decided 2026-11-28, Q30.)
+- **Grain on the background, clean boxes**: a `Texture/Grain` instance (page 05, set `50:2297`) over the full frame, placed **under the content layer** (above the atmosphere). Cards, panels, inputs and any box that holds text stay clean, with no grain on them. Dark grain is toned down to 50% of its original strength inside the component (dust 17.5%, tile 40%; the instance stays at 100%). It was 70% via the instance until 2026-11-28, when the team asked to tone down the dirty noise. On dark assets the page background directly around a content panel stays clean black. `Mode=Light`: fine monotone noise 0.6, black 6% (was 10%). Don't use the Figma noise effect (`Texture/Noise`, deprecated and empty). (Decided 2026-11-28, Q30.)
 - **Atmosphere comes from imagery, not flat shapes**: a real starfield photo over the black, an engraved asteroid
   (blend `Lighten` so its black disappears), a planet/moon, a shooting star.
 - **Soft colour glows in corners**: the Deck's glow image (pink → orange → yellow, or teal), large and partly off-canvas,
@@ -29,6 +29,8 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
 - **Pixel blocks**: stepped bars mostly in muted tones (`color/block/slate`, `violet`, `rose`) with one or two pops
   (orange, mint, lime, blue).
 - **Perspective floor**: converging thin lines for depth (events, webinars).
+- **Clear zones**: the logo's clear space (half the mark height on every side) and the area behind the logo hold only the ground (base fill, starfield or holographic light, glow, grain). Start the grid beyond it, trim the lines, or move the orbit. Text boxes stay clear of orbits, crosshairs, pixel blocks, planets, asteroids, shooting stars and imagery; only the hairline grid and its small nodes may run behind text. (Rules, 2026-11-28.)
+- **No golden ratio**: no golden-rectangle, golden-spiral, golden-angle or Fibonacci constructions, no spiral grids and no isometric blocks (retired 2026-11-28).
 
 ## Type
 - Headlines: big and **Light** (Inter Light now, Aeonik Light final), slight negative tracking, near-white `#F7FAFA` (`color/text/primary`).
@@ -54,10 +56,10 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
 | Glow (pink/orange/teal) | `c21728b220006717f58e473d90d7e8c979e89f8d` | Corner glows, in an ellipse, 45–90% |
 | Asteroid (engraving) | `759980bf3c4a1406339d53b10699f1e65c610b3a` | Hero object, blend `Lighten` |
 | Holographic | `0a6928e52a048315c0820e4a138210bebb890d7c` | Light backgrounds at 40% over `#F3F8F8` |
-| Dust/grain overlay | `fa0e2a9709f5b25bf18db9548ba0af63928c0bab` | Dark grain: Screen 35% (inside `Texture/Grain` Dark) |
-| Grain tile | `2f1cb95b62cdc74d5b6009cc7845c9c6405144d5` | Dark grain on colour: Tile 0.5, Soft light 80% (inside `Texture/Grain` Dark) |
+| Dust/grain overlay | `fa0e2a9709f5b25bf18db9548ba0af63928c0bab` | Dark grain: Screen 17.5%, was 35% (inside `Texture/Grain` Dark) |
+| Grain tile | `2f1cb95b62cdc74d5b6009cc7845c9c6405144d5` | Dark grain on colour: Tile 0.5, Soft light 40%, was 80% (inside `Texture/Grain` Dark) |
 | Speaker photo (sample) | `fc0123d6a4ed365cae490e4ca125f96d96d540d3` | Placeholder headshot only |
 
 ## Don't
 - Blue-black backgrounds, flat vector-only scenes, lime everywhere, thick or bright grid lines, every intersection filled,
-  missing grain, grain over text boxes, centred stock layouts with no grid/orbit/imagery.
+  missing grain, grain over text boxes, heavy dirty grain, centred stock layouts with no grid/orbit/imagery, golden spirals or Fibonacci grids, isometric cubes, and any graphic element behind the logo or its clear space.

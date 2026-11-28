@@ -14,7 +14,7 @@ Layer order, bottom → top, with the kit helpers:
 | 3 | Structure | `k.nodeField(v)` (right 60%) **or** `k.floor(v, top)` (perspective) | `k.nodeField(v)` |
 | 4 | One orbit | `k.orbit(v, { y })`; keep it off the eyebrow and headline | optional |
 | 5 | Imagery (sparingly) | `Atmosphere/Asteroid` cropped off the top-right, or `Shooting star`, or `Planet` at an edge | none, or a `Collage/Cutout` Stepped |
-| 6 | Grain | `k.grain(v)` (Mode=Dark, 70% opacity), full frame, **under the content** | `k.grain(v)` (Mode=Light) |
+| 6 | Grain | `k.grain(v)` (Mode=Dark, instance at 100%: the component is already toned down), full frame, **under the content** | `k.grain(v)` (Mode=Light) |
 | 7 | Copy | Logo `Auto` (M, 56) · Tag Blue or mono eyebrow `text/secondary` · `k.headline` (Inter Light, one highlight) · `Body/L` in `text/secondary` · Button Primary L, icon off, arrow in label | same; ink text comes from Light mode |
 | 8 | Pixel blocks | one `Pixel blocks/*` at an edge (Stepped bars, Timeline, Edge stack) | `Pixel blocks/Corner light` bottom-right |
 

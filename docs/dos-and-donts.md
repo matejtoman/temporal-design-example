@@ -15,6 +15,7 @@ These apply to every asset, every format and every partner, with no exceptions f
 - Don't add effects: no shadow, glow, outline, bevel, blur, grain or texture on the logo.
 - Don't change the lockup. Keep the spacing and proportion between mark and wordmark, don't swap the order and don't add a tagline inside it.
 - Don't crop it, put it in a shape, or place it on a busy part of an image where it loses contrast.
+- **Keep the clear space empty.** Nothing but the ground (the base fill, `Atmosphere/Starfield` or `Atmosphere/Holographic light`, a glow and the grain) may sit behind the logo or inside its clear space of half the mark height on every side: no grid line or node, orbit, crosshair, pixel block, planet, asteroid, shooting star, collage piece, image, shape, text or second logo. Move or trim the other element, never the logo's margin. (Rule, 2026-11-28.)
 - Don't animate, distort or break the logo apart for decoration.
 
 **Font**
@@ -58,7 +59,8 @@ These apply to every asset, every format and every partner, with no exceptions f
 - **Align to the grid.** Every text block and image edge sits on the layout grid. Use the outer margins of 96 px on web, 128 px on slides and 64 px on social.
 - **Keep copy in the safe area.** Keep text and the logo out of platform UI zones. On stories, that's 250 px at the top and the bottom.
 - **Sharp corners, no pills.** Cards, panels, image frames and every UI control use `radius/none`, like temporal.io: buttons, switches, segmented pickers, inputs, selects, sliders and tags. The one pill exception is status chips, the small state labels such as Missing, Draft, Defined, New, Pass and Fail (`radius/full`). Status dots, avatars and decorative shapes (planets, glows, orbits) are round.
-- **Logo placement.** One logo per asset, usually in a top or bottom corner, with clear space of at least half the mark height on every side.
+- **Logo placement.** One logo per asset, usually in a top or bottom corner, with clear space of at least half the mark height on every side. That space and the area behind the logo hold only the ground (see Protect the brand › Logo).
+- **Text sits on clean ground.** Nothing may sit behind or across a line of text where it hurts reading. Behind text there is only the ground (base fill, starfield, holographic light, grain) and, at most, the hairline grid with its small nodes. Keep orbits, crosshairs, pixel blocks, planets, asteroids, shooting stars, comet glows, constellation dots, collage pieces, photos, code windows and other text out of every text box. If text has to sit on imagery, put a `color/overlay/scrim` or a solid panel behind it and pass the contrast audit. (Rule, 2026-11-28.)
 - **Consistent left edge.** Default to left-aligned text. Centre it only on single-line titles and closing slides.
 - **Short lines.** Headlines are 2 to 3 lines at most. Body text is 45 to 75 characters per line, and no more than 3 lines on social.
 - **Leave breathing room.** Keep at least a third of the canvas calm: dark ground, starfield or grid only.
@@ -114,7 +116,7 @@ These are easy to make when you're not a designer, or when you ask an AI to "mak
 | Do | Don't |
 |---|---|
 | Start dark assets on near-black `#141414` (`color/bg/canvas`, night/900), with panels in `#1E1E1E` (night/800). | Use blue-black backgrounds. Deep Space `#1F203F` is a palette colour, not a background. |
-| Put a `Texture/Grain` instance on every asset, full frame, **under the content layer**: `Mode=Dark` on dark and `Mode=Light` on light. Cards, panels, inputs and other text boxes stay clean. | Use the Figma noise effect or the deprecated `Texture/Noise`. It looks digital, turns into a maze at large sizes and disappears on white. |
+| Put a `Texture/Grain` instance on every asset, full frame, **under the content layer**: `Mode=Dark` on dark and `Mode=Light` on light. Cards, panels, inputs and other text boxes stay clean. Keep the instance at 100%: the component carries the grain strength (Dark at 50% of the old values since 2026-11-28, Light noise 6%). | Use the Figma noise effect or the deprecated `Texture/Noise`. It looks digital, turns into a maze at large sizes and disappears on white. Don't raise the grain back up: the dirty, noisy look was toned down on 2026-11-28. |
 | Make light assets on `#F3F8F8` with the holographic image at 40%, a glow and ink text `#171616`. | Use a flat white background with nothing on it. |
 
 ## Atmosphere
@@ -129,6 +131,8 @@ These are easy to make when you're not a designer, or when you ask an AI to "mak
 | Do | Don't |
 |---|---|
 | Use thin grid lines (1 px or less) in `color/grid/line` (white 16%), with big cells about ¼ of the height, usually on one side. | Use thick or bright grid lines, or cover the whole canvas with grid. |
+| Build grids from space-world geometry: node field, horizon plane, gravity well, polar orbit, constellation map, time rings, wormhole tunnel. | Use golden-ratio, golden-spiral, golden-angle or Fibonacci constructions, spiral grids, or isometric blocks and cubes (retired 2026-11-28, see Deprecated). |
+| Keep grid lines and nodes out of the logo's clear space: start the grid beyond it or trim the lines. | Let a grid line, node or crosshair run through or beside the logo. |
 | Put small node squares (7×7 at 1600 px) on some intersections in teal, yellow, pink and orange, with teal most often. | Fill every intersection, use node colours as big fills, or use a node to carry meaning (as the only marker of a step or status). On light backgrounds teal nodes are too faint for that. |
 | Use at most **one** thin pink orbit arc (`color/orbit`, 1.2 px) across the composition, when it helps. It is one element among many, not a signature mark. | Use several orbits, or let the orbit cross the headline or body text. |
 | Add white `+` crosshairs at grid corners and a small white square on the orbit. | Scatter marks at random with no grid underneath. |
@@ -165,7 +169,7 @@ These are easy to make when you're not a designer, or when you ask an AI to "mak
 | Use the `Logo/Temporal` component (page 06) or the Brand Hub export. It matches the official temporal.io SVG. | Redraw, retype or stretch the wordmark, or use a stand-in. |
 | Colour it with tokens (`color/text/primary` on dark, ink on light). | Recolour it in accent colours. |
 
-Clear space is half the mark height on every side. The minimum size is 96 px for the full logo and 24 px for the mark (decided 2026-11-28, Q21). The full logo rules are listed under "Protect the brand" above.
+Clear space is half the mark height on every side, and it stays empty: only the ground sits behind the logo and inside that space, never a grid line, node, orbit or any other graphic element (rule, 2026-11-28). The minimum size is 96 px for the full logo and 24 px for the mark (decided 2026-11-28, Q21). The full logo rules are listed under "Protect the brand" above.
 
 ## Accessibility (WCAG 2.2 AA)
 | Do | Don't |
@@ -186,6 +190,11 @@ Elements and patterns the team has retired. Don't use them, and replace any you 
 | Retired | Since | Use instead |
 |---|---|---|
 | `Texture/Noise` effect style | 2026-11-27 | `Texture/Grain` |
+| `Grid/Golden spiral` (golden rectangle with a quarter-arc spiral, `12:4655`) and every golden-ratio (1:1.618) or golden-spiral construction | 2026-11-28 | `Grid/Node field`, or `Grid/Polar orbit` / `Grid/Time rings` for a round shape. Changelog: [figma-changelog.md](figma-changelog.md) rows 2026-11-28 "Deprecated". |
+| `Grid/Fibonacci modular` (Fibonacci columns and rows with a growth curve, `12:4663`) and any Fibonacci sequence layout | 2026-11-28 | `Grid/Node field` for bento and one-pager structure |
+| `Grid/Isometric depth` (isometric lattice with outlined cubes, `12:4720`) and isometric blocks or cubes anywhere | 2026-11-28 | `Grid/Node field`, or `Grid/Horizon plane` for depth. Isometric blocks don't read as space. |
+| `Grid/Galaxy spiral` (golden-angle 137.5° star field with a spiral arm, `12:4737`) | 2026-11-28 | `Grid/Constellation map` or `Grid/Node field` with `Atmosphere/Starfield`. Retired with the golden ratio; the golden angle is derived from it. |
+| Dark grain at the old strength (dust 35%, tile 80%, or the instance at 70% of those) and Light noise at 10% | 2026-11-28 | `Texture/Grain` as it is now (Dark at 50% of the old values, Light 6%), instance at 100% |
 
 ## Not decided yet
 The full list, with recommendations and IDs to answer by, is in [open-questions.md](open-questions.md).

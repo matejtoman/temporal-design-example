@@ -6,7 +6,7 @@
     {
       "id": "10:93",
       "name": "02 · Grid exploration",
-      "count": 11
+      "count": 7
     },
     {
       "id": "10:94",
@@ -29,36 +29,8 @@
       "count": 8
     }
   ],
-  "count": 124,
+  "count": 120,
   "components": [
-    {
-      "name": "Grid/Golden spiral",
-      "type": "component",
-      "page": "02 · Grid exploration",
-      "pageId": "10:93",
-      "id": "12:4655",
-      "key": "09d1f14d18993767e196af892ab8733617a10144",
-      "size": [
-        1440,
-        810
-      ],
-      "frame": "Grid / 00 Components",
-      "description": "Golden rectangle (1:1.618) split into squares with a pink golden-spiral arc. Use for covers and heroes with one dominant message and stepped supporting content. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
-    },
-    {
-      "name": "Grid/Fibonacci modular",
-      "type": "component",
-      "page": "02 · Grid exploration",
-      "pageId": "10:93",
-      "id": "12:4663",
-      "key": "0eb9218d3a28aea5b3fae84950d53f49725b0902",
-      "size": [
-        1440,
-        810
-      ],
-      "frame": "Grid / 00 Components",
-      "description": "Modular grid with Fibonacci columns (1·1·2·3·5·8·13) and rows (1·1·2·3·5·8); the pink growth curve is one quarter arc per cell. Use for bento feature grids, one-pagers and stat walls. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
-    },
     {
       "name": "Grid/Horizon plane",
       "type": "component",
@@ -130,20 +102,6 @@
       "description": "Concentric time-scale rings with 12 ticks each; two pink arcs mark durations. Use for durability, uptime, long-running workflows and timelines; put one stat in the center. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
     },
     {
-      "name": "Grid/Isometric depth",
-      "type": "component",
-      "page": "02 · Grid exploration",
-      "pageId": "10:93",
-      "id": "12:4720",
-      "key": "493a81a1d31f2aa6035058ea050abe4b18883dc8",
-      "size": [
-        1440,
-        810
-      ],
-      "frame": "Grid / 00 Components",
-      "description": "Isometric lattice (96px cells) with two outlined cubes and nodes on their corners. Use for architecture, layers and how-it-works explainers. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
-    },
-    {
       "name": "Grid/Wormhole tunnel",
       "type": "component",
       "page": "02 · Grid exploration",
@@ -156,20 +114,6 @@
       ],
       "frame": "Grid / 00 Components",
       "description": "Rectangular perspective tunnel with converging rails, nodes on the frame corners and crosshairs at the edges. Use for events, conference countdowns and stage screens; headline in the center. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
-    },
-    {
-      "name": "Grid/Galaxy spiral",
-      "type": "component",
-      "page": "02 · Grid exploration",
-      "pageId": "10:93",
-      "id": "12:4737",
-      "key": "815adfa106682761c95598a4e6d8b3879d4b7bd5",
-      "size": [
-        1440,
-        810
-      ],
-      "frame": "Grid / 00 Components",
-      "description": "Golden-angle star field with one pink spiral arm and nodes along it. Use for growth, scale and community stories, or as a cropped accent on social. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
     },
     {
       "name": "Grid/Node field",

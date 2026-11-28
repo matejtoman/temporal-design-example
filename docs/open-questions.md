@@ -39,7 +39,7 @@ Answered 2026-11-28 unless a date says otherwise.
 - **Q18 · Spot inks** → yes: Pantone spot inks (neon for lime and mint) on backdrops and swag, CMYK for everything else.
 - **Q21 · Logo rules** → clear space of half the mark height on every side; minimum size 96 px for the full logo and 24 px for the mark.
 - **Q25 · Co-branding** (Replay and partners) → Temporal logo first, then a × in the middle, then the second logo.
-- **Q30 · Grain over content boxes** → B: clean boxes. Grain sits under the content layer, so cards, panels and inputs stay clean, and Dark grain is at 70%. On dark assets the page background around a content panel stays clean black.
+- **Q30 · Grain over content boxes** → B: clean boxes. Grain sits under the content layer, so cards, panels and inputs stay clean, and Dark grain is at 70%. *Amended 2026-11-28 by a later annotation ("too much dirt noise texture"): the strength now lives in the component, Dark at 50% of the old values and Light noise 6%, instance at 100%. The clean-boxes decision is unchanged.* On dark assets the page background around a content panel stays clean black.
 - **Q28 · Brand Hub privacy** → the public preview is fine for testing.
 - **Brand Hub preview** → Vercel, team `info-matejtomancs-projects`, project `temporal-brand-hub`.
 - **CMYK values** → added (`tokens/print.md`, draft until proofed).
