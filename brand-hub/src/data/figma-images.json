@@ -3,6 +3,26 @@
     1120,
     392
   ],
+  "/figma/foundations-ziggy.webp": [
+    1120,
+    2772
+  ],
+  "/figma/gfx-reference.webp": [
+    1120,
+    1493
+  ],
+  "/figma/gfx-reference-kv.webp": [
+    1120,
+    630
+  ],
+  "/figma/comp-code-snippets.webp": [
+    1120,
+    633
+  ],
+  "/figma/comp-code-snippets-applied.webp": [
+    1120,
+    429
+  ],
   "/figma/comp-tags.webp": [
     1120,
     444
@@ -25,7 +45,7 @@
   ],
   "/figma/comp-logo.webp": [
     1120,
-    569
+    568
   ],
   "/figma/block-hero-dark.webp": [
     1120,
@@ -85,15 +105,15 @@
   ],
   "/figma/gfx-atmosphere.webp": [
     1120,
-    1929
+    1928
   ],
   "/figma/gfx-usage-dark.webp": [
     700,
-    394
+    395
   ],
   "/figma/gfx-usage-light.webp": [
     700,
-    394
+    395
   ],
   "/figma/grid-node-field.webp": [
     1120,
@@ -121,7 +141,7 @@
   ],
   "/figma/collage-kit.webp": [
     1120,
-    1908
+    1820
   ],
   "/figma/collage-c01-event.webp": [
     700,
@@ -222,25 +242,5 @@
   "/figma/templates/EM-02.webp": [
     480,
     160
-  ],
-  "/figma/comp-code-snippets.webp": [
-    1120,
-    633
-  ],
-  "/figma/comp-code-snippets-applied.webp": [
-    1120,
-    428
-  ],
-  "/figma/gfx-reference.webp": [
-    1120,
-    1493
-  ],
-  "/figma/gfx-reference-kv.webp": [
-    1120,
-    630
-  ],
-  "/figma/foundations-ziggy.webp": [
-    1120,
-    2772
   ]
 }

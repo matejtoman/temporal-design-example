@@ -26,7 +26,7 @@ before you rely on the local files.
 - Before you call a page done, run the contrast audit: paste `figma-plugins/contrast-check/core.js` into `use_figma` and end with `return await auditContrast(page, { level: 'AA' })`. Fix every fail.
 
 ## Rules
-- **Figma requests:** annotations and unresolved comments in the Figma file are change requests. Work through them with [`docs/figma-review.md`](docs/figma-review.md). That means recording the old values, editing in place, closing the annotation and logging the change in `docs/figma-changelog.md` and on Figma page `11 · Changelog`. A cloud routine (`figma-review`) does this every two hours from 08:00 to 20:00.
+- **Figma requests:** annotations and unresolved comments in the Figma file are change requests. Work through them with [`docs/figma-review.md`](docs/figma-review.md). That means recording the old values, editing in place, closing the annotation and logging the change in `docs/figma-changelog.md` and on Figma page `11 · Changelog`. A cloud routine (`figma-review`) does this once a day at 11:00 CET.
 - **English only** in everything that's saved: files, code, comments, commits, PRs, Figma layers and text. Chat with the user in their language.
 - Work on a branch, never on `main` directly, and merge through a pull request.
 - Before a PR: run `node tokens/build.js` if tokens changed, `node figma-plugins/*/test.js` if plugins changed, and `npm run lint:tokens && npm run build` in `brand-hub/` if the Brand Hub changed.

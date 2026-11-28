@@ -16,8 +16,8 @@ Work that's agreed but not started. Newest decisions first. When you pick an ite
 
 ## Figma review
 - **Trigger the review from Figma.** Figma can send a webhook when someone comments (`FILE_COMMENT`) or when a version is saved (`FILE_VERSION_UPDATE`); there is no webhook for annotations. A webhook could start the existing cloud routine `figma-review` (it already reaches Figma through the connector). Until then, use "Run now" or ask Claude.
-- **Summer time:** the routine's cron is in UTC (`0 7,9,11,13,15,17,19 * * *`). Shift every hour back by one (`0 6,8,10,12,14,16,18 * * *`) when Europe switches to summer time (late March), to keep 08:00–20:00.
-- **More run times for the US team.** Today the runs are every two hours from 08:00 to 20:00 CET. Add a US afternoon run when the US team starts using it.
+- **Summer time:** the routine's cron is in UTC (`0 10 * * *`, 11:00 CET). Move it to `0 9 * * *` when Europe switches to summer time (late March), to keep 08:00–20:00.
+- **More run times for the US team.** Today it runs once a day at 11:00 CET. Add a US afternoon run when the US team starts using it.
 
 ## Brand Hub
 - **Lock the Brand Hub preview** if it needs to stay private. It runs at https://temporal-brand-hub.vercel.app and is public on the Hobby plan; Vercel's password protection needs a paid plan.

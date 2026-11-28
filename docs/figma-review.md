@@ -1,9 +1,9 @@
 # Figma review: annotations and comments → fixes
 
 The Figma file `GnCOLptVmEvva3lS6BU3rT` is the source of truth. The team asks for changes by leaving
-**annotations** (preferred) or **comments** on the canvas. A Claude cloud routine checks the file every two hours from 08:00 to 20:00 Central European time and works through what's new. An empty check costs very little: it does one quick scan and stops.
+**annotations** (preferred) or **comments** on the canvas. A Claude cloud routine checks the file once a day at 11:00 Central European time and works through what's new. An empty check costs very little: it does one quick scan and stops.
 The routine is `figma-review` (https://claude.ai/code/routines/trig_01PmYWCuYq1W63cgbZFiNoeq). It runs in Anthropic's cloud, so it doesn't depend on anyone's computer. It clones this repo, uses only the Figma connector, and opens a PR for its changes.
-The cron is in UTC (`0 7,9,11,13,15,17,19 * * *`), so during summer time it runs an hour later unless it is adjusted. Any session can run the same
+The cron is in UTC (`0 10 * * *`), so during summer time it runs at 12:00 unless it is moved to `0 9 * * *`. Any session can run the same
 procedure when someone says "check Figma" or "zapracuj komentáre".
 
 ## What counts as a request
