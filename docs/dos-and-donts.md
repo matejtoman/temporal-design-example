@@ -108,7 +108,7 @@ Temporal speaks in two registers inside the same Cosmic Pop world (decided 2026-
 | Colour | 70 / 20 / 10, one accent per asset | Same brand palette, no new colours. Up to three pops per asset, about 60 / 25 / 15 **(draft)** |
 | Accents | One highlighted word, one or two glows, small pixel blocks and nodes | Bigger accents: larger highlight boxes, `Pixel blocks/*` up to 2×, two stronger glows, more node colours **(draft)** |
 | Composition | On the grid, straight, one focal point, at least a third of the canvas calm | Collage-led and playful: overlaps, tilts of 3 to 8° **(draft)**, tickets, labels. Still one message and one headline |
-| Collage | Sparing: one cut-out at most | Encouraged: the `Collage/*` kit from page 03 |
+| Collage | Sparing: one geometric collage piece at most (a `Collage/Block` with a planet) | Encouraged: the `Collage/*` kit from page 03 |
 | Signature traits | The Deck moves only: thin grid, nodes, one orbit, `Pixel blocks/*` stepped bars | Signature traits, from the `Community` reference frame on page `00 · References` (`102:2741`): 8-bit pixel shapes (pixel rings, brackets, chevrons), colour-stripe barcodes, dot-matrix squares, scattered small colour squares, photo cut-outs in tilted cards on a glowing orbit ring with pink / violet haze, and mono prompt labels such as `REPL >>`. **8-bit pixel shapes and stripe barcodes are Community only** |
 | Ziggy | **Never** | Allowed, only here, only the approved renders (`04 · Foundations › 11 Ziggy`) |
 
@@ -240,7 +240,7 @@ Elements and patterns the team has retired. Don't use them, and replace any you 
 | Retired | Since | Use instead |
 |---|---|---|
 | `Texture/Noise` effect style | 2026-11-27 | `Texture/Grain` |
-| `Collage/Cutout`, every shape (torn paper, porthole, arch, star, float, stepped) and tone | 2026-11-28 | Geometric collage: `Collage/Block` with `Atmosphere/Planet` or `Atmosphere/Asteroid`; `Collage/Treatment` tiles for people photos. [Changelog](figma-changelog.md) |
+| `Collage/Cutout`, every shape (torn paper, porthole, arch, star, float, stepped) and tone | 2026-11-28 | Geometric collage: `Collage/Block` with `Atmosphere/Planet` or `Atmosphere/Asteroid`; `Collage/Treatment` tiles for people photos. The set is deleted from Figma (no instance left). [Changelog](figma-changelog.md) |
 | `Collage/Paper note` (torn-edge note) | 2026-11-28 | `Collage/Ticket` or a mono `Collage/Label` |
 | Real astronaut imagery, including `Source / AI · Astronaut EVA` | 2026-11-28 | Engraved or geometric space objects (`Atmosphere/*`, `Shape/*`) |
 | Real space photos: the six AI NASA-style source photos (astronaut, rocket launch, moon surface + lander, ringed planet, satellite, mission control dish) | 2026-11-28 | The engraved deck imagery: `Atmosphere/Starfield`, `Atmosphere/Asteroid`, `Atmosphere/Planet`, moon surface strip. `Atmosphere/Starfield` is stylised and stays (team decision). |

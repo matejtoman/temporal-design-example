@@ -4,7 +4,7 @@ Current state after iteration 4 (geometric collage, 2026-11-28). Iterations 1–
 
 ## Iteration 4: geometric collage (2026-11-28)
 Team feedback: no real astronauts or real space photos, no cut-out shapes, no cartoon pieces, keep it geometric and space-like. Changed:
-- **Retired:** `Collage/Cutout` (all 18 variants; one variant stays until `08 › 05 Registers` is migrated), `Collage/Paper note` (torn edge), and the six AI NASA-style photos (astronaut, rocket, moon + lander, ringed planet, satellite, radio dish). `02 Source imagery` now holds the 4 Deck images only.
+- **Retired:** `Collage/Cutout` (all 18 variants; the set is deleted, `08 › 05 Registers` now uses an `Atmosphere/Planet` on a `Collage/Block`), `Collage/Paper note` (torn edge), and the six AI NASA-style photos (astronaut, rocket, moon + lander, ringed planet, satellite, radio dish). `02 Source imagery` now holds the 4 Deck images only.
 - **`Collage/Treatment`** tiles now show the engraved Deck asteroid (`759980bf…`) instead of the moon photo. Use them for people photos and engraved imagery.
 - **Compositions C01–C05** are rebuilt from `Collage/Block` + `Atmosphere/Planet` (hero) + `Atmosphere/Asteroid`, with the same labels, tickets, pixel blocks, orbit and grid. C05 lost the 2027 stamp and two supports (it was too busy); C02 lost the tape and the stamp.
 - **Recipe** (8 rules) and the kit copy no longer recommend cutouts or tape. `Collage/Tape` and `Collage/Stamp` were retired and deleted on 2026-11-28 (team decision).
