@@ -87,7 +87,7 @@ A CTA button only makes sense where people can click it. On an image inside a fe
 
 ## Keep the theme: one world per asset
 Cosmic Pop is a **space** world. Every element in an asset has to belong to it.
-- **Do** use objects from that world: stars, planets, moons, asteroids, comets, orbits, rockets, satellites, astronauts, space-age photography and the brand marks (grid, nodes, pixel blocks).
+- **Do** use objects from that world, drawn in the brand's own geometric or engraved style: stars, planets, moons, asteroids, comets, orbits and the brand marks (grid, nodes, pixel blocks). Don't use real space photography (NASA-style photos of astronauts, rockets, satellites or the moon); it's retired (see Deprecated).
 - **Do** include product proof when the message needs it, such as a code window, a workflow diagram or a UI screenshot. Frame it as part of the scene (mission control), not as a random object on top.
 - **Don't** mix in elements from other worlds: beaches, food, office stock photos, sports, cartoon animals, holiday clip art, emoji, 3D icons from other icon sets, generic AI-generated objects.
 - **Don't** mix metaphors in one asset, for example a rocket plus a lighthouse plus a puzzle piece. Choose one space metaphor and carry it through.
@@ -155,9 +155,9 @@ These are easy to make when you're not a designer, or when you ask an AI to "mak
 ## Imagery and collage
 | Do | Don't |
 |---|---|
-| Follow the collage 8-rule recipe (page 03): cut-out imagery, overlapping frames, labels, tape, on the Deck base. | Use a centred stock layout with no grid, orbit or imagery. |
+| Follow the collage 8-rule recipe (page 03): geometric pieces (colour blocks, a planet or asteroid hero, tickets, labels, pixel steps) on the Deck base. | Use cut-out shapes (torn paper, porthole, arch, star), cartoon pieces, real space or astronaut photos, or a centred stock layout with no grid, orbit or imagery. |
 | Keep halftone and duotone treatments consistent within one asset. | Use the lime duotone rocket, lime stamps or hand-drawn node grids (removed in the restyle). |
-| Collage is allowed on light backgrounds: use the light-friendly pieces (torn paper, stepped, arch). | Use Float tone (`Lighten` on black) on light backgrounds, where it doesn't work. |
+| Collage is allowed on light backgrounds (Q11): use the same geometric pieces, for example a `Collage/Block` with an `Atmosphere/Planet`. | Use `Lighten` imagery on black on light backgrounds, where it doesn't work. |
 
 ## Logo
 | Do | Don't |
@@ -186,8 +186,15 @@ Elements and patterns the team has retired. Don't use them, and replace any you 
 | Retired | Since | Use instead |
 |---|---|---|
 | `Texture/Noise` effect style | 2026-11-27 | `Texture/Grain` |
+| `Collage/Cutout`, every shape (torn paper, porthole, arch, star, float, stepped) and tone | 2026-11-28 | Geometric collage: `Collage/Block` with `Atmosphere/Planet` or `Atmosphere/Asteroid`; `Collage/Treatment` tiles for people photos. [Changelog](figma-changelog.md) |
+| `Collage/Paper note` (torn-edge note) | 2026-11-28 | `Collage/Ticket` or a mono `Collage/Label` |
+| Real astronaut imagery, including `Source / AI · Astronaut EVA` | 2026-11-28 | Engraved or geometric space objects (`Atmosphere/*`, `Shape/*`) |
+| Real space photos: the six AI NASA-style source photos (astronaut, rocket launch, moon surface + lander, ringed planet, satellite, mission control dish) | 2026-11-28 | The engraved deck imagery: `Atmosphere/Starfield`, `Atmosphere/Asteroid`, `Atmosphere/Planet`, moon surface strip |
+| Cartoon cut-out pieces in collage, and the round `2027` stamp on the C05 poster | 2026-11-28 | Geometric pieces only (blocks, labels, tickets, pixel steps) |
 
 ## Not decided yet
 The full list, with recommendations and IDs to answer by, is in [open-questions.md](open-questions.md).
 - **Missing:** official Ziggy artwork and usage guide from the Temporal brand team (Ziggy isn't in the Figma file yet). Ask for approved poses and file formats.
+- **Draft:** `Collage/Tape` (zig-zag sticker tape) and `Collage/Stamp` (round badge) are no longer in the collage recipe but still exist in the kit. Retire them? A `⚠ Needs decision` note sits on both on Figma page 03; `08 › 05 Registers` still uses Tape.
+- **Draft:** does "no real space photos" also cover the deck `Atmosphere/Starfield`? It is stylised, not NASA-style, so it stays. A note sits on the Starfield source on page 03.
 - **Missing:** tone of voice, motion, photo licensing, final print specs (printer and proof), social sizes and safe zones per platform.

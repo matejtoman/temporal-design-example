@@ -13,7 +13,7 @@ Layer order, bottom → top, with the kit helpers:
 | 2 | One corner glow | `k.glow(v, 'cool')` top-right and/or `k.glow(v, 'warm')` bottom-left corner | `k.glow(v, 'cool', { x: W − 380, y: −360 })` |
 | 3 | Structure | `k.nodeField(v)` (right 60%) **or** `k.floor(v, top)` (perspective) | `k.nodeField(v)` |
 | 4 | One orbit | `k.orbit(v, { y })`; keep it off the eyebrow and headline | optional |
-| 5 | Imagery (sparingly) | `Atmosphere/Asteroid` cropped off the top-right, or `Shooting star`, or `Planet` at an edge | none, or a `Collage/Cutout` Stepped |
+| 5 | Imagery (sparingly) | `Atmosphere/Asteroid` cropped off the top-right, or `Shooting star`, or `Planet` at an edge | none, or a `Collage/Treatment` tile for a people photo |
 | 6 | Grain | `k.grain(v)` (Mode=Dark, 70% opacity), full frame, **under the content** | `k.grain(v)` (Mode=Light) |
 | 7 | Copy | Logo `Auto` (M, 56) · Tag Blue or mono eyebrow `text/secondary` · `k.headline` (Inter Light, one highlight) · `Body/L` in `text/secondary` · Button Primary L, icon off, arrow in label | same; ink text comes from Light mode |
 | 8 | Pixel blocks | one `Pixel blocks/*` at an edge (Stepped bars, Timeline, Edge stack) | `Pixel blocks/Corner light` bottom-right |
@@ -55,9 +55,8 @@ Stats are placeholders unless the request gives sourced numbers.
 
 ### Collage-led (SO-02, EV-06)
 Default Dark build, structure in the lower half (`k.nodeField(v, { y: H/2 })`). Hero `Atmosphere/Asteroid` large
-(up to 0.8W) or `Collage/Cutout` Float (astronaut) / Torn paper (moon + lander, image `2cfb3752…`), one
-`Atmosphere/Planet` cropped at the opposite edge, both glows, orbit. Copy block bottom-left; last word in mint.
-Max 1 sticker (`Collage/Label`/`Stamp`), on the night canvas, not on a coloured block.
+(up to 0.8W) or one big `Atmosphere/Planet` (0.55W), a muted `Collage/Block` offset by one module behind it, the other of Planet/Asteroid cropped at the opposite edge, both glows, orbit. No cutouts and no real space photos. Copy block bottom-left; last word in mint.
+Max 1 sticker (`Collage/Label`), on the night canvas, not on a coloured block. No tape.
 
 ### Quote-led (SO-05)
 Light variant, `Quote` style text split into lines with one boxed word, name/role in mono, avatar photo square,

@@ -58,8 +58,8 @@ Original brief: [`docs/brief.md`](brief.md)
    `Button`, `Block/Hero`.
 8. Images: reuse Temporal's own imagery from the Deck (`5:503`) by copying `imageHash` from existing image fills.
    Do **not** paste Replay's images into Temporal work; Replay is inspiration for approach only.
-   You may use `generate_image` (Figma AI credits) for vintage space photography / cutout material, sparingly
-   (max ~8 images per session), and report how many you used.
+   Don't generate real-looking space photography, astronauts or cutout material (retired 2026-11-28, see `dos-and-donts.md`).
+   You may use `generate_image` (Figma AI credits) for other imagery, sparingly (max ~8 images per session), and report how many you used.
 9. Keep `use_figma` calls sequential within your session. Take one screenshot per finished composition to check it
    (clipped text, overlaps, empty frames) and fix real defects. Don't loop on polish.
 10. Content language: English.

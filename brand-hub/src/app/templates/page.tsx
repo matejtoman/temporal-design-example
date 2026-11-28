@@ -18,7 +18,7 @@ export default function TemplatesPage() {
           <li><strong>One corner glow:</strong> Glow cool or Glow warm, partly off-canvas.</li>
           <li><strong>Structure:</strong> Grid/Node field on the right 60%, or a Horizon plane floor.</li>
           <li><strong>One orbit:</strong> Mark/Orbit arc across the width.</li>
-          <li><strong>Imagery, sparingly:</strong> asteroid, planet, shooting star, or a collage cutout.</li>
+          <li><strong>Imagery, sparingly:</strong> asteroid, planet, shooting star, or a geometric collage block.</li>
           <li><strong>Type:</strong> Inter Light headline with one highlighted word (mint, or a lime box). Grey mono labels.</li>
           <li><strong>UI pieces:</strong> lime Button, Blue or Lime Tag, Logo/Temporal.</li>
           <li><strong>Pixel blocks:</strong> one Pixel blocks/* instance.</li>

@@ -35,7 +35,7 @@
 - The orbit arc easily crosses the eyebrow or logo; set `y` so its lowest visible point clears the copy.
 - On lime / yellow / pink fields (rare now): text `color/text/on-light`, Logo `On light`, Button Secondary.
 - On blue / violet fields and photos: text `color/text/on-dark`, Logo `On dark`.
-- `Collage/Cutout` Float tone and `Atmosphere/Asteroid` need a dark ground.
+- `Atmosphere/Asteroid` needs a dark ground. `Collage/Cutout` and `Collage/Paper note` are retired (2026-11-28); never use them.
 - The older flat set (pattern fills, `Shape/Planet/*`, `Glow orb`) is off-style for the Deck look; use it only on
   illustrated layouts.
 - `Mono/Code` (14) and `Eyebrow/S` (12) are the minimum sizes for web/social; on slides use `Slides/*`.

@@ -41,6 +41,7 @@ for (const p of LIBRARY_PAGES) {
   const raw = deepDecode(read(`${p}.json`));
   pages.push({ id: raw.page.id, name: raw.page.name, count: raw.components.length });
   for (const c of raw.components) {
+    if (/^DEPRECATED/.test(c.name)) continue; // retired components stay out of the catalog (docs/dos-and-donts.md, Deprecated)
     components.push({
       name: c.name,
       type: c.type, // 'set' → importComponentSetByKeyAsync / getNodeByIdAsync, 'component' → single

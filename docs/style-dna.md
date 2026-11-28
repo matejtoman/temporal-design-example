@@ -59,5 +59,6 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
 | Speaker photo (sample) | `fc0123d6a4ed365cae490e4ca125f96d96d540d3` | Placeholder headshot only |
 
 ## Don't
+- Real space photography (NASA-style photos, astronauts, rockets, satellites), cut-out shapes (torn paper, porthole, arch, star, float, stepped) and cartoon pieces; collage stays geometric (retired 2026-11-28).
 - Blue-black backgrounds, flat vector-only scenes, lime everywhere, thick or bright grid lines, every intersection filled,
   missing grain, grain over text boxes, centred stock layouts with no grid/orbit/imagery.

@@ -22,7 +22,7 @@ All 20 asset frames kept their IDs. Their contents were rebuilt from the shared 
    - `Grid/Node field` (page 02), scaled uniformly and right-aligned, covering the right 60%.
    - Or `Grid/Horizon plane` in a clip frame (floor crop: instance height = W·810/1440, y = −0.452·H).
 4. **One orbit.** `Mark/Orbit arc` across the full width.
-5. **Imagery.** `Atmosphere/Asteroid`, `Planet` (cropped at an edge) and `Shooting star`, used sparingly. Collage uses `Collage/Cutout` (Float on dark; Torn paper or Stepped otherwise).
+5. **Imagery.** `Atmosphere/Asteroid`, `Planet` (cropped at an edge) and `Shooting star`, used sparingly. Collage is geometric: `Atmosphere/Planet` or `Atmosphere/Asteroid` as the hero on a `Collage/Block`, no cutouts (retired 2026-11-28).
 6. **Type.**
    - Inter Light headline built as auto-layout lines. One word is highlighted: either mint text (`color/accent/highlight`, via setRangeFills) or a lime box (`accent/primary` fill, `text/on-light` text, padding 0.1em).
    - Mono uppercase labels in `text/secondary`.
@@ -46,7 +46,7 @@ Following "Channel rules" in `docs/dos-and-donts.md`, a CTA button only goes whe
 Also changed, for the "Always write event times with a time zone" rule: the wayfinding sign (EV-02, 12:3121) now reads "KEYNOTES · 9:00 PT".
 
 Checked and unchanged:
-- **Theme:** every example uses space-world objects only (starfield, asteroid, planet, astronaut, moon lander, orbit, grid, nodes, pixel blocks), plus a code window and speaker photos as product and people proof.
+- **Theme:** every example uses space-world objects only (starfield, asteroid, planet, orbit, grid, nodes, pixel blocks; no real space photos, astronauts or lander photos since 2026-11-28), plus a code window and speaker photos as product and people proof.
 - **Colour:** all colours are bound to tokens. There is one accent per asset (lime box/tag, or mint), plus blue category tags and the small node colours.
 - **One-pager OP-01:** keeps its single `Button` ("GET STARTED →") next to the spelled-out URL. One-pagers are allowed one CTA.
 
@@ -81,4 +81,4 @@ After iteration 4: 534 pass, 0 fail, 0 check (iteration 3: 535 pass).
 ## Gotchas
 - **Paint fallback colors:** create bound paints with `color` set to `variable.resolveForConsumer(node).value`, or screenshots render the fallback.
 - **Highlight-box punctuation:** keep trailing punctuation inside the box (`[next?]`, `[remembers,]`); otherwise the line's itemSpacing leaves a gap.
-- **Torn paper image:** use the page-03 image "Moon surface + lander" (`2cfb3752…`). The Deck moon strip is mostly transparent and reads as blank paper.
+- **Torn paper image:** retired 2026-11-28 together with `Collage/Cutout` and the "Moon surface + lander" photo.
