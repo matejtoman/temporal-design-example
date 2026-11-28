@@ -99,7 +99,7 @@ function parts(F) {
   };
   walk(F, null); return out;
 }
-const kindOf = n => /^(Grid|Frame)\//.test(n.name) ? 'grid' : /^Mark\//.test(n.name) ? 'mark' : /^Pixel blocks/.test(n.name) ? 'pixel-blocks' : /^Atmosphere\//.test(n.name) ? 'atmosphere' : /^Collage\//.test(n.name) ? 'collage' : n.type === 'TEXT' ? 'text' : n.type === 'INSTANCE' ? 'component' : 'shape';
+const kindOf = n => /^(Grid|Frame|Pattern)\//.test(n.name) ? 'grid' : /^Mark\//.test(n.name) ? 'mark' : /^Pixel blocks/.test(n.name) ? 'pixel-blocks' : /^Atmosphere\//.test(n.name) ? 'atmosphere' : /^Collage\//.test(n.name) ? 'collage' : n.type === 'TEXT' ? 'text' : n.type === 'INSTANCE' ? 'component' : 'shape';
 const report = [];
 for (const v of sec.children) {
   if (v.type !== 'FRAME') continue;

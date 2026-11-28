@@ -53,6 +53,21 @@ Dark content slides use grain at 50% (A) or 60% (B) because the tiled grain at 1
 - Lime only for the cover tag and CTA tags. Blue tags for categories. The four node colours appear only as `Mark/Node` bullets and grid nodes.
 - Chart bars: `text/secondary` (dark) or ink (light), with the highlight colour on the last bar. Both pass 3:1 for non-text marks.
 
+## Clear zones (2026-11-28)
+Rules: only the ground (base fill, starfield, holographic light, glow, grain) sits behind the logo or inside its clear space (half the mark height on every side); only the ground and the hairline grid with its small nodes sit behind text.
+**How the backgrounds are built:** the slide backgrounds are not baked images yet. Each slide holds live `Background · … (flatten)` instances of the master components (stacked atmosphere, grid and orbit instances), and the extras are live layers named `(flatten)` or `(cutout)`. Nothing has been exported. So the fix was made on the live layers; the flatten step later bakes a clean result. Keep the exported PNG one per layout, as before.
+Audit: the `logoZone` and `textOverlap` checks from `skills/temporal-asset/scripts/lint.figma.js`, run over all 30 slides with the `Background` instances expanded (the lint treats a layer named `Background` as ground and would not look inside). Before: 8 slides broke the rules (A01, A10, B01, B02, B07, B08, B09, B10). After: 0 on logo and text (B09: the new labels sit on the photo frames' own chips, which is fine).
+
+| Slide(s) | Problem | Fix | Old value |
+|---|---|---|---|
+| A01 `12:3237`, A10 `12:3862`, B10 `12:6352` | `Grid/Node field` line and `Mark/Orbit arc` ran through the logo corner; orbit crossed the tag, title and subtitle | Master `Background · Title` (`12:2156`): grid instance `74:2158` moved 300 px left (grid now ends at x 1620). Orbit arc hidden on the three slides (`I74:5786;74:2167`, `I74:6123;74:2167`, `I74:6969;74:2167`); A03 and B03 keep it, they are clean | Grid x 0. Orbit visible at -160,-40. No position of the arc clears the logo and every title layout, so it is off on these three |
+| B Cover `12:6177`, Agenda `12:6190`, Data `12:6282`, Quote `12:6308`, Team `12:6320` | Orbit arc crossed titles, subtitle, values, names | Master `Background · Collage` (`12:2265`): orbit `74:2201` lowered to y 940 (a sliver along the bottom edge, under every text box) | y 700 |
+| B Closing `12:6352` | Shooting star `74:6991` over the contacts line | Moved to 960,620 | 700,700 |
+| B Cover, Agenda, Text + image, Two columns, Data, Quote, Team | `Collage/Tape` on photo frames, cards and the stat panel (deprecated 2026-11-28) | 11 tape instances replaced by `Collage/Label` (Lilac), same centre and tilt: `127:10252` FIG. 01 (was `74:6701`), `127:10255` FIG. 02 (`74:6743`), `127:10258` FIG. 04 (`74:6801`), `127:10261` NO. 01 (`74:6826`), `127:10264` NO. 02 (`74:6832`), `127:10267` NO. 01 (`74:6883`), `127:10270` FIG. 08 (`74:6922`), `127:10273` to `127:10282` TEAM 01 to 04 (`74:6939`, `74:6945`, `74:6951`, `74:6957`) | Tape 200×48 at 1300,96 rot -6; 1460,96 rot 8; 1320,112 rot -4; 420,330 rot -10; 1300,310 rot 10; 300,150 rot -8; 1480,170 rot 6; 230,280 rot -10; 670,280 rot 10; 1110,280 rot -10; 1550,280 rot 10 |
+
+The `B Tape` master (`12:2269`) and its master card (`16:8118`) are still on the page, with no instance left; they go when `Collage/Tape` is deleted.
+Contrast audit (AA) on the three layout rows: 296 text layers, 296 pass, 0 fail, 0 check.
+
 ## Google Slides: what gets flattened into the background PNG (per layout)
 Text, tags, panels, rules, bullets, bars, images, photo frames, the logo and the footer stay editable.
 Everything below gets baked into one PNG per layout (Slides can't do blend modes, glows, image opacity stacks or a grain layer over text).
@@ -85,6 +100,6 @@ I checked the busiest slides by eye (A cover with the warm glow behind the subti
 - **Starfield crop:** `Atmosphere/Starfield` includes a small planet on the left edge, which sits behind the binder rail and the title area on content slides. A clean starfield crop for content backgrounds would help.
 - **Light holographic bottom band:** the Holographic light component ends in a pale strip along the bottom edge (it's in the page 05 reference too).
 - **Audit blind spot:** see above. A per-pixel check of text over the flattened PNGs is still needed once they're exported.
-- **Not exported yet:** the background PNGs haven't been exported or tested in Google Slides yet.
+- **Not exported yet:** the background PNGs haven't been exported or tested in Google Slides yet. When they are, check the logo corner and the text areas of each PNG (the clear-zone audit above works on the live layers).
 - **Brand hub copy:** `brand-hub/src/app/templates/page.tsx` still describes C as flat colour blocks. That page isn't mine; update it if C stays light.
 - **Decision for the team:** which direction ships (A, B, C, or a mix).
