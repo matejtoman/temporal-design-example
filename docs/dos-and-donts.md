@@ -25,7 +25,8 @@ These apply to every asset, every format and every partner, with no exceptions f
 - Don't set copy outside the text styles. Use the 28 styles, including the `Slides/*` set.
 
 **Ziggy (mascot)**
-- Use only official Ziggy artwork supplied by the Temporal brand team.
+- Use Ziggy **only in the Community / DevRel register** (see "Two registers" below). Never put Ziggy in an Enterprise asset.
+- Use only official Ziggy artwork supplied by the Temporal brand team. The reference renders on Figma page `00 · References` (`Ziggy reference`, `102:12768`) are for reference only until the official files arrive (Q20).
 - Don't redraw or restyle Ziggy: no other illustration style, 3D render, pixel art, AI-generated version or "inspired by" lookalike.
 - Don't show Ziggy damaged, broken, glitched, distorted, melting, injured, sad or scared.
 - Don't change Ziggy's proportions or colours, and don't add or remove features.
@@ -94,12 +95,30 @@ Cosmic Pop is a **space** world. Every element in an asset has to belong to it.
 - **Seasonal or partner themes** (holidays, Replay, a partner logo) are shown through the space world, for example a planet in the partner's colour or a constellation shaped like the date, never by switching worlds. Ziggy follows the brand team's own rules (see above).
 - If an idea needs an object from outside the space world to make sense, choose a different idea.
 
+## Two registers: Enterprise and Community / DevRel
+Temporal speaks in two registers inside the same Cosmic Pop world (decided 2026-11-28, Figma annotation on `04 · Foundations › 00 Overview`). The full note is Figma frame `04 · Foundations › 10 Brand registers`; the example pair is `08 · Applications › 05 Registers` (`111:2009`).
+
+| | **Enterprise** (default) | **Community / DevRel** |
+|---|---|---|
+| Use for | Product, platform and solution marketing, webinars, case studies, one-pagers, sales and partner material, paid ads, analyst and press, the web | Meetups, Replay and other developer events, OSS and contributor programmes, hackathons, community newsletters and social, developer-advocate content, swag |
+| Feel | Calm, confident, precise | Fun, whimsical, bold. Still Temporal |
+| Colour | 70 / 20 / 10, one accent per asset | Same brand palette, no new colours. Up to three pops per asset, about 60 / 25 / 15 **(draft)** |
+| Accents | One highlighted word, one or two glows, small pixel blocks and nodes | Bigger accents: larger highlight boxes, `Pixel blocks/*` up to 2×, two stronger glows, more node colours **(draft)** |
+| Composition | On the grid, straight, one focal point, at least a third of the canvas calm | Collage-led and playful: overlaps, tilts of 3 to 8° **(draft)**, tape, tickets, labels. Still one message and one headline |
+| Collage | Sparing: one cut-out at most | Encouraged: the `Collage/*` kit from page 03 |
+| Ziggy | **Never** | Allowed, only here, only official artwork (Q20) |
+
+- **Same in both:** one space world, brand colours through tokens only, the logo, type and Ziggy protection rules, one message per asset, the channel CTA rules, `Texture/Grain` under the content, WCAG 2.2 AA.
+- **How to pick:** ask who the asset speaks to. Developers as a community (an event, a meetup, open source, contributors, a DevRel programme) → Community / DevRel. Buyers, teams and organisations (product, platform, sales, press) → Enterprise. If unsure, Enterprise.
+- **Community can, it doesn't have to.** An Enterprise-level asset is still correct in the Community register. The reverse isn't: no collage-heavy, multi-pop or Ziggy assets in Enterprise.
+- Name the register on every asset: in a frame or variant name (`· Community` / `· Enterprise`), in the recipe (`register` in `skills/temporal-asset/catalog/recipes.json`) and on page 08 (the register tag above each recipe card).
+
 ## Common mistakes to avoid
 These are easy to make when you're not a designer, or when you ask an AI to "make it pop".
 - **Don't fill empty space.** Empty dark space is part of the look. Don't add text, icons or decorations because "it feels empty".
 - **Don't add more copy.** If the message doesn't fit in a headline and one line, the asset is the wrong format. Move the rest to the post copy, the page or the email.
-- **Keep the 70 / 20 / 10 colour ratio per composition.** About 70% base, 20% supporting colour and 10% accent.
-- **Don't use more than one accent colour.** Use one accent per asset (lime, mint, blue, pink…), plus the small node colours.
+- **Keep the 70 / 20 / 10 colour ratio per composition.** About 70% base, 20% supporting colour and 10% accent. Community / DevRel can go to about 60 / 25 / 15 (draft).
+- **Don't use more than one accent colour in Enterprise.** Use one accent per asset (lime, mint, blue, pink…), plus the small node colours. Community / DevRel assets can use up to three pops from the palette (see "Two registers").
 - **Don't write headlines in ALL CAPS** and don't use exclamation marks. Caps are only for the small mono labels.
 - **Don't put emoji, hashtags or @handles in the image.** They belong in the post copy.
 - **Don't place text over faces** or over the busiest part of an image.
@@ -189,5 +208,6 @@ Elements and patterns the team has retired. Don't use them, and replace any you 
 
 ## Not decided yet
 The full list, with recommendations and IDs to answer by, is in [open-questions.md](open-questions.md).
+- **Draft (Q31):** the Community / DevRel limits (up to three pops, about 60 / 25 / 15, Pixel blocks up to 2×, tilts of 3 to 8°). The two registers and "Ziggy only in Community / DevRel" are decided.
 - **Missing:** official Ziggy artwork and usage guide from the Temporal brand team (Ziggy isn't in the Figma file yet). Ask for approved poses and file formats.
 - **Missing:** tone of voice, motion, photo licensing, final print specs (printer and proof), social sizes and safe zones per platform.

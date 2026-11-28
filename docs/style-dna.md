@@ -41,6 +41,15 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
 - Blue `#444CE7` = category tags (Webinar). Mint = highlighted word.
 - The four node colours are small and scattered; never big fills.
 
+## Two registers
+The DNA above is the **Enterprise** register, the default. **Community / DevRel** (meetups, Replay, OSS, contributor and developer programmes) keeps every move but turns it up (decided 2026-11-28; the limits are drafts, see [dos-and-donts.md](dos-and-donts.md#two-registers-enterprise-and-community--devrel)):
+- **Bolder colour, same palette:** up to three pops per asset from the brand accents (lime, mint, pink, orange, yellow, blue, violet), about 60 / 25 / 15. No new colours, no off-palette gradients.
+- **Bigger accents:** a larger lime highlight box (`Display/L` and up), `Pixel blocks/*` up to 2×, two stronger glows (warm and cool), more node colours.
+- **More collage:** the page 03 kit (`Collage/Cutout` on a `Collage/Block`, `Tape`, `Ticket`, `Label`) can lead the layout.
+- **Playful composition:** overlaps and small tilts (3 to 8°) on collage pieces and orbits; `Grid/Constellation map` is a good structure. Headline and body stay straight and readable.
+- **Ziggy** appears only here, as official artwork (Q20), whole and untreated. Never in Enterprise.
+- Example pair: `08 · Applications › 05 Registers` (`111:2009`): enterprise webinar `111:2013` vs community meetup `111:2053`.
+
 ## Light version
 - Not flat white: `#F3F8F8` base + the holographic image at 40% + a glow, grid lines in white, ink text `#171616`,
   pixel blocks along the edges (lime, pink, violet, yellow, orange).

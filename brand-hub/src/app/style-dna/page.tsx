@@ -14,11 +14,20 @@ const MOVES: { n: string; t: string; d: React.ReactNode; swatch?: string }[] = [
   { n: "08", t: "Pixel blocks and glows", d: <>Stepped bars in muted slate, violet and rose with one or two pops. One soft corner glow (pink → orange → yellow, or teal), partly off-canvas.</>, swatch: "var(--color-block-violet)" },
 ];
 
+const REGISTERS: [string, string, string][] = [
+  ["Use for", "Product, platform and solution marketing, webinars, case studies, one-pagers, sales, ads, press, the web", "Meetups, Replay and developer events, OSS and contributors, hackathons, community newsletters and social, DevRel content, swag"],
+  ["Feel", "Calm, confident, precise", "Fun, whimsical, bold. Still Temporal"],
+  ["Colour", "70 / 20 / 10, one accent per asset", "Same palette, no new colours. Up to three pops, about 60 / 25 / 15 (draft)"],
+  ["Accents", "One highlighted word, one or two glows, small pixel blocks", "Bigger highlight boxes, pixel blocks up to 2×, two stronger glows (draft)"],
+  ["Composition", "On the grid, straight, one focal point, a calm third", "Collage-led, overlaps, tilts of 3–8° (draft), tape and tickets"],
+  ["Ziggy", "Never", "Allowed, only here, official artwork only (Q20)"],
+];
+
 export default function StyleDnaPage() {
   return (
     <>
       <PageHeader eyebrow="Start · 02" title="Style DNA">
-        <p>What makes an asset look like Temporal, measured from the brand Deck. If a piece has these eight moves, it reads as Cosmic Pop. If it misses them, it reads as generic &ldquo;space tech&rdquo;.</p>
+        <p>What makes an asset look like Temporal, measured from the brand Deck. If a piece has these eight moves, it reads as Cosmic Pop. If it misses them, it reads as generic &ldquo;space tech&rdquo;. The moves come in two registers: Enterprise (the default) and Community / DevRel.</p>
       </PageHeader>
 
       <DnaStage minHeight={420}>
@@ -46,6 +55,29 @@ export default function StyleDnaPage() {
           <><strong>Node colors</strong> (teal, yellow, pink, orange) stay small and scattered. Never big fills.</>,
           <>Labels: small uppercase Space Mono in grey. Supporting copy: grey, regular, short.</>,
         ]} />
+      </Section>
+
+      <Section title="Two registers" eyebrow="Enterprise vs Community / DevRel" id="registers">
+        <p className="ts-body-m muted">Same space world, same palette. Enterprise is the default. Community / DevRel assets (meetups, Replay, open source, contributor and developer programmes) can be more fun, whimsical, colourful and bold. Ziggy, the mascot, appears only there. Decided 2026-11-28; limits marked draft still need sign-off.</p>
+        <div className="table-wrap">
+          <table className="table">
+            <thead><tr><th scope="col"></th><th scope="col">Enterprise (default)</th><th scope="col">Community / DevRel</th></tr></thead>
+            <tbody>
+              {REGISTERS.map(([k, e, c]) => (<tr key={k}><th scope="row">{k}</th><td>{e}</td><td>{c}</td></tr>))}
+            </tbody>
+          </table>
+        </div>
+        <Rules kind="note" items={[
+          <><strong>Same in both:</strong> one space world, brand colours through tokens only, logo, type and Ziggy protection, one message, the channel CTA rules, grain under the content, WCAG 2.2 AA.</>,
+          <><strong>How to pick:</strong> developers as a community (an event, a meetup, open source, contributors, DevRel) → Community / DevRel. Buyers, teams and organisations (product, platform, sales, press) → Enterprise. If unsure, Enterprise.</>,
+          <>Community <em>can</em> be louder; it doesn&rsquo;t have to be. Enterprise never borrows the Community moves, and never uses Ziggy.</>,
+        ]} />
+        <Rules kind="dont" items={[
+          "Ziggy in an Enterprise asset (the asset lint flags it).",
+          "Redrawn, AI-generated, cut-out or grain-treated Ziggy: official artwork only (Q20).",
+          "New colours or off-palette gradients to make a Community piece \"pop\".",
+        ]} />
+        <Callout>Example pair in Figma: <code>08 Applications › 05 Registers</code> (node <code>111:2009</code>), recipes RG-01 and RG-02. Full note: <code>04 Foundations › 10 Brand registers</code>.</Callout>
       </Section>
 
       <Section title="Don'ts">

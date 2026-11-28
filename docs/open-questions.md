@@ -7,6 +7,7 @@ When a question is answered, the answer goes into the right doc or token, and th
 - **Q26 · Aeonik.** Aeonik is the brand typeface; Figma and the Brand Hub use Inter as a stand-in today. Two things to settle:
   - **Web licence:** the Aeonik licence Temporal owns may cover design apps only. Showing it on a website (the Brand Hub, temporal.io) needs a web-font licence. Does Temporal have one, or should the Brand Hub stay on Inter?
   - **The switch in Figma:** once Aeonik is installed on the designer's computer, someone runs the Font Swap plugin (`figma-plugins/font-swap`, Inter → Aeonik) on the text styles once, and every asset follows. Who should do it, and when?
+- **Q31 · Community / DevRel limits.** The two registers and "Ziggy only in Community / DevRel" are decided (2026-11-28). The Community limits are drafts: up to three accent pops per asset, about 60 / 25 / 15, `Pixel blocks/*` up to 2×, tilts of 3 to 8° on collage pieces. Recommendation: keep them and review after the first real community assets.
 
 ## Waiting for input
 - **Q17 · Print profile.** It depends on where each job is printed: US printers use GRACoL 2006, European ones FOGRA39. Both sets of values are in `tokens/print.md`; pick per job.
