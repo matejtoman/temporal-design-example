@@ -2,7 +2,8 @@
 // Audits every variant in one request section on "10 · Generated": WCAG contrast (core.js)
 // plus the token rules on the nodes the skill drew itself (no unbound solid paints, no text
 // without a text style; instances are skipped, they inherit the library's bindings) and the
-// Deck rules (Texture/Grain on top at full size, no Texture/Noise effect style), no off-brand colours
+// Deck rules (Texture/Grain full frame UNDER the content, no grain on a content box, softer Dark grain,
+// no Texture/Noise effect style), no off-brand colours
 // (unbound solids or gradient stops) and the CTA button count allowed for the format.
 const SECTION_ID = '__SECTION_ID__';
 const page = figma.root.children.find(p => p.name === '10 · Generated');
@@ -34,15 +35,29 @@ for (const v of sec.children) {
     if (n.type === 'TEXT' && !n.textStyleId) unstyledText.push(n.id + ' ' + n.name);
   }
   const maxButtons = MAX_BUTTONS[Math.round(v.width) + 'x' + Math.round(v.height)];
-  // Deck rules: Texture/Grain is the top layer at full size; nothing uses the deprecated Texture/Noise effect style.
-  const top = v.children[v.children.length - 1];
-  const grainOnTop = !!(top && top.type === 'INSTANCE' && top.name === 'Texture/Grain' && Math.round(top.width) === Math.round(v.width) && Math.round(top.height) === Math.round(v.height));
+  // Deck rules (Q30, 2026-11-28): one Texture/Grain, full frame, under the content. Only background layers
+  // (same list as k.grain in kit.figma.js) may sit below it, and no grain sits inside a content box
+  // (grain nested in an Atmosphere/* instance is part of the background and fine). Dark grain ≤ 70%.
+  const BACKGROUND_LAYER = /^(Atmosphere\/|Grid\/|Grid · |Mark\/Orbit arc|Orbit arc|Starfield|Glow|Asteroid|Marker|\+$|Perspective floor|Holographic|Background)/;
+  const isGrain = n => n.type === 'INSTANCE' && n.name === 'Texture/Grain';
+  const grains = v.children.filter(isGrain);
+  const g = grains[0];
+  const grain = {
+    present: grains.length === 1,
+    fullFrame: !!g && Math.round(g.x) === 0 && Math.round(g.y) === 0 && Math.round(g.width) === Math.round(v.width) && Math.round(g.height) === Math.round(v.height),
+    // content layers painted under the grain, i.e. with grain on top of them
+    contentUnderGrain: g ? v.children.slice(0, v.children.indexOf(g)).filter(c => !BACKGROUND_LAYER.test(c.name)).map(c => c.id + ' ' + c.name) : [],
+    // grain instances inside content boxes (cards, panels, inputs)
+    grainInBox: v.findAll(n => isGrain(n) && n.parent !== v).filter(n => { for (let q = n.parent; q && q !== v; q = q.parent) if (/^Atmosphere\//.test(q.name)) return false; return true; }).map(n => n.id + ' in ' + n.parent.name),
+    darkTooStrong: !!g && !(g.variantProperties && g.variantProperties.Mode === 'Light') && g.opacity > 0.71
+  };
+  grain.ok = grain.present && grain.fullFrame && !grain.contentUnderGrain.length && !grain.grainInBox.length && !grain.darkTooStrong;
   const noiseStyle = [];
   for (const n of [v, ...v.findAll(n => 'effectStyleId' in n && !!n.effectStyleId)]) {
     if (!n.effectStyleId) continue; const st = await figma.getStyleByIdAsync(n.effectStyleId);
     if (st && /noise/i.test(st.name)) noiseStyle.push(n.id + ' ' + n.name);
   }
-  report.push({ variant: v.name, id: v.id, ...a.counts, issues: a.results, rawPaints, offBrandGradients, unstyledText, grainOnTop, noiseStyle,
+  report.push({ variant: v.name, id: v.id, ...a.counts, issues: a.results, rawPaints, offBrandGradients, unstyledText, grain, noiseStyle,
     buttons, maxButtons: maxButtons === undefined ? "unknown size: use the nearest format" : maxButtons });
 }
 return report;

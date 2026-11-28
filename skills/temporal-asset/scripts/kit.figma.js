@@ -12,10 +12,13 @@
 //   await k.orbit(v, { y: 360 });                 // exactly one Mark/Orbit arc
 //   const h = await k.headline(v, 'Headline/H1', ['Durable Execution', '[101]'], { x: 64, y: 180 });
 //   ... tags, body, button, logo, Pixel blocks/* ...
-//   await k.grain(v);                             // Texture/Grain LAST, full frame, mode follows the variant
+//   await k.grain(v);                             // Texture/Grain, full frame, UNDER the content (places itself)
 // Headline markup: [word] = lime box (accent/primary + text/on-light), *word* = mint (color/accent/highlight).
 
 async function kit() {
+  // Background layers: everything the grain may sit on top of. The first child that doesn't match is content.
+  const BACKGROUND_LAYER = /^(Atmosphere\/|Grid\/|Grid · |Mark\/Orbit arc|Orbit arc|Starfield|Glow|Asteroid|Marker|\+$|Perspective floor|Holographic|Background)/;
+  const GRAIN_DARK_OPACITY = 0.7; // Dark grain is 70% of the component's strength; Light stays at 100%.
   const cols = await figma.variables.getLocalVariableCollectionsAsync();
   const colorCol = cols.find(c => c.name === 'Color');
   const V = {};
@@ -185,10 +188,19 @@ async function kit() {
       const i = await k.inst(v, '39:2676', { name: 'Mark/Orbit arc' });
       i.resize(width, width / 4); i.x = x !== undefined ? x : -(width - W) / 2; i.y = y !== undefined ? y : H * 0.45; return i;
     },
-    // Texture/Grain as the TOP layer, full frame. Call last.
+    // Texture/Grain, full frame, UNDER the content (Q30, 2026-11-28): it sits right above the
+    // background layers (atmosphere, glows, grids, orbit, background imagery) and below the first
+    // content layer (logo, copy, tags, cards, panels, inputs, pixel blocks), so boxes that hold
+    // text stay clean. Safe to call at any point; it places itself. Dark grain at 70% opacity.
     async grain(v) {
-      const i = await k.inst(v, '50:2297', { variant: { Mode: modes.get(v.id) === 'Light' ? 'Light' : 'Dark' }, name: 'Texture/Grain' });
-      i.resize(v.width, v.height); i.x = 0; i.y = 0; return i;
+      const light = modes.get(v.id) === 'Light';
+      const i = await k.inst(v, '50:2297', { variant: { Mode: light ? 'Light' : 'Dark' }, name: 'Texture/Grain' });
+      i.resize(v.width, v.height); i.x = 0; i.y = 0;
+      if (!light) i.opacity = GRAIN_DARK_OPACITY;
+      const rest = v.children.filter(c => c !== i);
+      const at = rest.findIndex(c => !BACKGROUND_LAYER.test(c.name));
+      v.insertChild(at < 0 ? rest.length : at, i);
+      return i;
     },
     // Headline as auto-layout lines. lines: ['Never lose a', 'workflow *again.*'] or ['Temporal 101', 'in [Go]'].
     // [word] → lime box (keep trailing punctuation inside the brackets), *word* → mint text.

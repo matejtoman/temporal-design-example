@@ -41,7 +41,8 @@ The default build (`references/layouts.md › Default Deck build`, all via kit h
 night `color/bg/canvas` (Light: `color/bg/deep`) → `Atmosphere/Starfield` rotated 180° (Light: `Atmosphere/Holographic light`)
 → one corner glow (`Atmosphere/Glow cool`/`warm`) → `Grid/Node field` or a `Grid/Horizon plane` floor → one `Mark/Orbit arc`
 → sparing imagery (`Atmosphere/Asteroid`, `Planet`, `Shooting star`) → Inter Light headline with **one** highlighted word
-(lime box or mint `color/accent/highlight`) → grey copy → lime CTA **only where the channel allows one** → one `Pixel blocks/*` → **`Texture/Grain` on top**.
+(lime box or mint `color/accent/highlight`) → grey copy → lime CTA **only where the channel allows one** → one `Pixel blocks/*`.
+**`Texture/Grain` sits under the content** (full frame, right above the background layers): cards, panels, inputs and every box that holds text stay clean, only the background carries grain, and Dark grain runs at 70%. On a dark asset whose content is one panel (like the CTA block), the page around the panel stays clean black.
 Never the deprecated `Texture/Noise` effect style. Use library instances, not raw `imageHash` copies. References to match:
 the LinkedIn cover style test (node `33:2452` on `10 · Generated`) and the page 08 assets (`recipes.json › example`).
 
@@ -79,20 +80,20 @@ await k.generatedPage();
 const sec = k.section('YYYY-MM-DD · <Format W×H> · <Message>', W, H);   // today's date
 { const v = k.variant(sec, 'A · Perspective-led · Dark', W, H, 0, 'Dark');
   await k.atmosphere(v); await k.glow(v, 'cool'); await k.floor(v, 430); await k.orbit(v, { y: 400 });
-  /* imagery, logo, tag, */ await k.headline(v, 'Headline/H1', ['Durable Execution', '[101]'], { x: 64, y: 186 });
-  /* body, button, pixel blocks */ await k.grain(v); }
-{ const v = k.variant(sec, 'B · Grid-led · Dark', W, H, 1, 'Dark'); /* … */ await k.grain(v); }
-{ const v = k.variant(sec, 'C · Holographic · Light', W, H, 2, 'Light'); /* … */ await k.grain(v); }
+  await k.grain(v); /* imagery, logo, tag, */ await k.headline(v, 'Headline/H1', ['Durable Execution', '[101]'], { x: 64, y: 186 });
+  /* body, button, pixel blocks */ }
+{ const v = k.variant(sec, 'B · Grid-led · Dark', W, H, 1, 'Dark'); /* background, */ await k.grain(v); /* content */ }
+{ const v = k.variant(sec, 'C · Holographic · Light', W, H, 2, 'Light'); /* background, */ await k.grain(v); /* content */ }
 return { section: sec.id, A, B, C };
 ```
-- Layer order = paint order: atmosphere, glow, structure, orbit, imagery, copy, pixel blocks, and `k.grain(v)` always last.
+- Layer order = paint order: atmosphere, glow, structure, orbit, imagery, **grain** (`k.grain(v)`), then copy, panels and pixel blocks. `k.grain` places itself right above the background layers wherever you call it, so a late call still lands under the content; never move it back on top.
 - Use the format's margin (`formats.json › margin`) for every edge-aligned element; respect `safeZone`.
 - Group related text (eyebrow + headline + body + button) in `k.stack` auto-layout so it reflows.
 - A failed call rolls back completely; fix and re-run the whole call (no cleanup needed). If a call *succeeded* and you rebuild, delete the old section first or `k.section` returns the existing one.
 
 ### 4 · Check every variant
 1. **Screenshot** each variant (`await node.screenshot({ scale: 0.4–0.5 })` in one call). Compare with `33:2452` and the matching page 08 example. Fix clipped or overflowing text, text crossing the orbit or horizon, glows behind body copy, two moons, cramped margins, default placeholder copy, and marks/labels sitting on a color they don't contrast with (the audit can't see vector marks). Targeted fixes only, then one re-screenshot.
-2. **Audit**: one `use_figma` call = the contents of `<repo>/figma-plugins/contrast-check/core.js` + `scripts/lint.figma.js` with `__SECTION_ID__` replaced. It returns per variant WCAG AA `pass/fail/check`, `rawPaints`, `unstyledText`, `grainOnTop`, `noiseStyle`, `buttons` and `maxButtons` (from the channel rules, by frame size). **Fix every fail, rawPaint, offBrandGradient, unstyledText and noiseStyle, make `grainOnTop` true and keep `buttons` ≤ `maxButtons`**, re-run until clean. `check` = text on an image or gradient: look at it; add a `color/overlay/scrim` panel behind the text if it is hard to read.
+2. **Audit**: one `use_figma` call = the contents of `<repo>/figma-plugins/contrast-check/core.js` + `scripts/lint.figma.js` with `__SECTION_ID__` replaced. It returns per variant WCAG AA `pass/fail/check`, `rawPaints`, `unstyledText`, `grain`, `noiseStyle`, `buttons` and `maxButtons` (from the channel rules, by frame size). **Fix every fail, rawPaint, offBrandGradient, unstyledText and noiseStyle, make `grain.ok` true (one full-frame grain, no content under it, no grain inside a box, Dark ≤ 70%) and keep `buttons` ≤ `maxButtons`**, re-run until clean. `check` = text on an image or gradient: look at it; add a `color/overlay/scrim` panel behind the text if it is hard to read.
 
 ### 5 · Report
 For the request, in chat:
