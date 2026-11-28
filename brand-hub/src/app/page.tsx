@@ -39,7 +39,7 @@ export default function Home() {
             ["Near-black base", "Near-black (Night 900) carries about 70% of every layout, with a real starfield, thin grid and grain. Light mode uses a holographic wash over Moonlight White."],
             ["Pop accents", "Aurora Lime is the signature. Blue, violet, pink, orange, yellow, lilac and sage pop on top."],
             ["Thin grid, nodes, orbit", "A hairline grid on one side with small teal, yellow, pink and orange nodes, crossed by one pink orbit."],
-            ["Vintage space collage", "Cutouts, tape and labels add warmth and a human, handmade edge."],
+            ["Geometric space collage", "Colour blocks, planets, labels and tickets add playful layers, kept geometric."],
           ].map(([t, d]) => (
             <div className="card" key={t}><h3>{t}</h3><p>{d}</p></div>
           ))}

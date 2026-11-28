@@ -9,6 +9,7 @@
 // logo or in its clear space (half the mark height on every side), nothing but the ground (and the hairline
 // grid) behind text; and the register rule:
 // Ziggy only in a Community / DevRel variant (a variant or section name containing "Community" or "DevRel").
+// Also the retired collage pieces (docs/dos-and-donts.md "Deprecated": Collage/Cutout, Collage/Paper note, real space photos).
 const SECTION_ID = '__SECTION_ID__';
 const page = figma.root.children.find(p => p.name === '10 · Generated');
 await figma.setCurrentPageAsync(page);
@@ -19,6 +20,10 @@ const insideInstance = (n, root) => { for (let q = n.parent; q && q !== root; q 
 const MAX_BUTTONS = { '1440x810': 1, '390x844': 1, '1920x1080': 1, '816x1056': 1, '794x1123': 1,
   '1080x1080': 0, '1080x1350': 0, '1080x1920': 0, '1200x627': 1, '1600x900': 0, '1200x400': 0,
   '3000x2000': 0, '600x900': 0, '1200x1800': 0, '1584x396': 0, '1500x500': 0, '1200x630': 1 };
+// Retired 2026-11-28: shaped cutouts (torn paper, porthole, arch, star, float, stepped), the torn-edge Paper note,
+// and the six AI NASA-style space photos (astronaut, rocket, moon + lander, ringed planet, satellite, dish).
+const RETIRED_COMPONENT = /^(Collage\/Cutout|Collage\/Paper note|DEPRECATED)|astronaut/i;
+const RETIRED_IMAGE_HASHES = ['358a9824', '3b2bda1a', '2cfb3752', '271ba522', 'cebcc536', '891fcfb8']; // first 8 chars of imageHash
 
 // ---- Clear-zone geometry (logo clear space, elements behind text) -----------------------------------------------
 // Ground = what may sit behind the logo and its clear space: base fill, starfield, holographic light, glow, grain.
@@ -114,6 +119,15 @@ for (const v of sec.children) {
     if (paints.some(p => p.type && p.type.indexOf('GRADIENT') === 0 && p.gradientStops.some(s => !(s.boundVariables && s.boundVariables.color)))) offBrandGradients.push(n.id + ' ' + n.name);
     if (n.type === 'TEXT' && !n.textStyleId) unstyledText.push(n.id + ' ' + n.name);
   }
+  const retired = [];
+  for (const n of v.findAll(() => true)) {
+    if (n.type === 'INSTANCE') {
+      const mc = await n.getMainComponentAsync();
+      const setName = mc && mc.parent && mc.parent.type === 'COMPONENT_SET' ? mc.parent.name : (mc ? mc.name : n.name);
+      if (RETIRED_COMPONENT.test(setName) || RETIRED_COMPONENT.test(n.name)) retired.push(n.id + ' ' + n.name + ' (retired component)');
+    }
+    if (Array.isArray(n.fills) && n.fills.some(p => p.type === 'IMAGE' && p.imageHash && RETIRED_IMAGE_HASHES.includes(p.imageHash.slice(0, 8)))) retired.push(n.id + ' ' + n.name + ' (retired space photo)');
+  }
   const maxButtons = MAX_BUTTONS[Math.round(v.width) + 'x' + Math.round(v.height)];
   // Deck rules (Q30, 2026-11-28): one Texture/Grain, full frame, under the content. Only background layers
   // (same list as k.grain in kit.figma.js) may sit below it, and no grain sits inside a content box
@@ -184,7 +198,7 @@ for (const v of sec.children) {
   // Community-only traits: 8-bit pixel shapes and colour-stripe barcodes. Name them 'Pixel ring', 'Pixel bracket',
   // 'Pixel chevron' or 'Stripe barcode' when you build them (Pixel blocks/* are fine in both registers).
   const communityOnlyInEnterprise = register === 'enterprise' ? v.findAll(n => /^(Pixel (ring|bracket|chevron)|Stripe barcode)/i.test(n.name)).map(n => n.id + ' ' + n.name) : [];
-  report.push({ variant: v.name, id: v.id, ...a.counts, issues: a.results, rawPaints, offBrandGradients, unstyledText, grain, noiseStyle, deprecated, logoZone, textOverlap,
+  report.push({ variant: v.name, id: v.id, ...a.counts, issues: a.results, rawPaints, offBrandGradients, unstyledText, grain, noiseStyle, retired, deprecated, logoZone, textOverlap,
     register, ziggyInEnterprise, communityOnlyInEnterprise,
     buttons, maxButtons: maxButtons === undefined ? "unknown size: use the nearest format" : maxButtons });
 }

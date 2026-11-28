@@ -83,13 +83,12 @@ Retired 2026-11-28, never use: Grid/Golden spiral, Grid/Fibonacci modular, Grid/
 ## Collage kit (page 03)
 | Component | id | Variants / props |
 |---|---|---|
-| Collage/Cutout | `12:5484` | Shape: Porthole, Arch, Torn paper, Stepped, Star, Float · Tone: Mono, Duotone, Halftone. 480×480. Photo on layer "Image". Float = dark grounds only |
-| Collage/Block | `12:7203` | Color: Lime, Blue, Violet, Pink, Orange, Lilac, Yellow, Sage. 160×160, resize freely; offset 96 behind a cutout |
+| Collage/Treatment | `12:5506` | Treatment: Mono, Duotone (Lime, Blue, Pink, Orange, Lilac, Yellow), Halftone, Grain. 320×320 tile, image on layer "Image". For people photos and the engraved deck imagery only |
+| Collage/Block | `12:7203` | Color: Lime, Blue, Violet, Pink, Orange, Lilac, Yellow, Sage. 160×160, resize freely; offset 96 behind the hero (Atmosphere/Planet, Atmosphere/Asteroid or an image tile) |
 | Collage/Label | `12:7148` | Style: Lime, Pink, Lilac, Yellow, White, Outline · `Text#12:128` |
-| Collage/Tape | `12:7161` | Color: Sage, Yellow, Lilac, Lime · `Text#12:133` |
+| Collage/Tape | `12:7161` | Color: Sage, Yellow, Lilac, Lime · `Text#12:133`. Not recommended since 2026-11-28 (cartoon piece); don't use in new work |
 | Collage/Ticket | `12:7163` | `Number#12:134`, `Line 1#12:135`, `Line 2#12:136`, `Line 3#12:137` |
-| Collage/Stamp | `12:7181` | `Top#12:138`, `Center#12:139`, `Bottom#12:140`; lime/blue signal ink: keep it on the canvas ground, not on a colored block |
-| Collage/Paper note | `12:7187` | `Eyebrow#12:141`, `Body#12:142` (≤120 chars) |
+| Collage/Stamp | `12:7181` | `Top#12:138`, `Center#12:139`, `Bottom#12:140`; lime/blue signal ink: keep it on the canvas ground, not on a colored block. Under review since 2026-11-28 (reads as stock vector); avoid in new work |
 | Collage/Pixel steps | `12:7252` | Color: Lime, Pink, Blue, Orange |
 | Collage/Orbit | `12:7253` | `Label#12:143` |
 

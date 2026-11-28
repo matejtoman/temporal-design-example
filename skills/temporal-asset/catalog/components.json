@@ -11,7 +11,7 @@
     {
       "id": "10:94",
       "name": "03 · Collage explorations",
-      "count": 11
+      "count": 9
     },
     {
       "id": "10:96",
@@ -29,7 +29,7 @@
       "count": 8
     }
   ],
-  "count": 135,
+  "count": 133,
   "components": [
     {
       "name": "Grid/Horizon plane",
@@ -130,36 +130,6 @@
       "description": "The Deck cover grid: thin grid/line cells (135px at 1440) on the right 60% of the canvas, scattered square nodes in node/teal (most), yellow, pink and orange, white crosshairs at the field corners and one white square marker. Use behind any hero, cover, social or event piece; the left 40% stays clear for type. Flip horizontally to put the field on the left. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
     },
     {
-      "name": "Collage/Cutout",
-      "type": "set",
-      "page": "03 · Collage explorations",
-      "pageId": "10:94",
-      "id": "12:5484",
-      "key": "d53f9ead3c7a0cbb27a7dcf9318556e13104fecc",
-      "size": [
-        1728,
-        3060
-      ],
-      "frame": "Collage / 03 Kit",
-      "description": "Shaped photo cutout, the core collage piece. Shape: Porthole (circle + ring; planets, hero subjects), Arch (rockets, vertical subjects), Torn paper (landscapes, moon surface; white paper edge), Stepped (pixel-stepped corners; tech/data subjects), Star (4-point accent; small sizes), Float (photo shot on pure black; LIGHTEN blend drops the black, dark grounds only). Tone: Mono (grayscale), Duotone (accent colour under a multiplied grayscale photo; rebind the solid fill to recolour), Halftone (grayscale + dot screen). Swap the photo on the layer \"Image\". 1 hero + 2–4 supports per composition. Light mode: the Torn paper \"Paper edge\" uses color/bg/inverse (white on dark); on Light grounds override it to color/accent/sage (or color/bg/canvas over a block). Float is dark-ground only.",
-      "variants": {
-        "Shape": [
-          "Porthole",
-          "Arch",
-          "Torn paper",
-          "Stepped",
-          "Star",
-          "Float"
-        ],
-        "Tone": [
-          "Mono",
-          "Duotone",
-          "Halftone"
-        ]
-      },
-      "defaultVariant": "Shape=Porthole, Tone=Mono"
-    },
-    {
       "name": "Collage/Treatment",
       "type": "set",
       "page": "03 · Collage explorations",
@@ -171,7 +141,7 @@
         1104
       ],
       "frame": "Collage / 03 Kit",
-      "description": "Approved photo treatments for collage imagery. Mono = grayscale +30% contrast (default). Duotone = brand accent under a multiplied grayscale photo (black shadows, accent highlights); one per composition. Halftone = grayscale with dot-screen tile (print feel). Grain = mono with film noise. Never use raw full-colour photos; that is Replay's look.",
+      "description": "Approved image treatments for people photos and the engraved deck imagery. Mono = grayscale +30% contrast (default). Duotone = brand accent under a multiplied grayscale image (black shadows, accent highlights); one per composition. Halftone = grayscale with dot-screen tile (print feel). Grain = mono with film noise. Never use raw full-colour photos, and never real space photos (retired 2026-11-28).",
       "variants": {
         "Treatment": [
           "Mono",
@@ -199,7 +169,7 @@
         50
       ],
       "frame": "Collage / 03 Kit",
-      "description": "Small Space Mono sticker label (uppercase). Use 1–3 per composition next to cutouts for timestamps, status (RUNNING / RETRY 03 · OK / COMPLETED), coordinates or event metadata. Lime = primary highlight; match other colours to the composition accent. White/Outline for neutral metadata.",
+      "description": "Small Space Mono tag (uppercase). Deck use: Lime for primary tags/CTAs, Blue for category tags (Webinar, Event), Outline/White for neutral metadata. Pink/Lilac/Yellow sparingly, max one per composition. Content: timestamps, status, coordinates, event metadata.",
       "variants": {
         "Style": [
           "Lime",
@@ -230,7 +200,7 @@
         52
       ],
       "frame": "Collage / 03 Kit",
-      "description": "Translucent masking tape with zig-zag ends. Use to \"pin\" a cutout corner or a paper note to the canvas, rotated ±4–8°. Optional Space Mono text; clear it for plain tape.",
+      "description": "Translucent-look masking tape with zig-zag ends. Not recommended since 2026-11-28: it reads as a cartoon piece next to the geometric collage rule, so the recipe no longer uses it. Kept until the team decides (see the Needs decision note on page 03). Optional Space Mono text (inside \"Text bg\", which repeats the tape colour so contrast checkers can see the background). Clear the text for plain tape.",
       "variants": {
         "Color": [
           "Sage",
@@ -291,7 +261,7 @@
         200
       ],
       "frame": "Collage / 03 Kit",
-      "description": "Round rubber-stamp seal in color/accent/signal (lime on dark, Neptune blue on light). Use once per composition as a \"verified / completed\" mark overlapping a cutout edge, rotated −8 to −15°. Center text: OK, 2027, 100%, a short number.",
+      "description": "Round rubber-stamp seal in color/text/primary (near-white on dark, ink on light). Use at most once per composition as a \"verified / completed\" mark overlapping a block edge, rotated −8 to −15°. Center text: OK, a short number. Not lime: lime is reserved for CTAs, tags and highlights. Under review since 2026-11-28 (the round badge was called stock vector on the 2027 poster): avoid it in new work until the team decides.",
       "text": {
         "Top": {
           "key": "Top#12:138",
@@ -308,30 +278,6 @@
       }
     },
     {
-      "name": "Collage/Paper note",
-      "type": "component",
-      "page": "03 · Collage explorations",
-      "pageId": "10:94",
-      "id": "12:7187",
-      "key": "9873178af85d9247e822b300340fa8681c937011",
-      "size": [
-        440,
-        240
-      ],
-      "frame": "Collage / 03 Kit",
-      "description": "Torn paper scrap for a short quote, stat or note (max ~120 characters). Pin with Collage/Tape. Stays Moonlight White with dark text in both modes.",
-      "text": {
-        "Eyebrow": {
-          "key": "Eyebrow#12:141",
-          "default": "FIELD NOTE"
-        },
-        "Body": {
-          "key": "Body#12:142",
-          "default": "“Workflows that survive anything, from a pod restart to a re"
-        }
-      }
-    },
-    {
       "name": "Collage/Block",
       "type": "set",
       "page": "03 · Collage explorations",
@@ -343,7 +289,7 @@
         160
       ],
       "frame": "Collage / 03 Kit",
-      "description": "Flat colour block placed behind a cutout, offset by one grid module (48–96 px). Resize freely, keep sharp corners. One accent block colour per composition (plus lime if needed). Never gradients.",
+      "description": "Flat colour block placed behind the hero (planet, asteroid or image tile), offset by one grid module. Deck rule: mostly muted (Muted slate / violet / rose), with at most one pop colour per composition. Resize freely, sharp corners, never gradients. For stepped bars use Pixel blocks/* from page 05.",
       "variants": {
         "Color": [
           "Lime",
@@ -370,7 +316,7 @@
         96
       ],
       "frame": "Collage / 03 Kit",
-      "description": "Stepped pixel cluster (24 px squares) that breaks a cutout or block corner, a nod to Replay's glitch squares in flat brand colour. Place on a corner, rotate in 90° steps only. Max 2 per composition.",
+      "description": "Stepped pixel cluster (24 px squares) that breaks a block corner, a nod to Replay's glitch squares in flat brand colour. Place on a corner, rotate in 90° steps only. Max 2 per composition.",
       "variants": {
         "Color": [
           "Lime",
@@ -393,7 +339,7 @@
         220
       ],
       "frame": "Collage / 03 Kit",
-      "description": "Thin elliptical orbit with a lime node and label. Wrap it around a Porthole cutout or connect two pieces to suggest movement across time. Scale freely; keep stroke 1–2 px.",
+      "description": "Thin elliptical orbit in color/orbit (pink, hairline) with a small white square marker and an optional mono label, matching the Deck orbit. Wrap it around a planet. Max one orbit per composition (or use Mark/Orbit arc from page 05 instead).",
       "text": {
         "Label": {
           "key": "Label#12:143",
@@ -413,7 +359,7 @@
         288
       ],
       "frame": "Collage / 03 Kit",
-      "description": "Temporal node grid patch (96 px module, coloured intersection nodes) from the Cosmic Pop deck. Lay it under a collage so cutouts snap to modules; scale in 96 px steps. Replaces Replay's ruler lines."
+      "description": "Temporal node grid patch (96 px module, coloured intersection nodes) from the Cosmic Pop deck. Lay it under a collage so blocks snap to modules; scale in 96 px steps. Replaces Replay's ruler lines."
     },
     {
       "name": "Pattern/Dot matrix",
@@ -623,7 +569,7 @@
         240
       ],
       "frame": "GFX / 02 Shapes",
-      "description": "Soft blurred nebula orb (layer blur 32). Place behind cutouts, planets or headlines to add depth, like the 3D blur on the Texture slide. Overlap edges of frames. Google Slides cannot render layer blur: export this shape as a PNG (2x) and place it as an image."
+      "description": "Soft blurred nebula orb (layer blur 32). Place behind planets or headlines to add depth, like the 3D blur on the Texture slide. Overlap edges of frames. Google Slides cannot render layer blur: export this shape as a PNG (2x) and place it as an image."
     },
     {
       "name": "Shape/Ringed planet",
