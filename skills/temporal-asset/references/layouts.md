@@ -14,11 +14,12 @@ Layer order, bottom → top, with the kit helpers:
 | 3 | Structure | `k.nodeField(v)` (right 60%) **or** `k.floor(v, top)` (perspective) | `k.nodeField(v)` |
 | 4 | One orbit | `k.orbit(v, { y })`; keep it off the eyebrow and headline | optional |
 | 5 | Imagery (sparingly) | `Atmosphere/Asteroid` cropped off the top-right, or `Shooting star`, or `Planet` at an edge | none, or a `Collage/Cutout` Stepped |
-| 6 | Copy | Logo `Auto` (M, 56) · Tag Blue or mono eyebrow `text/secondary` · `k.headline` (Inter Light, one highlight) · `Body/L` in `text/secondary` · Button Primary L, icon off, arrow in label | same; ink text comes from Light mode |
-| 7 | Pixel blocks | one `Pixel blocks/*` at an edge (Stepped bars, Timeline, Edge stack) | `Pixel blocks/Corner light` bottom-right |
-| 8 | Grain | `k.grain(v)` last (Mode=Dark) | `k.grain(v)` last (Mode=Light) |
+| 6 | Grain | `k.grain(v)` (Mode=Dark, 70% opacity), full frame, **under the content** | `k.grain(v)` (Mode=Light) |
+| 7 | Copy | Logo `Auto` (M, 56) · Tag Blue or mono eyebrow `text/secondary` · `k.headline` (Inter Light, one highlight) · `Body/L` in `text/secondary` · Button Primary L, icon off, arrow in label | same; ink text comes from Light mode |
+| 8 | Pixel blocks | one `Pixel blocks/*` at an edge (Stepped bars, Timeline, Edge stack) | `Pixel blocks/Corner light` bottom-right |
 
 Rules:
+- Grain stays under the content: cards, panels, inputs and any box with text stay clean; only the background carries grain. On a dark asset whose content is one panel (CTA block style), keep the page around the panel clean black.
 - One highlight per asset: lime box `[word]` (best on 2nd line or end of line) or mint `*word*` (best when the word starts the line). Keep trailing punctuation inside the box.
 - Headline sizes: `Headline/H1` (72) for 1200×627 and smaller; `Display/L` (96) for 1080-wide social and 1600 headers; `Display/XL`/`XXL` for backdrops and stories.
 - Lime only for the CTA, tags and the highlight box. Never on grids or decoration.

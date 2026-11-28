@@ -21,7 +21,7 @@ Use these before anything else; the kit helpers in brackets place them with the 
 | Mark/Crosshair · Mark/Marker | `39:2681` · `39:2687` | White `+` on grid corners (2–3); square on the orbit (1) |
 | Mark/Node | `39:2696` | Color: Teal, Yellow, Pink, Orange. 7×7; list markers, scattered nodes |
 | Pixel blocks/Stepped bars · Edge stack · Timeline · Corner light | `40:2633` `40:2644` `40:2656` `40:2671` | One per layout, at an edge or beside imagery, never behind text. Corner light = Light layouts. Edge stack: resize to (40, H − 80) |
-| Texture/Grain | `50:2297` | Mode: Dark, Light. **Top layer, full frame, on every asset** [`k.grain`, call last]. Never the old `Texture/Noise` effect style |
+| Texture/Grain | `50:2297` | Mode: Dark, Light. **Full frame on every asset, under the content** (right above the background layers; boxes with text stay clean). Dark instance at 70% opacity [`k.grain`]. Never the old `Texture/Noise` effect style |
 
 Headline highlight: `k.headline(v, style, ['Temporal 101', 'in [Go]'])` → lime box (`color/accent/primary` + `text/on-light`);
 `'*Never* lose a'` → mint word (`color/accent/highlight`, mint on dark / blue on light). One highlight per asset.
