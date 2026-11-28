@@ -129,7 +129,7 @@ These are easy to make when you're not a designer, or when you ask an AI to "mak
 | Do | Don't |
 |---|---|
 | Use thin grid lines (1 px or less) in `color/grid/line` (white 16%), with big cells about ¼ of the height, usually on one side. | Use thick or bright grid lines, or cover the whole canvas with grid. |
-| Put small node squares (7×7 at 1600 px) on some intersections in teal, yellow, pink and orange, with teal most often. | Fill every intersection, or use node colours as big fills. |
+| Put small node squares (7×7 at 1600 px) on some intersections in teal, yellow, pink and orange, with teal most often. | Fill every intersection, use node colours as big fills, or use a node to carry meaning (as the only marker of a step or status). On light backgrounds teal nodes are too faint for that. |
 | Use at most **one** thin pink orbit arc (`color/orbit`, 1.2 px) across the composition, when it helps. It is one element among many, not a signature mark. | Use several orbits, or let the orbit cross the headline or body text. |
 | Add white `+` crosshairs at grid corners and a small white square on the orbit. | Scatter marks at random with no grid underneath. |
 | Make pixel blocks mostly muted (`block/slate`, `violet`, `rose`) with one or two pops. | Build pixel blocks only from bright colours, or with lime as the main tone. |
