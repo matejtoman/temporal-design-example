@@ -21,7 +21,7 @@ Use these before anything else; the kit helpers in brackets place them with the 
 | Mark/Crosshair · Mark/Marker | `39:2681` · `39:2687` | White `+` on grid corners (2–3); square on the orbit (1) |
 | Mark/Node | `39:2696` | Color: Teal, Yellow, Pink, Orange. 7×7; list markers, scattered nodes |
 | Pixel blocks/Stepped bars · Edge stack · Timeline · Corner light | `40:2633` `40:2644` `40:2656` `40:2671` | One per layout, at an edge or beside imagery, never behind text. Corner light = Light layouts. Edge stack: resize to (40, H − 80) |
-| Texture/Grain | `50:2297` | Mode: Dark, Light. **Full frame on every asset, under the content** (right above the background layers; boxes with text stay clean). Dark instance at 70% opacity [`k.grain`]. Never the old `Texture/Noise` effect style |
+| Texture/Grain | `50:2297` | Mode: Dark, Light. **Full frame on every asset, under the content** (right above the background layers; boxes with text stay clean). Keep the instance at 100%: the component carries the strength (Dark toned down to 50% of the old values on 2026-11-28) [`k.grain`]. Never the old `Texture/Noise` effect style |
 
 Headline highlight: `k.headline(v, style, ['Temporal 101', 'in [Go]'])` → lime box (`color/accent/primary` + `text/on-light`);
 `'*Never* lose a'` → mint word (`color/accent/highlight`, mint on dark / blue on light). One highlight per asset.
@@ -74,12 +74,11 @@ use these only for illustrated or Light-only layouts, or as small accents.
 | Grid/Horizon plane | `12:4672` | Launch, webinar, "the future"; use as a floor crop (`k.floor`), horizon ≈ 45% of the instance height |
 | Grid/Wormhole tunnel | `12:4728` | Events / conferences; headline centered in the portal. Dark |
 | Grid/Time rings | `12:4711` | Durability, uptime, countdowns; works on accent fields |
-| Grid/Isometric depth | `12:4720` | How-it-works, engineering; best in Light |
 | Grid/Constellation map | `12:4701` | Community, events; Dark only |
-| Grid/Galaxy spiral | `12:4737` | Growth, scale; keep text off the core |
 | Grid/Gravity well | `12:4681` | One product/idea at the center |
 | Grid/Polar orbit | `12:4691` | Ecosystems, integrations |
-| Grid/Golden spiral · Fibonacci modular | `12:4655` `12:4663` | Layout structure for hero/bento |
+
+Retired 2026-11-28, never use: Grid/Golden spiral, Grid/Fibonacci modular, Grid/Isometric depth, Grid/Galaxy spiral (no golden ratio, spirals, Fibonacci or isometric blocks). The lint fails any instance of them.
 
 ## Collage kit (page 03)
 | Component | id | Variants / props |

@@ -49,8 +49,10 @@ export default function GfxPage() {
           "One soft corner glow, partly off-canvas. One orbit arc.",
           "Small accents (sparkles, markers, lines) use color/accent/signal so they show in Light mode.",
           "Patterns sit behind content at 40–70% layer opacity.",
+          "Behind the logo and its clear space there is only the ground: base fill, starfield or holographic light, a glow and the grain.",
+          "Behind text there is only the ground and the hairline grid. Text on imagery gets a scrim or a solid panel.",
         ]} />
-        <Rules kind="dont" items={["Don't recolor icons outside the text and signal tokens.", "Don't scale patterns up so far that the dots turn into blobs: tile them."]} />
+        <Rules kind="dont" items={["Don't recolor icons outside the text and signal tokens.", "Don't scale patterns up so far that the dots turn into blobs: tile them.", "Don't put a grid line, node, orbit, crosshair, pixel block, planet, asteroid or shooting star behind the logo or inside its clear space, or behind a line of text."]} />
       </Section>
     </>
   );

@@ -4,11 +4,9 @@ import { PAGES } from "@/lib/figma";
 export const metadata = { title: "Grids" };
 
 const GRIDS = [
-  ["Golden spiral", "Editorial heroes, one focal point."], ["Fibonacci modular", "Content-heavy layouts, one-pagers."],
   ["Horizon plane", "Perspective floors for events and webinars."], ["Gravity well", "Pull focus to one product or stat."],
   ["Polar orbit", "Circular, orbit-led compositions."], ["Constellation map", "Connected nodes. Dark only."],
-  ["Time rings", "Time, history, durability stories."], ["Isometric depth", "Architecture and system diagrams."],
-  ["Wormhole tunnel", "Launches, big moments. Dark only."], ["Galaxy spiral", "Community and scale. Dark only."],
+  ["Time rings", "Time, history, durability stories."], ["Wormhole tunnel", "Launches, big moments. Dark only."],
 ];
 
 export default function GridsPage() {
@@ -37,12 +35,12 @@ export default function GridsPage() {
         <Callout tone="draft">Margins (96 web / 128 slides / 64 social) are a <strong>draft</strong> waiting for a team decision.</Callout>
       </Section>
 
-      <Section title="Expressive grids" eyebrow="10 components">
-        <FigmaFigure src="/figma/grids-overview.webp" alt="Overview of the ten expressive grid components" caption="Grid / 00 Overview (page 02)" node="12:11781" />
+      <Section title="Expressive grids" eyebrow="6 components">
+        <FigmaFigure src="/figma/grids-overview.webp" alt="Overview of the seven grid components: the node field and six expressive grids" caption="Grid / 00 Overview (page 02)" node="12:11781" />
         <div className="grid grid-3">
           {GRIDS.map(([n, d]) => <div className="card" key={n}><h3>Grid/{n}</h3><p>{d}</p></div>)}
         </div>
-        <FigmaFigure src="/figma/grids-components.webp" alt="The ten grid components at 1440×810" caption="Grid / 00 Components: the 10 masters" node="12:4652" />
+        <FigmaFigure src="/figma/grids-components.webp" alt="The seven grid components at 1440×810" caption="Grid / 00 Components: the 7 masters" node="12:4652" />
       </Section>
 
       <Section title="Rules">
@@ -53,7 +51,9 @@ export default function GridsPage() {
           "Snap headlines, CTAs and filled cells to the grid lines.",
         ]} />
         <Rules kind="dont" items={[
-          "Don't use Constellation map, Galaxy spiral or Wormhole tunnel on light backgrounds: the stars wash out.",
+          "Don't use Constellation map or Wormhole tunnel on light backgrounds: the stars wash out.",
+          "Don't use golden-ratio, golden-spiral, Fibonacci or isometric grids, or any other spiral grid. They were retired on 2026-11-28 (Grid/Golden spiral, Fibonacci modular, Isometric depth, Galaxy spiral).",
+          "Keep grid lines and nodes out of the logo's clear space, and keep orbits and nodes off text boxes (only the hairlines may run behind text).",
           "Don't stack two expressive grids, or put text on the busiest part of one without a scrim.",
         ]} />
         <p><a className="figma-link ts-eyebrow-s" href={`https://www.figma.com/design/GnCOLptVmEvva3lS6BU3rT/Temporal-Design-System?node-id=${PAGES.grids.replace(":", "-")}`} target="_blank" rel="noreferrer">Open page 02 Grid exploration ↗</a></p>

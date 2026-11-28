@@ -49,12 +49,12 @@ Original brief: [`docs/brief.md`](brief.md)
    fits (e.g. one-off illustration colors), and list those in your report.
 4. Fonts: Aeonik is NOT available to the Figma MCP. Use the text styles (Inter + Space Mono). Never load Aeonik.
    The team swaps Inter → Aeonik inside the text styles later.
-5. Wrap your whole page content in clearly named top-level frames (e.g. `Grid / 01 Golden spiral`). Place new top-level
+5. Wrap your whole page content in clearly named top-level frames (e.g. `Grid / 03 Horizon plane`). Place new top-level
    frames to the right of or below existing ones, never at (0,0) on top of other content.
 6. Every page starts with a header frame: eyebrow (`Eyebrow/L`, accent color), title (`Headline/H1`), 1–3 sentence
    description (`Body/L`), so a reviewer understands the page without context.
 7. Reusable things (patterns, cutouts, buttons, cards, blocks, grids meant for reuse) become **components** with clear
-   names and a `description` explaining when to use them. Component names use slashes: `Grid/Golden spiral`,
+   names and a `description` explaining when to use them. Component names use slashes: `Grid/Horizon plane`,
    `Button`, `Block/Hero`.
 8. Images: reuse Temporal's own imagery from the Deck (`5:503`) by copying `imageHash` from existing image fills.
    Do **not** paste Replay's images into Temporal work; Replay is inspiration for approach only.

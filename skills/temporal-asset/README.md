@@ -90,7 +90,7 @@ because Aeonik is not available to Claude's Figma access.
 | Path | What |
 |---|---|
 | `SKILL.md` | The workflow Claude follows |
-| `catalog/components.json` | 123 components/sets from pages 02, 03, 05, 06, 07 (incl. the Deck kit: `Atmosphere/*`, `Mark/*`, `Pixel blocks/*`, `Texture/Grain`, `Grid/Node field`): name, key, node id, page, description, variant and text properties |
+| `catalog/components.json` | 120 components/sets from pages 02, 03, 05, 06, 07 (incl. the Deck kit: `Atmosphere/*`, `Mark/*`, `Pixel blocks/*`, `Texture/Grain`, `Grid/Node field`): name, key, node id, page, description, variant and text properties |
 | `catalog/recipes.json` | The 20 `Card/Recipe` recipes from page 08 (rewritten for the Deck look) with the example asset node next to each |
 | `catalog/formats.json` | All formats and sizes from the build brief, margins, safe zones, matching recipes |
 | `references/` | Component quick reference, layout recipes per lead device, gotchas, comment mode |
