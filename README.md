@@ -1,3 +1,30 @@
+# temporal-design-example
+
+An example of how I build and run a design system with AI agents. It is a marketing and brand system ("Cosmic Pop") for Temporal, designed in Figma and maintained through Claude Code, the Figma MCP server and pull requests.
+
+Not an official Temporal repository and not affiliated with or endorsed by Temporal Technologies. Shared as a work sample by Matej Toman (matejtoman.com).
+
+## What to look at
+
+| Where | What it shows |
+|---|---|
+| [`CLAUDE.md`](CLAUDE.md) | Instructions every agent session reads first: sources of truth, order of docs, rules for parallel sessions |
+| [`docs/style-dna.md`](docs/style-dna.md), [`docs/dos-and-donts.md`](docs/dos-and-donts.md) | Guidelines written to be read by people and by coding agents alike |
+| [`tokens/`](tokens/) | Tokens exported from Figma variables (`tokens.json`, `tokens.css`), one source of truth for Figma and code |
+| [`brand-hub/`](brand-hub/) | Next.js Brand Hub built on the tokens: color, type, grids, components, content blocks, accessibility. Live preview: https://temporal-brand-hub.vercel.app |
+| [`skills/temporal-asset/`](skills/temporal-asset/) | A Claude skill that produces on-brand assets from the system without a designer in the loop |
+| [`figma-plugins/`](figma-plugins/) | Small Figma plugins written for the workflow (contrast check, font swap) |
+| [`docs/figma-changelog.md`](docs/figma-changelog.md), [`docs/open-questions.md`](docs/open-questions.md) | How agent edits in Figma are logged, and how open decisions are kept for people instead of being decided by an agent |
+| Commit history | 98 commits from brief to rules, tokens and the Brand Hub, merged through pull requests |
+
+## How it was built
+
+- Figma is where the design is explored; tokens, rules and components are then synced to code and checked there.
+- Claude Code sessions work in branches and open pull requests; a SessionStart hook keeps each session on the latest `main`.
+- Accessibility (WCAG contrast) is checked in Figma with a plugin and again in the Brand Hub.
+
+---
+
 # temporal-design
 
 Temporal marketing and brand design system ("Cosmic Pop").
