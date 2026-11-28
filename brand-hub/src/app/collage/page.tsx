@@ -32,7 +32,7 @@ export default function CollagePage() {
           "Don't use real space photos or astronaut photos. Use the engraved Atmosphere pieces.",
           "Don't use stock photos of people. Real event and customer photos only.",
         ]} />
-        <Callout tone="draft">Collage is allowed on light grounds (Q11), with the same geometric pieces. Still open: whether Collage/Tape and Collage/Stamp are retired too.</Callout>
+        <Callout tone="draft">Collage is allowed on light grounds (Q11), with the same geometric pieces. Collage/Tape and Collage/Stamp are retired (2026-11-28): use labels, tickets and blocks.</Callout>
       </Section>
 
       <Section title="Compositions" eyebrow="Examples">

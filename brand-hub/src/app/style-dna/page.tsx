@@ -21,7 +21,7 @@ const REGISTERS: [string, string, string][] = [
   ["Accents", "One highlighted word, one or two glows, small pixel blocks", "Bigger highlight boxes, pixel blocks up to 2×, two stronger glows (draft)"],
   ["Composition", "On the grid, straight, one focal point, a calm third", "Collage-led, overlaps, tilts of 3–8° (draft), tape and tickets"],
   ["Signature traits", "The Deck moves only; Pixel blocks stepped bars", "8-bit pixel rings, brackets and chevrons, colour-stripe barcodes, dot-matrix squares, tilted photo cards on a glowing orbit, mono labels like REPL >> (Community only)"],
-  ["Ziggy", "Never", "Allowed, only here, official artwork only (Q20)"],
+  ["Ziggy", "Never", "Allowed, only here, approved renders only (04 · 11 Ziggy)"],
 ];
 
 export default function StyleDnaPage() {
@@ -76,7 +76,7 @@ export default function StyleDnaPage() {
         <Rules kind="dont" items={[
           "Ziggy in an Enterprise asset (the asset lint flags it).",
           "8-bit pixel shapes or colour-stripe barcodes in an Enterprise asset: they belong to Community / DevRel.",
-          "Redrawn, AI-generated, cut-out or grain-treated Ziggy: official artwork only (Q20).",
+          "Redrawn, AI-generated, cut-out or grain-treated Ziggy: approved renders only (04 Foundations · 11 Ziggy).",
           "New colours or off-palette gradients to make a Community piece \"pop\".",
         ]} />
         <Callout>Example pair in Figma: <code>08 Applications › 05 Registers</code> (node <code>111:2009</code>), recipes RG-01 and RG-02. Full note: <code>04 Foundations › 10 Brand registers</code>.</Callout>

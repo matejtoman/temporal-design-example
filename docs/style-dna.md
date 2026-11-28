@@ -53,10 +53,10 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
 The DNA above is the **Enterprise** register, the default. **Community / DevRel** (meetups, Replay, OSS, contributor and developer programmes) keeps every move but turns it up (decided 2026-11-28; the limits are drafts, see [dos-and-donts.md](dos-and-donts.md#two-registers-enterprise-and-community--devrel)):
 - **Bolder colour, same palette:** up to three pops per asset from the brand accents (lime, mint, pink, orange, yellow, blue, violet), about 60 / 25 / 15. No new colours, no off-palette gradients.
 - **Bigger accents:** a larger lime highlight box (`Display/L` and up), `Pixel blocks/*` up to 2×, two stronger glows (warm and cool), more node colours.
-- **More collage:** the page 03 kit (`Collage/Cutout` on a `Collage/Block`, `Tape`, `Ticket`, `Label`) can lead the layout.
+- **More collage:** the page 03 kit (`Atmosphere/Planet` on a `Collage/Block`, `Tape`, `Ticket`, `Label`) can lead the layout.
 - **Playful composition:** overlaps and small tilts (3 to 8°) on collage pieces and orbits; `Grid/Constellation map` is a good structure. Headline and body stay straight and readable.
 - **Signature traits** (the `Community` reference frame, page 00, `102:2741`): 8-bit pixel shapes (pixel rings, brackets, chevrons), colour-stripe barcodes, dot-matrix squares, scattered small colour squares, photo cut-outs in tilted cards on a glowing orbit ring with pink / violet haze, mono prompt labels like `REPL >>`. The pixel shapes and stripe barcodes are Community only; `Pixel blocks/*` stay in both registers.
-- **Ziggy** appears only here, as official artwork (Q20), whole and untreated. Never in Enterprise.
+- **Ziggy** appears only here, using the approved renders on `04 · Foundations › 11 Ziggy` (Q20), whole and untreated. Never in Enterprise.
 - Example pair: `08 · Applications › 05 Registers` (`111:2009`): enterprise webinar `111:2013` vs community meetup `111:2053`.
 
 ## Light version
