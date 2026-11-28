@@ -106,10 +106,12 @@ Temporal speaks in two registers inside the same Cosmic Pop world (decided 2026-
 | Accents | One highlighted word, one or two glows, small pixel blocks and nodes | Bigger accents: larger highlight boxes, `Pixel blocks/*` up to 2×, two stronger glows, more node colours **(draft)** |
 | Composition | On the grid, straight, one focal point, at least a third of the canvas calm | Collage-led and playful: overlaps, tilts of 3 to 8° **(draft)**, tape, tickets, labels. Still one message and one headline |
 | Collage | Sparing: one cut-out at most | Encouraged: the `Collage/*` kit from page 03 |
+| Signature traits | The Deck moves only: thin grid, nodes, one orbit, `Pixel blocks/*` stepped bars | Signature traits, from the `Community` reference frame on page `00 · References` (`102:2741`): 8-bit pixel shapes (pixel rings, brackets, chevrons), colour-stripe barcodes, dot-matrix squares, scattered small colour squares, photo cut-outs in tilted cards on a glowing orbit ring with pink / violet haze, and mono prompt labels such as `REPL >>`. **8-bit pixel shapes and stripe barcodes are Community only** |
 | Ziggy | **Never** | Allowed, only here, only official artwork (Q20) |
 
 - **Same in both:** one space world, brand colours through tokens only, the logo, type and Ziggy protection rules, one message per asset, the channel CTA rules, `Texture/Grain` under the content, WCAG 2.2 AA.
 - **How to pick:** ask who the asset speaks to. Developers as a community (an event, a meetup, open source, contributors, a DevRel programme) → Community / DevRel. Buyers, teams and organisations (product, platform, sales, press) → Enterprise. If unsure, Enterprise.
+- **Pixel shapes vs pixel blocks.** The Deck's `Pixel blocks/*` (stepped bars, edge stack, timeline, corner light) stay in both registers. The 8-bit pixel shapes (rings, brackets, chevrons) and the colour-stripe barcodes are Community / DevRel only: never put them in an Enterprise asset.
 - **Community can, it doesn't have to.** An Enterprise-level asset is still correct in the Community register. The reverse isn't: no collage-heavy, multi-pop or Ziggy assets in Enterprise.
 - Name the register on every asset: in a frame or variant name (`· Community` / `· Enterprise`), in the recipe (`register` in `skills/temporal-asset/catalog/recipes.json`) and on page 08 (the register tag above each recipe card).
 

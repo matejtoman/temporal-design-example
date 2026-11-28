@@ -20,6 +20,7 @@ const REGISTERS: [string, string, string][] = [
   ["Colour", "70 / 20 / 10, one accent per asset", "Same palette, no new colours. Up to three pops, about 60 / 25 / 15 (draft)"],
   ["Accents", "One highlighted word, one or two glows, small pixel blocks", "Bigger highlight boxes, pixel blocks up to 2×, two stronger glows (draft)"],
   ["Composition", "On the grid, straight, one focal point, a calm third", "Collage-led, overlaps, tilts of 3–8° (draft), tape and tickets"],
+  ["Signature traits", "The Deck moves only; Pixel blocks stepped bars", "8-bit pixel rings, brackets and chevrons, colour-stripe barcodes, dot-matrix squares, tilted photo cards on a glowing orbit, mono labels like REPL >> (Community only)"],
   ["Ziggy", "Never", "Allowed, only here, official artwork only (Q20)"],
 ];
 
@@ -74,6 +75,7 @@ export default function StyleDnaPage() {
         ]} />
         <Rules kind="dont" items={[
           "Ziggy in an Enterprise asset (the asset lint flags it).",
+          "8-bit pixel shapes or colour-stripe barcodes in an Enterprise asset: they belong to Community / DevRel.",
           "Redrawn, AI-generated, cut-out or grain-treated Ziggy: official artwork only (Q20).",
           "New colours or off-palette gradients to make a Community piece \"pop\".",
         ]} />

@@ -63,8 +63,11 @@ for (const v of sec.children) {
   const register = /community|devrel/i.test(v.name + ' ' + sec.name) ? 'community' : 'enterprise';
   const ziggy = v.findAll(n => /ziggy/i.test(n.name)).map(n => n.id + ' ' + n.name);
   const ziggyInEnterprise = register === 'enterprise' ? ziggy : [];
+  // Community-only traits: 8-bit pixel shapes and colour-stripe barcodes. Name them 'Pixel ring', 'Pixel bracket',
+  // 'Pixel chevron' or 'Stripe barcode' when you build them (Pixel blocks/* are fine in both registers).
+  const communityOnlyInEnterprise = register === 'enterprise' ? v.findAll(n => /^(Pixel (ring|bracket|chevron)|Stripe barcode)/i.test(n.name)).map(n => n.id + ' ' + n.name) : [];
   report.push({ variant: v.name, id: v.id, ...a.counts, issues: a.results, rawPaints, offBrandGradients, unstyledText, grain, noiseStyle,
-    register, ziggyInEnterprise,
+    register, ziggyInEnterprise, communityOnlyInEnterprise,
     buttons, maxButtons: maxButtons === undefined ? "unknown size: use the nearest format" : maxButtons });
 }
 return report;
