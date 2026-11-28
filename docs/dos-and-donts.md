@@ -84,6 +84,7 @@ A CTA button only makes sense where people can click it. On an image inside a fe
 | **Slides** | **Only on the closing slide** | One idea per slide. The closing slide can carry one next step or URL. |
 | **One-pager / print** | **One**, as a short URL or a QR code | People can't click paper. Spell out the URL (`temporal.io/...`) and add a QR code only if it is tested. |
 | **Stage backdrop, signage, badges** | **None** | They're read from a distance: big text, few words, no small print, no QR codes on a stage backdrop. |
+| **Markdown version of a web page** (MACHINE view, `.md` URL, `Accept: text/markdown`) **(draft)** | **None drawn**, CTAs are link text | Same content as text: nav in `<!-- nav -->`, frontmatter, one H1, padded tables, `[x]` filters, tagged code fences, the "For agents" line. No emoji, grain or images in the `.md`; the ASCII illustration and the HUMAN / MACHINE toggle live only in the MACHINE view. Full rules in [markdown.md](markdown.md). |
 
 ## Keep the theme: one world per asset
 Cosmic Pop is a **space** world. Every element in an asset has to belong to it.
@@ -204,4 +205,5 @@ Elements and patterns the team has retired. Don't use them, and replace any you 
 ## Not decided yet
 The full list, with recommendations and IDs to answer by, is in [open-questions.md](open-questions.md).
 - **Missing:** official Ziggy artwork and usage guide from the Temporal brand team (Ziggy isn't in the Figma file yet). Ask for approved poses and file formats.
+- **Draft:** the Markdown rules in [markdown.md](markdown.md): MACHINE view link colour and mono font, the ASCII conversion tool, optional frontmatter fields and product tag slugs.
 - **Missing:** tone of voice, motion, photo licensing, final print specs (printer and proof), social sizes and safe zones per platform.
