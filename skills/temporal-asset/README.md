@@ -79,10 +79,10 @@ because Aeonik is not available to Claude's Figma access.
    Asks only if the format or the message is missing.
 2. Picks the closest recipes from page 08 (`catalog/recipes.json`) and plans 3 variants with different lead devices.
 3. Builds them in one `use_figma` call with `scripts/kit.figma.js`: the Deck look by default (starfield or holographic light,
-   corner glow, node field or perspective floor, one orbit, one highlighted word, grain on top), all from library instances,
+   corner glow, node field or perspective floor, one orbit, one highlighted word, grain under the content), all from library instances,
    token-bound fills and text styles.
 4. Screenshots each variant and fixes clipping/overlap; runs the WCAG AA audit (`core.js`) plus a token lint
-   (`scripts/lint.figma.js`: unbound paints and gradient stops, unstyled text, grain on top, no noise effect,
+   (`scripts/lint.figma.js`: unbound paints and gradient stops, unstyled text, grain under the content, no noise effect,
    CTA buttons within the channel limit) and fixes every fail.
 5. Reports links, recipes and components used, audit counts, placeholders to confirm, and the Font Swap reminder.
 
@@ -123,7 +123,7 @@ Formats live in the `FORMATS` table inside `build-catalog.mjs`.
 | B · Grid-led · Dark | Starfield, Glow warm (corner), Node field, Orbit arc, Shooting star, Display/L with mint `Durable`, Edge stack, Grain | 5 / 0 / 0 | clean |
 | C · Holographic agenda · Light | Holographic light, Glow cool, Node field, H1 with lime box, agenda panel with `Mark/Node` rows, Corner light, Grain Light | 9 / 0 / 0 | clean |
 
-Lint = 0 raw paints, 0 off-brand gradients, 0 unstyled text, `Texture/Grain` on top, no noise effect style, buttons ≤ the channel limit.
+Lint = 0 raw paints, 0 off-brand gradients, 0 unstyled text, `Texture/Grain` full frame under the content, no noise effect style, buttons ≤ the channel limit.
 
 **Earlier runs (pre-restyle library, kept for comparison):** sections `22:94` (LinkedIn), `24:970` (Replay 2027 CFP
 social), `27:1024` (blog header), 50 text layers, 0 fails. They use the old flat look and no grain.

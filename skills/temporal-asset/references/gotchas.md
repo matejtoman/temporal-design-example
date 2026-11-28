@@ -18,7 +18,11 @@
 
 ## Design system (Deck look)
 - Background is night `color/bg/canvas` (#141414), not Deep Space blue. Light = `color/bg/deep` + Holographic light.
-- **Grain on everything**: `Texture/Grain` instance (Mode Dark/Light) as the last child at full frame size.
+- **Grain on the background, never on content** (Q30, 2026-11-28): one `Texture/Grain` instance (Mode Dark/Light) at full frame size, placed right above
+  the background layers and below the first content layer (`k.grain` does this). Cards, panels, inputs and any box with text stay clean.
+  Dark grain is softer: instance opacity 0.7 (the component itself is unchanged). On a dark asset whose content is one panel
+  (like `Block/CTA`), the page around the panel stays clean black. Layers count as background when their name starts with
+  `Atmosphere/`, `Grid/`, `Mark/Orbit arc`, `Background` (and the hand-built names of the cover test); name new background layers that way.
   Never apply the `Texture/Noise` effect style (deprecated, empty) and never a Figma noise effect.
 - Lime (`color/accent/primary`) = CTA buttons, tags and the highlight box only. Not grids, not decoration.
 - Highlight word: lime box with `text/on-light`, or mint `color/accent/highlight` (mint on dark, blue on light).
@@ -42,7 +46,7 @@
 - `offBrandGradients` counts gradients whose stops are not bound to brand tokens. Must be 0: use `Atmosphere/Glow *` instead.
 - `buttons` counts top-level `Button` instances; `maxButtons` comes from the frame size (social posts, headers, signage = 0; web, slides, print and the 1200×627/630 share card = 1).
 - `unstyledText` counts text without a text style. Must be 0.
-- `grainOnTop` must be true; `noiseStyle` must be empty.
+- `grain.ok` must be true: `present` (one top-level grain), `fullFrame`, empty `contentUnderGrain` (content layers painted below the grain, i.e. grain on top of them), empty `grainInBox` (grain inside a card or panel; grain nested in an `Atmosphere/*` instance is fine) and `darkTooStrong` false (Dark grain opacity > 0.7). `noiseStyle` must be empty.
 - `check` = text on an image/gradient: verify by eye and add a `color/overlay/scrim` panel if needed.
 - The audit can't see images inside instances (starfield, glows, holographic light): it measures against the frame
   fill, so text over a glow can pass the audit and still be hard to read. The screenshot check decides.
