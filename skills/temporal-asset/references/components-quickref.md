@@ -21,7 +21,7 @@ Use these before anything else; the kit helpers in brackets place them with the 
 | Mark/Crosshair · Mark/Marker | `39:2681` · `39:2687` | White `+` on grid corners (2–3); square on the orbit (1) |
 | Mark/Node | `39:2696` | Color: Teal, Yellow, Pink, Orange. 7×7; list markers, scattered nodes |
 | Pixel blocks/Stepped bars · Edge stack · Timeline · Corner light | `40:2633` `40:2644` `40:2656` `40:2671` | One per layout, at an edge or beside imagery, never behind text. Corner light = Light layouts. Edge stack: resize to (40, H − 80) |
-| Texture/Grain | `50:2297` | Mode: Dark, Light. **Full frame on every asset, under the content** (right above the background layers; boxes with text stay clean). Dark instance at 70% opacity [`k.grain`]. Never the old `Texture/Noise` effect style |
+| Texture/Grain | `50:2297` | Mode: Dark, Light. **Full frame on every asset, under the content** (right above the background layers; boxes with text stay clean). Keep the instance at 100%: the component carries the strength (Dark toned down to 50% of the old values on 2026-11-28) [`k.grain`]. Never the old `Texture/Noise` effect style |
 
 Headline highlight: `k.headline(v, style, ['Temporal 101', 'in [Go]'])` → lime box (`color/accent/primary` + `text/on-light`);
 `'*Never* lose a'` → mint word (`color/accent/highlight`, mint on dark / blue on light). One highlight per asset.
@@ -36,6 +36,7 @@ Headline highlight: `k.headline(v, style, ['Temporal 101', 'in [Go]'])` → lime
 | Card | `12:2347` | Type: Feature, Blog, Event, Resource | `Title#12:73`, `Description#12:78` (fixed 400 wide) |
 | Stat block | `12:2365` | Style: Line, Filled | `Number#12:83` (≤6 chars), `Label#12:86`. Line = grid/line rule + teal node; Filled = #1E1E1E panel. **Nested Eyebrow says "Reliability"**: `k.nested(inst, 'Eyebrow', { Label: '…' })` |
 | Quote | `12:2382` | Layout: Large, Card | `Quote#12:89`, `Name#12:92`, `Role#12:95` (defaults are placeholders) |
+| Code snippet | `113:1406` | Size: Web, Slide, Social, Booth · Theme: Dark, Light | `Language#113:0` (Go, Java, TypeScript, Python, .NET), bool `Line numbers#113:9`, `Window chrome#113:18`. Fill it with `fillCodeSnippet(inst, { code, lang, highlight: [n…] })` from `scripts/code-snippet.figma.js` (writes the code, colours it with `color/code/*`, sets highlight rows, warns over the size limit or on secrets). Limits: Web 24×80, Slide 16×72, Social 12×46, Booth 8×40. Theme follows the asset (Light on light). Real SDK code only. Highlight rows are `Code/Line highlight` `113:1061` (State Off/On) |
 | Logo wall | `12:2924` | Layout: Row, Grid | Fictional placeholder logos: never in a real asset without approval |
 | Icon/Arrow right · up right · Plus · Play · Download | `12:1592` `12:1594` `12:1596` `12:1598` `12:1600` | — | — |
 
@@ -73,12 +74,11 @@ use these only for illustrated or Light-only layouts, or as small accents.
 | Grid/Horizon plane | `12:4672` | Launch, webinar, "the future"; use as a floor crop (`k.floor`), horizon ≈ 45% of the instance height |
 | Grid/Wormhole tunnel | `12:4728` | Events / conferences; headline centered in the portal. Dark |
 | Grid/Time rings | `12:4711` | Durability, uptime, countdowns; works on accent fields |
-| Grid/Isometric depth | `12:4720` | How-it-works, engineering; best in Light |
 | Grid/Constellation map | `12:4701` | Community, events; Dark only |
-| Grid/Galaxy spiral | `12:4737` | Growth, scale; keep text off the core |
 | Grid/Gravity well | `12:4681` | One product/idea at the center |
 | Grid/Polar orbit | `12:4691` | Ecosystems, integrations |
-| Grid/Golden spiral · Fibonacci modular | `12:4655` `12:4663` | Layout structure for hero/bento |
+
+Retired 2026-11-28, never use: Grid/Golden spiral, Grid/Fibonacci modular, Grid/Isometric depth, Grid/Galaxy spiral (no golden ratio, spirals, Fibonacci or isometric blocks). The lint fails any instance of them.
 
 ## Collage kit (page 03)
 | Component | id | Variants / props |
@@ -99,7 +99,5 @@ variants Theme Dark/Light × Graphic On/Off × Viewport Desktop/Mobile (+ CTA Pa
 Use them for web-page requests (1440 wide), not for social.
 
 ## Not in the libraries yet (build with tokens, note it in the report)
-- Code window: `k.stack` frame on `color/bg/surface`, `color/grid/line` stroke (hairline), no radius, title bar with
-  3 `Mark/Node` dots (Orange, Yellow, Teal), snippet in `Mono/Code` (page 08's local `Element/Code window` 12:2514 is the model).
 - Speaker card / headshot frame (page 08 uses a plain image rectangle with a 1px `grid/line` border; `Card/Speaker` was deleted), agenda row, countdown day grid, QR placeholder.
 - Layout grids (`Layout/*`) live on page 04 (`12:2054`…`12:2108`) and are not instanced in assets.

@@ -15,6 +15,7 @@ These apply to every asset, every format and every partner, with no exceptions f
 - Don't add effects: no shadow, glow, outline, bevel, blur, grain or texture on the logo.
 - Don't change the lockup. Keep the spacing and proportion between mark and wordmark, don't swap the order and don't add a tagline inside it.
 - Don't crop it, put it in a shape, or place it on a busy part of an image where it loses contrast.
+- **Keep the clear space empty.** Nothing but the ground (the base fill, `Atmosphere/Starfield` or `Atmosphere/Holographic light`, a glow and the grain) may sit behind the logo or inside its clear space of half the mark height on every side: no grid line or node, orbit, crosshair, pixel block, planet, asteroid, shooting star, collage piece, image, shape, text or second logo. Move or trim the other element, never the logo's margin. (Rule, 2026-11-28.)
 - Don't animate, distort or break the logo apart for decoration.
 
 **Font**
@@ -22,10 +23,11 @@ These apply to every asset, every format and every partner, with no exceptions f
 - Don't swap in another typeface, even one that "looks close".
 - Don't stretch, condense, outline or fake bold or italic.
 - Don't add drop shadows, 3D or glow effects to type.
-- Don't set copy outside the text styles. Use the 28 styles, including the `Slides/*` set.
+- Don't set copy outside the text styles. Use the 31 styles, including the `Slides/*` set and the `Mono/Code *` sizes.
 
 **Ziggy (mascot)**
-- Use only official Ziggy artwork supplied by the Temporal brand team.
+- Use Ziggy **only in the Community / DevRel register** (see "Two registers" below). Never put Ziggy in an Enterprise asset.
+- Use only official Ziggy artwork supplied by the Temporal brand team. The reference renders on Figma page `00 · References` (`Ziggy reference`, `102:12768`) are for reference only until the official files arrive (Q20).
 - Don't redraw or restyle Ziggy: no other illustration style, 3D render, pixel art, AI-generated version or "inspired by" lookalike.
 - Don't show Ziggy damaged, broken, glitched, distorted, melting, injured, sad or scared.
 - Don't change Ziggy's proportions or colours, and don't add or remove features.
@@ -58,7 +60,8 @@ These apply to every asset, every format and every partner, with no exceptions f
 - **Align to the grid.** Every text block and image edge sits on the layout grid. Use the outer margins of 96 px on web, 128 px on slides and 64 px on social.
 - **Keep copy in the safe area.** Keep text and the logo out of platform UI zones. On stories, that's 250 px at the top and the bottom.
 - **Sharp corners, no pills.** Cards, panels, image frames and every UI control use `radius/none`, like temporal.io: buttons, switches, segmented pickers, inputs, selects, sliders and tags. The one pill exception is status chips, the small state labels such as Missing, Draft, Defined, New, Pass and Fail (`radius/full`). Status dots, avatars and decorative shapes (planets, glows, orbits) are round.
-- **Logo placement.** One logo per asset, usually in a top or bottom corner, with clear space of at least half the mark height on every side.
+- **Logo placement.** One logo per asset, usually in a top or bottom corner, with clear space of at least half the mark height on every side. That space and the area behind the logo hold only the ground (see Protect the brand › Logo).
+- **Text sits on clean ground.** Nothing may sit behind or across a line of text where it hurts reading. Behind text there is only the ground (base fill, starfield, holographic light, grain) and, at most, the hairline grid with its small nodes. Keep orbits, crosshairs, pixel blocks, planets, asteroids, shooting stars, comet glows, constellation dots, collage pieces, photos, code windows and other text out of every text box. If text has to sit on imagery, put a `color/overlay/scrim` or a solid panel behind it and pass the contrast audit. (Rule, 2026-11-28.)
 - **Consistent left edge.** Default to left-aligned text. Centre it only on single-line titles and closing slides.
 - **Short lines.** Headlines are 2 to 3 lines at most. Body text is 45 to 75 characters per line, and no more than 3 lines on social.
 - **Leave breathing room.** Keep at least a third of the canvas calm: dark ground, starfield or grid only.
@@ -84,6 +87,7 @@ A CTA button only makes sense where people can click it. On an image inside a fe
 | **Slides** | **Only on the closing slide** | One idea per slide. The closing slide can carry one next step or URL. |
 | **One-pager / print** | **One**, as a short URL or a QR code | People can't click paper. Spell out the URL (`temporal.io/...`) and add a QR code only if it is tested. |
 | **Stage backdrop, signage, badges** | **None** | They're read from a distance: big text, few words, no small print, no QR codes on a stage backdrop. |
+| **Markdown version of a web page** (MACHINE view, `.md` URL, `Accept: text/markdown`) **(draft)** | **None drawn**, CTAs are link text | Same content as text: nav in `<!-- nav -->`, frontmatter, one H1, padded tables, `[x]` filters, tagged code fences, the "For agents" line. No emoji, grain or images in the `.md`; the ASCII illustration and the HUMAN / MACHINE toggle live only in the MACHINE view. Full rules in [markdown.md](markdown.md). |
 
 ## Keep the theme: one world per asset
 Cosmic Pop is a **space** world. Every element in an asset has to belong to it.
@@ -94,12 +98,32 @@ Cosmic Pop is a **space** world. Every element in an asset has to belong to it.
 - **Seasonal or partner themes** (holidays, Replay, a partner logo) are shown through the space world, for example a planet in the partner's colour or a constellation shaped like the date, never by switching worlds. Ziggy follows the brand team's own rules (see above).
 - If an idea needs an object from outside the space world to make sense, choose a different idea.
 
+## Two registers: Enterprise and Community / DevRel
+Temporal speaks in two registers inside the same Cosmic Pop world (decided 2026-11-28, Figma annotation on `04 · Foundations › 00 Overview`). The full note is Figma frame `04 · Foundations › 10 Brand registers`; the example pair is `08 · Applications › 05 Registers` (`111:2009`).
+
+| | **Enterprise** (default) | **Community / DevRel** |
+|---|---|---|
+| Use for | Product, platform and solution marketing, webinars, case studies, one-pagers, sales and partner material, paid ads, analyst and press, the web | Meetups, Replay and other developer events, OSS and contributor programmes, hackathons, community newsletters and social, developer-advocate content, swag |
+| Feel | Calm, confident, precise | Fun, whimsical, bold. Still Temporal |
+| Colour | 70 / 20 / 10, one accent per asset | Same brand palette, no new colours. Up to three pops per asset, about 60 / 25 / 15 **(draft)** |
+| Accents | One highlighted word, one or two glows, small pixel blocks and nodes | Bigger accents: larger highlight boxes, `Pixel blocks/*` up to 2×, two stronger glows, more node colours **(draft)** |
+| Composition | On the grid, straight, one focal point, at least a third of the canvas calm | Collage-led and playful: overlaps, tilts of 3 to 8° **(draft)**, tape, tickets, labels. Still one message and one headline |
+| Collage | Sparing: one cut-out at most | Encouraged: the `Collage/*` kit from page 03 |
+| Signature traits | The Deck moves only: thin grid, nodes, one orbit, `Pixel blocks/*` stepped bars | Signature traits, from the `Community` reference frame on page `00 · References` (`102:2741`): 8-bit pixel shapes (pixel rings, brackets, chevrons), colour-stripe barcodes, dot-matrix squares, scattered small colour squares, photo cut-outs in tilted cards on a glowing orbit ring with pink / violet haze, and mono prompt labels such as `REPL >>`. **8-bit pixel shapes and stripe barcodes are Community only** |
+| Ziggy | **Never** | Allowed, only here, only official artwork (Q20) |
+
+- **Same in both:** one space world, brand colours through tokens only, the logo, type and Ziggy protection rules, one message per asset, the channel CTA rules, `Texture/Grain` under the content, WCAG 2.2 AA.
+- **How to pick:** ask who the asset speaks to. Developers as a community (an event, a meetup, open source, contributors, a DevRel programme) → Community / DevRel. Buyers, teams and organisations (product, platform, sales, press) → Enterprise. If unsure, Enterprise.
+- **Pixel shapes vs pixel blocks.** The Deck's `Pixel blocks/*` (stepped bars, edge stack, timeline, corner light) stay in both registers. The 8-bit pixel shapes (rings, brackets, chevrons) and the colour-stripe barcodes are Community / DevRel only: never put them in an Enterprise asset.
+- **Community can, it doesn't have to.** An Enterprise-level asset is still correct in the Community register. The reverse isn't: no collage-heavy, multi-pop or Ziggy assets in Enterprise.
+- Name the register on every asset: in a frame or variant name (`· Community` / `· Enterprise`), in the recipe (`register` in `skills/temporal-asset/catalog/recipes.json`) and on page 08 (the register tag above each recipe card).
+
 ## Common mistakes to avoid
 These are easy to make when you're not a designer, or when you ask an AI to "make it pop".
 - **Don't fill empty space.** Empty dark space is part of the look. Don't add text, icons or decorations because "it feels empty".
 - **Don't add more copy.** If the message doesn't fit in a headline and one line, the asset is the wrong format. Move the rest to the post copy, the page or the email.
-- **Keep the 70 / 20 / 10 colour ratio per composition.** About 70% base, 20% supporting colour and 10% accent.
-- **Don't use more than one accent colour.** Use one accent per asset (lime, mint, blue, pink…), plus the small node colours.
+- **Keep the 70 / 20 / 10 colour ratio per composition.** About 70% base, 20% supporting colour and 10% accent. Community / DevRel can go to about 60 / 25 / 15 (draft).
+- **Don't use more than one accent colour in Enterprise.** Use one accent per asset (lime, mint, blue, pink…), plus the small node colours. Community / DevRel assets can use up to three pops from the palette (see "Two registers").
 - **Don't write headlines in ALL CAPS** and don't use exclamation marks. Caps are only for the small mono labels.
 - **Don't put emoji, hashtags or @handles in the image.** They belong in the post copy.
 - **Don't place text over faces** or over the busiest part of an image.
@@ -114,7 +138,7 @@ These are easy to make when you're not a designer, or when you ask an AI to "mak
 | Do | Don't |
 |---|---|
 | Start dark assets on near-black `#141414` (`color/bg/canvas`, night/900), with panels in `#1E1E1E` (night/800). | Use blue-black backgrounds. Deep Space `#1F203F` is a palette colour, not a background. |
-| Put a `Texture/Grain` instance on every asset, full frame, **under the content layer**: `Mode=Dark` on dark and `Mode=Light` on light. Cards, panels, inputs and other text boxes stay clean. | Use the Figma noise effect or the deprecated `Texture/Noise`. It looks digital, turns into a maze at large sizes and disappears on white. |
+| Put a `Texture/Grain` instance on every asset, full frame, **under the content layer**: `Mode=Dark` on dark and `Mode=Light` on light. Cards, panels, inputs and other text boxes stay clean. Keep the instance at 100%: the component carries the grain strength (Dark at 50% of the old values since 2026-11-28, Light noise 6%). | Use the Figma noise effect or the deprecated `Texture/Noise`. It looks digital, turns into a maze at large sizes and disappears on white. Don't raise the grain back up: the dirty, noisy look was toned down on 2026-11-28. |
 | Make light assets on `#F3F8F8` with the holographic image at 40%, a glow and ink text `#171616`. | Use a flat white background with nothing on it. |
 
 ## Atmosphere
@@ -129,10 +153,26 @@ These are easy to make when you're not a designer, or when you ask an AI to "mak
 | Do | Don't |
 |---|---|
 | Use thin grid lines (1 px or less) in `color/grid/line` (white 16%), with big cells about ¼ of the height, usually on one side. | Use thick or bright grid lines, or cover the whole canvas with grid. |
+| Build grids from space-world geometry: node field, horizon plane, gravity well, polar orbit, constellation map, time rings, wormhole tunnel. | Use golden-ratio, golden-spiral, golden-angle or Fibonacci constructions, spiral grids, or isometric blocks and cubes (retired 2026-11-28, see Deprecated). |
+| Keep grid lines and nodes out of the logo's clear space: start the grid beyond it or trim the lines. | Let a grid line, node or crosshair run through or beside the logo. |
 | Put small node squares (7×7 at 1600 px) on some intersections in teal, yellow, pink and orange, with teal most often. | Fill every intersection, use node colours as big fills, or use a node to carry meaning (as the only marker of a step or status). On light backgrounds teal nodes are too faint for that. |
 | Use at most **one** thin pink orbit arc (`color/orbit`, 1.2 px) across the composition, when it helps. It is one element among many, not a signature mark. | Use several orbits, or let the orbit cross the headline or body text. |
 | Add white `+` crosshairs at grid corners and a small white square on the orbit. | Scatter marks at random with no grid underneath. |
 | Make pixel blocks mostly muted (`block/slate`, `violet`, `rose`) with one or two pops. | Build pixel blocks only from bright colours, or with lime as the main tone. |
+
+## Rail, glyphs, schematics and people overlay
+Added 2026-11-28 from the references on Figma page `00 · References`. Components are in `05 · Graphic elements › GFX / 09 Reference elements`.
+
+| Do | Don't |
+|---|---|
+| Frame key visuals, slides and booth panels with `Frame/Rail`: inset hairline, ruler ticks, a mono side rail and the 4-square legend. Put the real `Logo/Temporal` mark in its slot. | Draw the rail by hand, or put a redrawn or dotted logomark in the slot. |
+| Use the line glyphs (`Glyph/Layer stack`, `Crossed orbits`, `Crosshair cluster`, `Starburst`) in white hairline, one or two per asset. | Fill glyphs with colour, mix them with flat `Shape/*` illustrations in one scene, or use `Glyph/Crossed orbits` as a logo. |
+| Put `Atmosphere/Etched horizon` on the bottom edge, cropped so only the ridge shows, under the content. | Let the terrain run behind the headline or body text. |
+| Use `Atmosphere/Comet glow` once per composition as a motion accent. | Use several comets, or put one behind text. |
+| Use `Texture/Code` as atmosphere: real, harmless code at 70% white with no window chrome. | Use texture code where people need to read code (use a code snippet), or show secrets, keys or customer data. |
+| Explain the product with the schematic kit: one `Schematic/Label` top-left, hairline geometry, `Schematic/Square` markers, `Schematic/Sample tag` leaders and `Schematic/Coordinate` values. | Let a square's colour carry meaning, or put more than one label chip in a diagram. |
+| Put graphics around and behind people with `Overlay/People grid`, over the untouched photo, with a dark scrim under the title. Keep the face clear. | Cut people out, recolour the photo, or put node squares or lines across the face. |
+| Use the dotted logomark (reference Concept 02) only as a loading or build-up animation that ends on the official logo. | Export, print or place the dotted version as a static logo. |
 
 ## Colour
 | Do | Don't |
@@ -165,7 +205,7 @@ These are easy to make when you're not a designer, or when you ask an AI to "mak
 | Use the `Logo/Temporal` component (page 06) or the Brand Hub export. It matches the official temporal.io SVG. | Redraw, retype or stretch the wordmark, or use a stand-in. |
 | Colour it with tokens (`color/text/primary` on dark, ink on light). | Recolour it in accent colours. |
 
-Clear space is half the mark height on every side. The minimum size is 96 px for the full logo and 24 px for the mark (decided 2026-11-28, Q21). The full logo rules are listed under "Protect the brand" above.
+Clear space is half the mark height on every side, and it stays empty: only the ground sits behind the logo and inside that space, never a grid line, node, orbit or any other graphic element (rule, 2026-11-28). The minimum size is 96 px for the full logo and 24 px for the mark (decided 2026-11-28, Q21). The full logo rules are listed under "Protect the brand" above.
 
 ## Accessibility (WCAG 2.2 AA)
 | Do | Don't |
@@ -173,6 +213,20 @@ Clear space is half the mark height on every side. The minimum size is 96 px for
 | Meet 4.5:1 for text under 24 px (under 18.66 px if bold) and 3:1 for large text and meaningful marks. | Ship an asset without running the contrast audit (`figma-plugins/contrast-check`). |
 | Put `color/overlay/scrim` behind text that sits on busy imagery. | Rely on colour alone to carry meaning. Add a label or an icon. |
 | Keep text at least 12 px on web and social, `Slides/Footer` 18 on slides, and 6 pt in print. | Use tiny mono labels below the minimum. |
+
+## Code snippets
+Code is a big part of Temporal's identity: slides, social posts, booths and blog headers. Use the `Code snippet` component (page `06 · Components`, `Components / 09 Code snippets`); examples are on page 08 (`Applications / 06 Code snippets`).
+
+| Do | Don't |
+|---|---|
+| Show **real, compilable code**: an excerpt from a file that compiles against the current Temporal SDK (Go, Java, TypeScript, Python, .NET). Keep the SDK's real names (`workflow.ExecuteActivity`, `proxyActivities`, `@workflow.defn`). | Use pseudo-code, invented APIs, lorem ipsum or code that wouldn't compile. |
+| Keep it short. Max lines × characters per line: **Web 24 × 80**, **Slide 16 × 72**, **Social 12 × 46**, **Booth / large print 8 × 40**. Cut to the lines that make the point. | Shrink the type to fit more code, or let lines run off the window. |
+| Highlight **one to three lines** (Highlights › Line NN › State=On) and say in the headline what they show. | Highlight half the snippet, or use the highlight as decoration. |
+| Name the language in the tab (Language property). | Add language or framework logos to the window. Third-party logos follow the white-or-ink rule. |
+| Colour code only through the `color/code/*` tokens (the helper `skills/temporal-asset/scripts/code-snippet.figma.js` does it). They are mapped to brand colours and pass AA in Dark and Light. | Pick syntax colours by hand or paste a screenshot of an editor theme (VS Code, GitHub). |
+| Use obvious placeholders such as `YOUR_NAMESPACE` when the code needs a value. | Show **secrets or real values**: API keys, tokens, passwords, certificates, real hostnames, namespaces, account IDs or customer names. |
+| Keep the window sharp (`radius/none`) with its 1 px `color/code/border`, and use one code window per asset, framed as product proof in the space scene. | Round the corners, add a drop shadow or glow, put grain on the window, or stack several windows. |
+| Use Theme=Light on light assets and Theme=Dark on dark ones. | Put a Dark window on a Light asset as a "contrast" effect. |
 
 ## Slides (Google Slides)
 | Do | Don't |
@@ -191,10 +245,19 @@ Elements and patterns the team has retired. Don't use them, and replace any you 
 | Real astronaut imagery, including `Source / AI · Astronaut EVA` | 2026-11-28 | Engraved or geometric space objects (`Atmosphere/*`, `Shape/*`) |
 | Real space photos: the six AI NASA-style source photos (astronaut, rocket launch, moon surface + lander, ringed planet, satellite, mission control dish) | 2026-11-28 | The engraved deck imagery: `Atmosphere/Starfield`, `Atmosphere/Asteroid`, `Atmosphere/Planet`, moon surface strip |
 | Cartoon cut-out pieces in collage, and the round `2027` stamp on the C05 poster | 2026-11-28 | Geometric pieces only (blocks, labels, tickets, pixel steps) |
+| `Grid/Golden spiral` (golden rectangle with a quarter-arc spiral, `12:4655`) and every golden-ratio (1:1.618) or golden-spiral construction | 2026-11-28 | `Grid/Node field`, or `Grid/Polar orbit` / `Grid/Time rings` for a round shape. Changelog: [figma-changelog.md](figma-changelog.md) rows 2026-11-28 "Deprecated". |
+| `Grid/Fibonacci modular` (Fibonacci columns and rows with a growth curve, `12:4663`) and any Fibonacci sequence layout | 2026-11-28 | `Grid/Node field` for bento and one-pager structure |
+| `Grid/Isometric depth` (isometric lattice with outlined cubes, `12:4720`) and isometric blocks or cubes anywhere | 2026-11-28 | `Grid/Node field`, or `Grid/Horizon plane` for depth. Isometric blocks don't read as space. |
+| `Grid/Galaxy spiral` (golden-angle 137.5° star field with a spiral arm, `12:4737`) | 2026-11-28 | `Grid/Constellation map` or `Grid/Node field` with `Atmosphere/Starfield`. Retired with the golden ratio; the golden angle is derived from it. |
+| Dark grain at the old strength (dust 35%, tile 80%, or the instance at 70% of those) and Light noise at 10% | 2026-11-28 | `Texture/Grain` as it is now (Dark at 50% of the old values, Light 6%), instance at 100% |
 
 ## Not decided yet
 The full list, with recommendations and IDs to answer by, is in [open-questions.md](open-questions.md).
+- **Draft (Q31):** the Community / DevRel limits (up to three pops, about 60 / 25 / 15, Pixel blocks up to 2×, tilts of 3 to 8°). The two registers and "Ziggy only in Community / DevRel" are decided.
 - **Missing:** official Ziggy artwork and usage guide from the Temporal brand team (Ziggy isn't in the Figma file yet). Ask for approved poses and file formats.
 - **Draft:** `Collage/Tape` (zig-zag sticker tape) and `Collage/Stamp` (round badge) are no longer in the collage recipe but still exist in the kit. Retire them? A `⚠ Needs decision` note sits on both on Figma page 03; `08 › 05 Registers` still uses Tape.
 - **Draft:** does "no real space photos" also cover the deck `Atmosphere/Starfield`? It is stylised, not NASA-style, so it stays. A note sits on the Starfield source on page 03.
+- **Draft:** the Markdown rules in [markdown.md](markdown.md): MACHINE view link colour and mono font, the ASCII conversion tool, optional frontmatter fields and product tag slugs.
 - **Missing:** tone of voice, motion, photo licensing, final print specs (printer and proof), social sizes and safe zones per platform.
+- **Draft:** the dotted logomark (reference Concept 02) as a loading or build-up animation only. Confirm with the Temporal brand team before it ships.
+- **Draft:** the people overlay keeps sharp corners on thumbnails, although the reference shows rounded ones (sharp-corner rule, Q10).

@@ -82,3 +82,16 @@ Frame `GFX / 07 Atmosphere & marks` 39:2633 (page 05, x=2560).
   - The Starfield image contains its own moon (left edge). Crop or shift the instance if you also place Atmosphere/Planet.
   - Mark/Orbit arc uses a hardcoded 1.2px stroke because no token exists.
   - The holographic glow on light is fairly saturated.
+
+## Iteration 4 (2026-11-28): reference elements
+New frame `GFX / 09 Reference elements` (`113:5226`), built from the references on page `00 · References`:
+- `Frame/Rail` (`113:5230`), text props Rail text and Rail tag.
+- `Glyph/Layer stack` (`113:5295`), `Glyph/Crossed orbits` (`113:5305`), `Glyph/Crosshair cluster` (`113:5310`), `Glyph/Starburst` (`113:5328`).
+- `Atmosphere/Etched horizon` (`113:5344`) and `Atmosphere/Comet glow` (`113:5348`): images reused from reference frame `102:2548`.
+- `Texture/Code` (`113:5352`), text prop Code.
+- Schematic kit: `Schematic/Label` (`113:5591`), `Schematic/Sample tag` (`113:5597`), `Schematic/Coordinate` (`113:5605`), `Schematic/Square` set (`113:5614`), plus `Example / Schematic` (`113:5617`).
+- `Overlay/People grid` (`113:5650`).
+- A note that the dotted logomark (reference `102:4913`) is motion only.
+
+Examples are on page 08 in `Applications / 07 Reference elements in use` (`113:5705`): a 1920×1080 key visual and two speaker thumbnails. Contrast audit: 0 fails; the thumbnail titles sit on a photo plus scrim and were checked by eye.
+

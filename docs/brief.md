@@ -10,7 +10,7 @@ Your job is to take this direction and extend it. Scope is marketing and brand o
 ## 1. Expand the grid system
 Feedback on the current brand: too many of the same flat grids.
 - Build several new grid types beyond flat:
-  - Spiral / mathematical grids (golden ratio, Fibonacci)
+  - Spiral / mathematical grids (golden ratio, Fibonacci). *Retired 2026-11-28: the team does not want golden-ratio, spiral, Fibonacci or isometric grids; see `docs/dos-and-donts.md`.*
   - 3D and perspective grids (horizon planes, warped space, depth)
   - 3 to 5 more variations that fit the cosmic narrative
 - Show how each grid works as a background, a layout structure, and a graphic element

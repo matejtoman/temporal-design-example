@@ -6,22 +6,22 @@
     {
       "id": "10:93",
       "name": "02 · Grid exploration",
-      "count": 11
+      "count": 7
     },
     {
       "id": "10:94",
       "name": "03 · Collage explorations",
-      "count": 11
+      "count": 9
     },
     {
       "id": "10:96",
       "name": "05 · Graphic elements",
-      "count": 74
+      "count": 87
     },
     {
       "id": "10:97",
       "name": "06 · Components",
-      "count": 20
+      "count": 22
     },
     {
       "id": "10:98",
@@ -29,36 +29,8 @@
       "count": 8
     }
   ],
-  "count": 122,
+  "count": 133,
   "components": [
-    {
-      "name": "Grid/Golden spiral",
-      "type": "component",
-      "page": "02 · Grid exploration",
-      "pageId": "10:93",
-      "id": "12:4655",
-      "key": "09d1f14d18993767e196af892ab8733617a10144",
-      "size": [
-        1440,
-        810
-      ],
-      "frame": "Grid / 00 Components",
-      "description": "Golden rectangle (1:1.618) split into squares with a pink golden-spiral arc. Use for covers and heroes with one dominant message and stepped supporting content. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
-    },
-    {
-      "name": "Grid/Fibonacci modular",
-      "type": "component",
-      "page": "02 · Grid exploration",
-      "pageId": "10:93",
-      "id": "12:4663",
-      "key": "0eb9218d3a28aea5b3fae84950d53f49725b0902",
-      "size": [
-        1440,
-        810
-      ],
-      "frame": "Grid / 00 Components",
-      "description": "Modular grid with Fibonacci columns (1·1·2·3·5·8·13) and rows (1·1·2·3·5·8); the pink growth curve is one quarter arc per cell. Use for bento feature grids, one-pagers and stat walls. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
-    },
     {
       "name": "Grid/Horizon plane",
       "type": "component",
@@ -130,20 +102,6 @@
       "description": "Concentric time-scale rings with 12 ticks each; two pink arcs mark durations. Use for durability, uptime, long-running workflows and timelines; put one stat in the center. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
     },
     {
-      "name": "Grid/Isometric depth",
-      "type": "component",
-      "page": "02 · Grid exploration",
-      "pageId": "10:93",
-      "id": "12:4720",
-      "key": "493a81a1d31f2aa6035058ea050abe4b18883dc8",
-      "size": [
-        1440,
-        810
-      ],
-      "frame": "Grid / 00 Components",
-      "description": "Isometric lattice (96px cells) with two outlined cubes and nodes on their corners. Use for architecture, layers and how-it-works explainers. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
-    },
-    {
       "name": "Grid/Wormhole tunnel",
       "type": "component",
       "page": "02 · Grid exploration",
@@ -156,20 +114,6 @@
       ],
       "frame": "Grid / 00 Components",
       "description": "Rectangular perspective tunnel with converging rails, nodes on the frame corners and crosshairs at the edges. Use for events, conference countdowns and stage screens; headline in the center. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
-    },
-    {
-      "name": "Grid/Galaxy spiral",
-      "type": "component",
-      "page": "02 · Grid exploration",
-      "pageId": "10:93",
-      "id": "12:4737",
-      "key": "815adfa106682761c95598a4e6d8b3879d4b7bd5",
-      "size": [
-        1440,
-        810
-      ],
-      "frame": "Grid / 00 Components",
-      "description": "Golden-angle star field with one pink spiral arm and nodes along it. Use for growth, scale and community stories, or as a cropped accent on social. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
     },
     {
       "name": "Grid/Node field",
@@ -2016,6 +1960,70 @@
       "defaultVariant": "Type=Full, Color=On dark"
     },
     {
+      "name": "Code snippet",
+      "type": "set",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "113:1406",
+      "key": "f126f26487589f645e9f93aae4626a7fa1d4426d",
+      "size": [
+        3840,
+        2170
+      ],
+      "frame": "Components / 09 Code snippets",
+      "description": "Code snippet window for Temporal assets (identity, slides, social, booths). Variants: Size = Web (Mono/Code 14, max 24 lines × 80 chars, 800 wide), Slide (Mono/Code Slide 32, 16 × 72, 1664 wide), Social (Mono/Code Social 28, 12 × 46, 952 wide), Booth (Mono/Code Booth 56, 8 × 40, 1800 wide); Theme = Dark | Light (explicit Color mode). Properties: Language (text: Go, Java, TypeScript, Python, .NET), Line numbers, Window chrome. Edit the Code text, then colour it with color/code/* tokens: scripts/code-snippet.figma.js fillCodeSnippet() does both. Highlight a line by setting Highlights › Line NN to State=On (max 3). Sharp corners (radius/none). Real, compilable code only; no secrets or real keys.",
+      "variants": {
+        "Size": [
+          "Web",
+          "Slide",
+          "Social",
+          "Booth"
+        ],
+        "Theme": [
+          "Dark",
+          "Light"
+        ]
+      },
+      "defaultVariant": "Size=Web, Theme=Dark",
+      "text": {
+        "Language": {
+          "key": "Language#113:0",
+          "default": "TypeScript"
+        }
+      },
+      "bool": {
+        "Line numbers": {
+          "key": "Line numbers#113:9",
+          "default": true
+        },
+        "Window chrome": {
+          "key": "Window chrome#113:18",
+          "default": true
+        }
+      }
+    },
+    {
+      "name": "Code/Line highlight",
+      "type": "set",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "113:1061",
+      "key": "d4247aef8e20e46158afd2d200e057cf52842b08",
+      "size": [
+        674,
+        92
+      ],
+      "frame": "Components / 09 Code snippets",
+      "description": "One highlight row of a Code snippet. State=On paints color/code/highlight-bg plus a color/code/highlight-marker bar on the left. Used inside Code snippet › Highlights (Line 01, Line 02…): select the row with the same number as the code line and set State=On. Highlight at most 3 lines per snippet. Not used on its own.",
+      "variants": {
+        "State": [
+          "Off",
+          "On"
+        ]
+      },
+      "defaultVariant": "State=Off"
+    },
+    {
       "name": "Block/Hero",
       "type": "set",
       "page": "07 · Content blocks",
@@ -2250,6 +2258,235 @@
         ]
       },
       "defaultVariant": "Theme=Dark, Graphic=On, Viewport=Desktop"
+    },
+    {
+      "name": "Frame/Rail",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "113:5230",
+      "key": "2513882f38d765028a65c42c48263a6bd93e51fb",
+      "size": [
+        1200,
+        675
+      ],
+      "frame": "GFX / 09 Reference elements",
+      "description": "Inset hairline frame with ruler ticks on both sides, a vertical mono side rail, a 4-square colour legend and the logomark slot. Resizable. Place the real Logo/Temporal mark instance in the slot. Both registers.",
+      "text": {
+        "Rail text": {
+          "key": "Rail text#113:27",
+          "default": "COMPANY OF BUILDERS  //  BUILDING A BRAND"
+        },
+        "Rail tag": {
+          "key": "Rail tag#113:28",
+          "default": "CONCEPT 001"
+        }
+      }
+    },
+    {
+      "name": "Glyph/Layer stack",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "113:5295",
+      "key": "82d404049565393cc6513a4a3537dd791914dad5",
+      "size": [
+        320,
+        436
+      ],
+      "frame": "GFX / 09 Reference elements",
+      "description": "Stacked isometric planes. Stands for history, layers, durable state. Hairline white."
+    },
+    {
+      "name": "Glyph/Crossed orbits",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "113:5305",
+      "key": "2a12bad9a3fad24f9106ca55b432e99c784fee56",
+      "size": [
+        320,
+        320
+      ],
+      "frame": "GFX / 09 Reference elements",
+      "description": "Two crossed ellipses, one horizontal and one vertical. A line glyph, not the logo: never add the dotted trail or use it as a mark."
+    },
+    {
+      "name": "Glyph/Crosshair cluster",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "113:5310",
+      "key": "8d45c58be0029641d17d58a10fffa5afedff73ad",
+      "size": [
+        220,
+        220
+      ],
+      "frame": "GFX / 09 Reference elements",
+      "description": "Four plus signs around a centre cross. Marks a target or a point of interest."
+    },
+    {
+      "name": "Glyph/Starburst",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "113:5328",
+      "key": "0b92b664cea42756ef1f7c7b7f37f48acbdadf29",
+      "size": [
+        240,
+        240
+      ],
+      "frame": "GFX / 09 Reference elements",
+      "description": "Thin tapered rays around a bright core. A line version of Shape/Star/Burst for dark scenes."
+    },
+    {
+      "name": "Atmosphere/Etched horizon",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "113:5344",
+      "key": "2ab4eb308632d53eee59f28c4a3e76470cb0830b",
+      "size": [
+        1160,
+        652
+      ],
+      "frame": "GFX / 09 Reference elements",
+      "description": "Engraved lunar terrain (image). Sits on the bottom edge, cropped so only the ridge shows, under the content layer, never behind text."
+    },
+    {
+      "name": "Atmosphere/Comet glow",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "113:5348",
+      "key": "f3b58680d2504edb7d1f487830b401f181640e07",
+      "size": [
+        352,
+        352
+      ],
+      "frame": "GFX / 09 Reference elements",
+      "description": "Blurred yellow-to-pink capsule (image). Motion accent: one per composition, never behind text."
+    },
+    {
+      "name": "Texture/Code",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "113:5352",
+      "key": "8b905b9d3185aa6f968818c3a92ae12c77440348",
+      "size": [
+        412,
+        168
+      ],
+      "frame": "GFX / 09 Reference elements",
+      "description": "Mono code used as a scene texture, no window chrome. Decorative: real, harmless code; never a substitute for a readable code snippet. 70% white.",
+      "text": {
+        "Code": {
+          "key": "Code#113:29",
+          "default": "orbital_radius = EARTH_RADIUS + ORBITAL_ALTITUDE\nvelocity = sqrt(MU / orbital_radius)\n\nspacecraft.set_attitude(\n    pitch=0.0,\n    yaw=12.4,\n    roll=-2.1\n)"
+        }
+      }
+    },
+    {
+      "name": "Schematic/Label",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "113:5591",
+      "key": "ed79f5dca5895ff680393a77f4513c7c4859f227",
+      "size": [
+        273,
+        34
+      ],
+      "frame": "GFX / 09 Reference elements",
+      "description": "Grey label chip plus an ID code for product diagrams. One per diagram, top-left.",
+      "text": {
+        "Label": {
+          "key": "Label#113:30",
+          "default": "DATA SORTING"
+        },
+        "ID": {
+          "key": "ID#113:31",
+          "default": "P-16-2D-0"
+        }
+      }
+    },
+    {
+      "name": "Schematic/Sample tag",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "113:5597",
+      "key": "fa55857ff90ef9c29da55669d6f44dec553084d7",
+      "size": [
+        256,
+        21
+      ],
+      "frame": "GFX / 09 Reference elements",
+      "description": "Leader line ending in a hollow square and a small sample tag. Point the line at a node.",
+      "text": {
+        "Tag": {
+          "key": "Tag#113:32",
+          "default": "SAMPLE L-56-4"
+        }
+      }
+    },
+    {
+      "name": "Schematic/Coordinate",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "113:5605",
+      "key": "1283db4c15bb35e3cf7776fba4b9c430f0b74aae",
+      "size": [
+        67,
+        22
+      ],
+      "frame": "GFX / 09 Reference elements",
+      "description": "Coordinate or step value in brackets, set around a hairline ellipse.",
+      "text": {
+        "Value": {
+          "key": "Value#113:33",
+          "default": "(04.0)"
+        }
+      }
+    },
+    {
+      "name": "Schematic/Square",
+      "type": "set",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "113:5614",
+      "key": "dc2b3da062631b89910e337b422f9196123e410b",
+      "size": [
+        108,
+        12
+      ],
+      "frame": "GFX / 09 Reference elements",
+      "description": "Node-coloured square marker for schematics. Resize freely (8-32 px); mix sizes. Colour only decorates, never encodes meaning.",
+      "variants": {
+        "Color": [
+          "Teal",
+          "Yellow",
+          "Pink",
+          "Orange",
+          "White"
+        ]
+      }
+    },
+    {
+      "name": "Overlay/People grid",
+      "type": "component",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "113:5650",
+      "key": "ba2caa7e0b4229687e49264c0222e765f5a233b2",
+      "size": [
+        735,
+        411
+      ],
+      "frame": "GFX / 09 Reference elements",
+      "description": "Transparent overlay for speaker thumbnails and webinar covers. Place over the untouched photo, under the title scrim. Keep the face area clear: hide node squares that land on the face."
     }
   ]
 }

@@ -3,6 +3,11 @@ import { useMemo, useState } from "react";
 import { FORMATS, LEADS } from "@/data/formats";
 import { CopyButton } from "./CopyButton";
 
+const REGISTERS = [
+  { id: "auto", label: "Pick for me", line: "Register: pick from the request (Community / DevRel for meetups, events, OSS, contributors; otherwise Enterprise)." },
+  { id: "enterprise", label: "Enterprise", line: "Register: Enterprise (default look, no Ziggy)." },
+  { id: "community", label: "Community / DevRel", line: "Register: Community / DevRel (bolder colour, bigger accents, collage; Ziggy only as official artwork)." },
+];
 const ACCENTS = ["Lime", "Blue", "Violet", "Pink", "Orange", "Yellow", "Lilac", "Sage"];
 
 export function BrandAgent() {
@@ -10,6 +15,7 @@ export function BrandAgent() {
   const [lead, setLead] = useState<string>("grid");
   const [mode, setMode] = useState<"Dark" | "Light">("Dark");
   const [accent, setAccent] = useState("Lime");
+  const [register, setRegister] = useState("auto");
   const [variants, setVariants] = useState(4);
   const [message, setMessage] = useState("Durable execution: your code keeps running, even when everything else fails.");
   const [cta, setCta] = useState("Try Temporal Cloud");
@@ -25,6 +31,7 @@ export function BrandAgent() {
         cta.trim() ? `CTA: "${cta.trim()}"` : `CTA: none`,
         `Lead style: ${l.label} (${l.hint})`,
         `Mode: ${mode}. Main accent: ${accent}.`,
+        REGISTERS.find((x) => x.id === register)!.line,
         f.recipes.length ? `Start from recipe ${f.recipes.join(" or ")} (page 08 Applications) and adapt it.` : `No recipe exists for this format yet: follow docs/build-brief.md and the Layout/* frame for it.`,
         ``,
         `Rules:`,
@@ -34,7 +41,7 @@ export function BrandAgent() {
         `- Run the WCAG 2.2 AA contrast audit (figma-plugins/contrast-check/core.js) and fix every fail.`,
         `- Reply with the frame links, the audit counts and one line on how the variants differ.`,
       ].join("\n"),
-    [f, l, message, cta, mode, accent, variants]
+    [f, l, message, cta, mode, accent, register, variants]
   );
 
   return (
@@ -75,6 +82,17 @@ export function BrandAgent() {
               {LEADS.map((x) => (
                 <label key={x.id} title={x.hint}>
                   <input type="radio" name="lead" checked={lead === x.id} onChange={() => setLead(x.id)} />
+                  <span>{x.label}</span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+          <fieldset className="field">
+            <legend>Register</legend>
+            <div className="seg">
+              {REGISTERS.map((x) => (
+                <label key={x.id}>
+                  <input type="radio" name="register" checked={register === x.id} onChange={() => setRegister(x.id)} />
                   <span>{x.label}</span>
                 </label>
               ))}

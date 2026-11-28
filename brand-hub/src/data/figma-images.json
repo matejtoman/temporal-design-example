@@ -89,11 +89,11 @@
   ],
   "/figma/gfx-usage-dark.webp": [
     700,
-    395
+    394
   ],
   "/figma/gfx-usage-light.webp": [
     700,
-    395
+    394
   ],
   "/figma/grid-node-field.webp": [
     1120,
@@ -101,11 +101,11 @@
   ],
   "/figma/grids-overview.webp": [
     1120,
-    511
+    367
   ],
   "/figma/grids-components.webp": [
     1120,
-    917
+    694
   ],
   "/figma/imagery.webp": [
     1120,
@@ -113,7 +113,7 @@
   ],
   "/figma/linkedin-cover-test.webp": [
     1120,
-    1065
+    1064
   ],
   "/figma/collage-analysis.webp": [
     1120,
@@ -222,5 +222,21 @@
   "/figma/templates/EM-02.webp": [
     480,
     160
+  ],
+  "/figma/comp-code-snippets.webp": [
+    1120,
+    633
+  ],
+  "/figma/comp-code-snippets-applied.webp": [
+    1120,
+    428
+  ],
+  "/figma/gfx-reference.webp": [
+    1120,
+    1493
+  ],
+  "/figma/gfx-reference-kv.webp": [
+    1120,
+    630
   ]
 }

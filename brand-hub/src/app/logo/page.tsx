@@ -63,7 +63,7 @@ export default function LogoPage() {
           <Rules
             kind="note"
             items={[
-              <>Clear space: at least <strong>half the mark height (½x)</strong> on every side. Nothing else enters it, including other logos.</>,
+              <>Clear space: at least <strong>half the mark height (½x)</strong> on every side. Nothing else enters it, including other logos, and no grid line, node, orbit or other graphic element sits behind the logo: only the ground (base fill, starfield or holographic light, glow, grain).</>,
               <>Minimum size: full logo <strong>96 px wide</strong> on screen (25 mm in print). Below that, use the mark alone, at least <strong>24 px</strong>.</>,
               <>In nav bars and footers use the <strong>Auto</strong> color, which follows Dark/Light mode.</>,
             ]}

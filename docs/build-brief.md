@@ -49,12 +49,12 @@ Original brief: [`docs/brief.md`](brief.md)
    fits (e.g. one-off illustration colors), and list those in your report.
 4. Fonts: Aeonik is NOT available to the Figma MCP. Use the text styles (Inter + Space Mono). Never load Aeonik.
    The team swaps Inter → Aeonik inside the text styles later.
-5. Wrap your whole page content in clearly named top-level frames (e.g. `Grid / 01 Golden spiral`). Place new top-level
+5. Wrap your whole page content in clearly named top-level frames (e.g. `Grid / 03 Horizon plane`). Place new top-level
    frames to the right of or below existing ones, never at (0,0) on top of other content.
 6. Every page starts with a header frame: eyebrow (`Eyebrow/L`, accent color), title (`Headline/H1`), 1–3 sentence
    description (`Body/L`), so a reviewer understands the page without context.
 7. Reusable things (patterns, cutouts, buttons, cards, blocks, grids meant for reuse) become **components** with clear
-   names and a `description` explaining when to use them. Component names use slashes: `Grid/Golden spiral`,
+   names and a `description` explaining when to use them. Component names use slashes: `Grid/Horizon plane`,
    `Button`, `Block/Hero`.
 8. Images: reuse Temporal's own imagery from the Deck (`5:503`) by copying `imageHash` from existing image fills.
    Do **not** paste Replay's images into Temporal work; Replay is inspiration for approach only.
@@ -91,12 +91,13 @@ Light versions: set the frame's explicit variable mode for collection "Color" to
 
 ### Spacing & radius (collection "Spacing & Radius")
 `spacing/2xs` 4, `xs` 8, `sm` 12, `md` 16, `lg` 24, `xl` 32, `2xl` 48, `3xl` 64, `4xl` 96, `5xl` 128, `6xl` 160.
-`radius/none` 0, `sm` 4, `md` 8, `lg` 16, `full` 999. The brand is sharp, with no pills: `none` for cards, panels, images and every UI control (buttons, inputs, switches, tags). `sm` only for code blocks and embedded UI mockups. `full` only for status chips (Missing, Draft, Defined, New, Pass, Fail), status dots and avatars.
+`radius/none` 0, `sm` 4, `md` 8, `lg` 16, `full` 999. The brand is sharp, with no pills: `none` for cards, panels, images and every UI control (buttons, inputs, switches, tags). `sm` only for embedded UI mockups; code windows (`Code snippet`) are sharp too. `full` only for status chips (Missing, Draft, Defined, New, Pass, Fail), status dots and avatars.
 
 ### Text styles
 Display/XL 120, Display/L 96, Headline/H1 72, Headline/H2 56, Headline/H3 40, Headline/H4 28 (Inter Light/Regular),
 Eyebrow/L 16, Eyebrow/S 12 (Space Mono, uppercase), Body/L 22, Body/M 18, Body/S 15, Caption 13, Label/Button 16,
 Stat/Number 96, Quote 40, Mono/Code 14, Mono/Display 48 (Space Mono Bold, uppercase).
+Code snippets: Mono/Code Slide 32, Mono/Code Social 28, Mono/Code Booth 56 (Space Mono Regular, 150%), with syntax colours in `color/code/*` (Dark/Light).
 
 ## Iteration 2 additions (read this)
 
