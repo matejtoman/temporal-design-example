@@ -22,7 +22,7 @@ These apply to every asset, every format and every partner, with no exceptions f
 - Don't swap in another typeface, even one that "looks close".
 - Don't stretch, condense, outline or fake bold or italic.
 - Don't add drop shadows, 3D or glow effects to type.
-- Don't set copy outside the text styles. Use the 28 styles, including the `Slides/*` set.
+- Don't set copy outside the text styles. Use the 31 styles, including the `Slides/*` set and the `Mono/Code *` sizes.
 
 **Ziggy (mascot)**
 - Use only official Ziggy artwork supplied by the Temporal brand team.
@@ -84,6 +84,7 @@ A CTA button only makes sense where people can click it. On an image inside a fe
 | **Slides** | **Only on the closing slide** | One idea per slide. The closing slide can carry one next step or URL. |
 | **One-pager / print** | **One**, as a short URL or a QR code | People can't click paper. Spell out the URL (`temporal.io/...`) and add a QR code only if it is tested. |
 | **Stage backdrop, signage, badges** | **None** | They're read from a distance: big text, few words, no small print, no QR codes on a stage backdrop. |
+| **Markdown version of a web page** (MACHINE view, `.md` URL, `Accept: text/markdown`) **(draft)** | **None drawn**, CTAs are link text | Same content as text: nav in `<!-- nav -->`, frontmatter, one H1, padded tables, `[x]` filters, tagged code fences, the "For agents" line. No emoji, grain or images in the `.md`; the ASCII illustration and the HUMAN / MACHINE toggle live only in the MACHINE view. Full rules in [markdown.md](markdown.md). |
 
 ## Keep the theme: one world per asset
 Cosmic Pop is a **space** world. Every element in an asset has to belong to it.
@@ -188,6 +189,20 @@ Clear space is half the mark height on every side. The minimum size is 96 px for
 | Put `color/overlay/scrim` behind text that sits on busy imagery. | Rely on colour alone to carry meaning. Add a label or an icon. |
 | Keep text at least 12 px on web and social, `Slides/Footer` 18 on slides, and 6 pt in print. | Use tiny mono labels below the minimum. |
 
+## Code snippets
+Code is a big part of Temporal's identity: slides, social posts, booths and blog headers. Use the `Code snippet` component (page `06 · Components`, `Components / 09 Code snippets`); examples are on page 08 (`Applications / 06 Code snippets`).
+
+| Do | Don't |
+|---|---|
+| Show **real, compilable code**: an excerpt from a file that compiles against the current Temporal SDK (Go, Java, TypeScript, Python, .NET). Keep the SDK's real names (`workflow.ExecuteActivity`, `proxyActivities`, `@workflow.defn`). | Use pseudo-code, invented APIs, lorem ipsum or code that wouldn't compile. |
+| Keep it short. Max lines × characters per line: **Web 24 × 80**, **Slide 16 × 72**, **Social 12 × 46**, **Booth / large print 8 × 40**. Cut to the lines that make the point. | Shrink the type to fit more code, or let lines run off the window. |
+| Highlight **one to three lines** (Highlights › Line NN › State=On) and say in the headline what they show. | Highlight half the snippet, or use the highlight as decoration. |
+| Name the language in the tab (Language property). | Add language or framework logos to the window. Third-party logos follow the white-or-ink rule. |
+| Colour code only through the `color/code/*` tokens (the helper `skills/temporal-asset/scripts/code-snippet.figma.js` does it). They are mapped to brand colours and pass AA in Dark and Light. | Pick syntax colours by hand or paste a screenshot of an editor theme (VS Code, GitHub). |
+| Use obvious placeholders such as `YOUR_NAMESPACE` when the code needs a value. | Show **secrets or real values**: API keys, tokens, passwords, certificates, real hostnames, namespaces, account IDs or customer names. |
+| Keep the window sharp (`radius/none`) with its 1 px `color/code/border`, and use one code window per asset, framed as product proof in the space scene. | Round the corners, add a drop shadow or glow, put grain on the window, or stack several windows. |
+| Use Theme=Light on light assets and Theme=Dark on dark ones. | Put a Dark window on a Light asset as a "contrast" effect. |
+
 ## Slides (Google Slides)
 | Do | Don't |
 |---|---|
@@ -204,6 +219,7 @@ Elements and patterns the team has retired. Don't use them, and replace any you 
 ## Not decided yet
 The full list, with recommendations and IDs to answer by, is in [open-questions.md](open-questions.md).
 - **Missing:** official Ziggy artwork and usage guide from the Temporal brand team (Ziggy isn't in the Figma file yet). Ask for approved poses and file formats.
+- **Draft:** the Markdown rules in [markdown.md](markdown.md): MACHINE view link colour and mono font, the ASCII conversion tool, optional frontmatter fields and product tag slugs.
 - **Missing:** tone of voice, motion, photo licensing, final print specs (printer and proof), social sizes and safe zones per platform.
 - **Draft:** the dotted logomark (reference Concept 02) as a loading or build-up animation only. Confirm with the Temporal brand team before it ships.
 - **Draft:** the people overlay keeps sharp corners on thumbnails, although the reference shows rounded ones (sharp-corner rule, Q10).

@@ -14,7 +14,7 @@ Skill folder (`<skill>` below) = the folder this file is in. Repo root = the fol
 | File | Use |
 |---|---|
 | `catalog/formats.json` | Formats, sizes, margins, safe zones, which recipes fit |
-| `catalog/recipes.json` | 20 recipes from page 08 (lead, grid, elements, color, type, notes) + example asset node |
+| `catalog/recipes.json` | 23 recipes from page 08 (lead, grid, elements, color, type, notes) + example asset node |
 | `catalog/components.json` | Every library component on pages 02/03/05/06/07: id, key, variants, text property keys, description |
 | `references/components-quickref.md` | The ~40 components you actually need, with ids and property keys. **Read this first**; open components.json only for something not listed |
 | `references/layouts.md` | Lead devices (grid / collage / type / stat / quote / photo / perspective) as placement recipes that worked |
@@ -22,6 +22,7 @@ Skill folder (`<skill>` below) = the folder this file is in. Repo root = the fol
 | `references/comment-mode.md` | The "address comments" workflow |
 | `scripts/kit.figma.js` | Helper prelude pasted at the top of every build call |
 | `scripts/lint.figma.js` | Audit block (paste after `figma-plugins/contrast-check/core.js`) |
+| `scripts/code-snippet.figma.js` | `fillCodeSnippet()` for the `Code snippet` component: syntax colouring with `color/code/*`, highlight rows, size-limit and secret checks; real Temporal samples in Go, Java, TypeScript, Python, .NET |
 | `scripts/*.figma.js` + `build-catalog.mjs` | Regenerate the catalog (see README) |
 
 ## Before the first Figma call

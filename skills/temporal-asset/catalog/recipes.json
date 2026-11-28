@@ -5,7 +5,7 @@
     "id": "10:99",
     "name": "08 · Applications"
   },
-  "count": 20,
+  "count": 23,
   "recipes": [
     {
       "id": "BL-01",
@@ -525,6 +525,84 @@
           1350
         ],
         "link": "https://www.figma.com/design/GnCOLptVmEvva3lS6BU3rT/Temporal-Design-System?node-id=12-8962"
+      }
+    },
+    {
+      "id": "CS-01",
+      "title": "Booth back wall: code",
+      "board": "Applications / 06 Code snippets",
+      "format": "3000×2000 (backdrop, scaled)",
+      "size": [
+        3000,
+        2000
+      ],
+      "lead": "Type + code",
+      "grid": "Grid/Node field bottom-left (1600×900); text column 160 px from the left, code window from x=1040",
+      "elements": "Atmosphere/Starfield (rotated 180°), Atmosphere/Glow cool top-right, Grid/Node field, Logo/Temporal Full On dark ×2.4, Code snippet Size=Booth Theme=Dark (2–3 lines highlighted)",
+      "color": "Dark: color/bg/canvas + starfield + glow + Texture/Grain Mode=Dark 70% under the content. Mint highlighted word in the headline",
+      "type": "Mono/Display eyebrow and URL, Display/XL headline (3 lines max), Mono/Code Booth in the snippet",
+      "notes": "No CTA and no QR on a backdrop. Code max 8 lines × 40 chars. The headline names what the highlighted lines show. A booth back wall is read at eye level, so the URL may sit low; on a stage backdrop keep the lower 20% clear.",
+      "recipeCardId": null,
+      "example": {
+        "id": "113:5423",
+        "name": "Booth back wall / Code · 3000×2000",
+        "size": [
+          3000,
+          2000
+        ],
+        "link": "https://www.figma.com/design/GnCOLptVmEvva3lS6BU3rT/Temporal-Design-System?node-id=113-5423"
+      }
+    },
+    {
+      "id": "CS-02",
+      "title": "Slide: code walkthrough",
+      "board": "Applications / 06 Code snippets",
+      "format": "1920×1080",
+      "size": [
+        1920,
+        1080
+      ],
+      "lead": "Code",
+      "grid": "128 px margins; title block on top, code window full content width (1664) below",
+      "elements": "Atmosphere/Glow cool (40%, top-right), Code snippet Size=Slide Theme=Dark (1–2 lines highlighted), Logo/Temporal Full in the footer",
+      "color": "Dark: color/bg/canvas + Texture/Grain Mode=Dark 70%. Lighter atmosphere than title slides. Mint highlighted word in the title",
+      "type": "Slides/Label eyebrow (SDK name), Slides/Title, Slides/Footer URL, Mono/Code Slide in the snippet",
+      "notes": "One idea per slide; no CTA (only on the closing slide). Code max 16 lines × 72 chars.",
+      "recipeCardId": null,
+      "example": {
+        "id": "113:5477",
+        "name": "Slide / Code · 1920×1080",
+        "size": [
+          1920,
+          1080
+        ],
+        "link": "https://www.figma.com/design/GnCOLptVmEvva3lS6BU3rT/Temporal-Design-System?node-id=113-5477"
+      }
+    },
+    {
+      "id": "CS-03",
+      "title": "Social: code tip (Light)",
+      "board": "Applications / 06 Code snippets",
+      "format": "1080×1350",
+      "size": [
+        1080,
+        1350
+      ],
+      "lead": "Type + code",
+      "grid": "64 px margins; logo and headline on top, code window full width (952) at the bottom margin",
+      "elements": "Atmosphere/Holographic light, Atmosphere/Glow warm bottom-right, Logo/Temporal Full On light, Code snippet Size=Social Theme=Light (1 line highlighted)",
+      "color": "Light: color/bg/canvas (Light mode) + holographic + Texture/Grain Mode=Light. Highlighted words in color/accent/highlight (blue on light)",
+      "type": "Eyebrow/L (SDK name), Headline/H1, Mono/Code Social in the snippet",
+      "notes": "No CTA button: the link goes in the post copy. Code max 12 lines × 46 chars. On dark social posts use Theme=Dark.",
+      "recipeCardId": null,
+      "example": {
+        "id": "113:5536",
+        "name": "Social post / Code · 1080×1350 · Light",
+        "size": [
+          1080,
+          1350
+        ],
+        "link": "https://www.figma.com/design/GnCOLptVmEvva3lS6BU3rT/Temporal-Design-System?node-id=113-5536"
       }
     }
   ]

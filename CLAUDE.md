@@ -13,7 +13,8 @@ before you rely on the local files.
 3. [`docs/build-brief.md`](docs/build-brief.md): Figma page IDs, tokens, text styles, the WCAG workflow and the rules for parallel sessions.
 4. [`docs/open-questions.md`](docs/open-questions.md) and [`docs/backlog.md`](docs/backlog.md): open team decisions and agreed future work. Don't decide an open question yourself; follow its recommendation only when you mark the result as a draft.
 5. For print work, [`docs/print.md`](docs/print.md) and the CMYK values in [`tokens/print.md`](tokens/print.md).
-6. For an asset request, use the `temporal-asset` skill. It's in `.claude/skills/` and its source is in `skills/temporal-asset/`.
+6. For the Markdown version of a web page (`.md` URLs, LLMs, agents), [`docs/markdown.md`](docs/markdown.md) (draft).
+7. For an asset request, use the `temporal-asset` skill. It's in `.claude/skills/` and its source is in `skills/temporal-asset/`.
 
 ## Figma
 - File: `GnCOLptVmEvva3lS6BU3rT`, https://www.figma.com/design/GnCOLptVmEvva3lS6BU3rT/Temporal-Design-System

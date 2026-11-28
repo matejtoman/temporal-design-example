@@ -31,6 +31,7 @@ export const NAV: { group: string; items: NavItem[] }[] = [
     items: [
       { href: "/accessibility/", label: "Accessibility" },
       { href: "/rules/", label: "Rules index" },
+      { href: "/markdown/", label: "Markdown", badge: "Draft" },
       { href: "/voice/", label: "Voice & tone", badge: "Missing" },
     ],
   },
