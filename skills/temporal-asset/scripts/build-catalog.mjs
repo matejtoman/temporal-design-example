@@ -90,7 +90,7 @@ write('recipes.json', {
   $generated: generated, fileKey: FILE_KEY, page: { id: '10:99', name: '08 · Applications' },
   registers: {
     enterprise: 'Default look: calm, one accent, one focal point. Never Ziggy.',
-    community: 'Community / DevRel: bolder colour (palette only), bigger accents, collage, playful composition. The only register where Ziggy may appear (official artwork only).'
+    community: 'Community / DevRel: bolder colour (palette only), bigger accents, collage, playful composition. The only register where Ziggy may appear (approved renders on 04 Foundations › 11 Ziggy only).'
   },
   count: recipes.length, recipes
 });

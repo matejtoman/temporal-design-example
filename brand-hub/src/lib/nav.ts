@@ -5,6 +5,7 @@ export const NAV: { group: string; items: NavItem[] }[] = [
     group: "Foundations",
     items: [
       { href: "/logo/", label: "Logo" },
+      { href: "/ziggy/", label: "Ziggy", badge: "New" },
       { href: "/color/", label: "Color" },
       { href: "/typography/", label: "Typography" },
       { href: "/grids/", label: "Grids" },
