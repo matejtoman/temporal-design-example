@@ -7,7 +7,8 @@
 // (unbound solids or gradient stops), the CTA button count allowed for the format, and the 2026-11-28 rules:
 // nothing retired (golden ratio / spiral / Fibonacci / isometric grids), nothing but the ground behind the
 // logo or in its clear space (half the mark height on every side), nothing but the ground (and the hairline
-// grid) behind text.
+// grid) behind text; and the register rule:
+// Ziggy only in a Community / DevRel variant (a variant or section name containing "Community" or "DevRel").
 const SECTION_ID = '__SECTION_ID__';
 const page = figma.root.children.find(p => p.name === '10 · Generated');
 await figma.setCurrentPageAsync(page);
@@ -175,7 +176,16 @@ for (const v of sec.children) {
     if (!n.effectStyleId) continue; const st = await figma.getStyleByIdAsync(n.effectStyleId);
     if (st && /noise/i.test(st.name)) noiseStyle.push(n.id + ' ' + n.name);
   }
+  // Registers (2026-11-28): Ziggy appears only in the Community / DevRel register. Any layer or component named
+  // Ziggy (artwork, slot or placeholder) in an Enterprise variant is an error.
+  const register = /community|devrel/i.test(v.name + ' ' + sec.name) ? 'community' : 'enterprise';
+  const ziggy = v.findAll(n => /ziggy/i.test(n.name)).map(n => n.id + ' ' + n.name);
+  const ziggyInEnterprise = register === 'enterprise' ? ziggy : [];
+  // Community-only traits: 8-bit pixel shapes and colour-stripe barcodes. Name them 'Pixel ring', 'Pixel bracket',
+  // 'Pixel chevron' or 'Stripe barcode' when you build them (Pixel blocks/* are fine in both registers).
+  const communityOnlyInEnterprise = register === 'enterprise' ? v.findAll(n => /^(Pixel (ring|bracket|chevron)|Stripe barcode)/i.test(n.name)).map(n => n.id + ' ' + n.name) : [];
   report.push({ variant: v.name, id: v.id, ...a.counts, issues: a.results, rawPaints, offBrandGradients, unstyledText, grain, noiseStyle, deprecated, logoZone, textOverlap,
+    register, ziggyInEnterprise, communityOnlyInEnterprise,
     buttons, maxButtons: maxButtons === undefined ? "unknown size: use the nearest format" : maxButtons });
 }
 return report;

@@ -9,7 +9,7 @@ type Recipe = (typeof recipes)[number];
 const BOARDS = ["All", ...Array.from(new Set(recipes.map((r) => r.board)))];
 
 function agentPrompt(r: Recipe) {
-  return `Use the temporal-asset skill to make a new version of recipe ${r.id} "${r.title}" (${r.format}).\nMessage: "<your headline>"\nKeep the recipe's grid, elements, color and type. Build 3 named variants, use only page 02–07 components, the official Logo/Temporal, and run the WCAG 2.2 AA contrast audit.`;
+  return `Use the temporal-asset skill to make a new version of recipe ${r.id} "${r.title}" (${r.format}).\nRegister: ${r.register}.\nMessage: "<your headline>"\nKeep the recipe's grid, elements, color and type. Build 3 named variants, use only page 02–07 components, the official Logo/Temporal, and run the WCAG 2.2 AA contrast audit.`;
 }
 
 export function TemplateGallery() {
@@ -35,7 +35,7 @@ export function TemplateGallery() {
               <img src={img.src} srcSet={img.srcSet} width={img.width} height={img.height} alt={`Preview of ${r.title}`} loading="lazy" decoding="async" />
             </a>
             <div className="tpl-body">
-              <span className="ts-eyebrow-s muted">Recipe · {r.id}</span>
+              <span className="ts-eyebrow-s muted">Recipe · {r.id} · {r.register}</span>
               <h3>{r.title}</h3>
               <p className="ts-body-s muted">{r.format}</p>
               <p className="ts-body-s"><strong>Lead:</strong> {r.lead}</p>
