@@ -22,7 +22,7 @@ const MAX_BUTTONS = { '1440x810': 1, '390x844': 1, '1920x1080': 1, '816x1056': 1
   '3000x2000': 0, '600x900': 0, '1200x1800': 0, '1584x396': 0, '1500x500': 0, '1200x630': 1 };
 // Retired 2026-11-28: shaped cutouts (torn paper, porthole, arch, star, float, stepped), the torn-edge Paper note,
 // and the six AI NASA-style space photos (astronaut, rocket, moon + lander, ringed planet, satellite, dish).
-const RETIRED_COMPONENT = /^(Collage\/Cutout|Collage\/Paper note|DEPRECATED)|astronaut/i;
+const RETIRED_COMPONENT = /^(Collage\/Cutout|Collage\/Paper note|Collage\/Tape|Collage\/Stamp|Slides\/B Collage\/Tape|DEPRECATED)|astronaut/i;
 const RETIRED_IMAGE_HASHES = ['358a9824', '3b2bda1a', '2cfb3752', '271ba522', 'cebcc536', '891fcfb8']; // first 8 chars of imageHash
 
 // ---- Clear-zone geometry (logo clear space, elements behind text) -----------------------------------------------

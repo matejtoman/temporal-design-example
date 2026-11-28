@@ -7,7 +7,7 @@
   },
   "registers": {
     "enterprise": "Default look: calm, one accent, one focal point. Never Ziggy.",
-    "community": "Community / DevRel: bolder colour (palette only), bigger accents, collage, playful composition. The only register where Ziggy may appear (official artwork only)."
+    "community": "Community / DevRel: bolder colour (palette only), bigger accents, collage, playful composition. The only register where Ziggy may appear (approved renders on 04 Foundations › 11 Ziggy only)."
   },
   "count": 25,
   "recipes": [
@@ -428,10 +428,10 @@
       ],
       "lead": "Collage-led, playful (Community / DevRel register)",
       "grid": "Grid/Constellation map, star-dots layer hidden, shifted clear of the logo; orbit tilted -8°, low, clear of the text",
-      "elements": "Starfield, Glow warm + Glow cool (bigger, stronger), Atmosphere/Planet on a Pink Collage/Block, Collage/Tape Lime, Collage/Ticket, Tag Pink (Community), Pixel blocks ×1.2, Community traits built from tokens: Pixel ring (lime), Stripe barcode, REPL >> label; Ziggy slot",
+      "elements": "Starfield, Glow warm + Glow cool (bigger, stronger), Atmosphere/Planet on a Pink Collage/Block, Collage/Label Lime, Collage/Ticket, Tag Pink (Community), Pixel blocks ×1.2, Community traits built from tokens: Pixel ring (lime), Stripe barcode, REPL >> label; Ziggy: an approved render from 04 Foundations › 11 Ziggy as a tile",
       "color": "Dark: color/bg/canvas + Starfield + Texture/Grain Dark at 70% under the content. Lime box + pink block + lime tape: up to three pops, brand palette only",
       "type": "Display/L with one lime-box word, Body/L grey, facts on the ticket",
-      "notes": "Register: Community / DevRel. Tilts of 3–8°, overlaps, bigger accents. Ziggy only as official artwork (Q20), whole, never cut out or treated. Social post: no button.",
+      "notes": "Register: Community / DevRel. Tilts of 3–8°, overlaps, bigger accents. Ziggy only as an approved render from 04 Foundations › 11 Ziggy (Q20), whole, never cut out or treated. Social post: no button.",
       "recipeCardId": "111:2150",
       "example": {
         "id": "111:2053",

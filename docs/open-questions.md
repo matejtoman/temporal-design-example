@@ -12,7 +12,6 @@ When a question is answered, the answer goes into the right doc or token, and th
 ## Waiting for input
 - **Q17 · Print profile.** It depends on where each job is printed: US printers use GRACoL 2006, European ones FOGRA39. Both sets of values are in `tokens/print.md`; pick per job.
 - **Q19 · Printer.** Not decided yet. Needed for a proof and the ink limit.
-- **Q20 · Ziggy.** The team will ask Temporal for the official artwork, approved poses and usage rules.
 - **Q22 · Tone of voice.** Not yet.
 - **Q23 · Motion.** Not yet.
 - **Q24 · Photo licensing.** To be decided.
@@ -21,6 +20,9 @@ When a question is answered, the answer goes into the right doc or token, and th
 
 ## Answered
 Answered 2026-11-28 unless a date says otherwise.
+- **Q20 · Ziggy** → the 3D renders from page `00 · References` are approved. They live on `04 · Foundations › 11 Ziggy`; use them as they are, only in the Community / DevRel register. New poses go to the brand team first.
+- **Collage tape and stamp** → retired (`Collage/Tape`, `Collage/Stamp`); use labels, tickets and blocks.
+- **Starfield and "no real space photos"** → the Deck starfield is stylised and stays. The ban covers photo-real images only.
 - **Q01 · Signal colour** → B: `color/accent/signal` is mint on dark (blue on light). Lime stays for CTAs, tags and the highlight box.
 - **Q02 · Duplicate colours** → merge: `brand/orbit-pink` into `brand/supernova-pink`, `alpha/white-grid` into `alpha/white-16`, `night/ink` into `night/900`. The old names stay as aliases for now.
 - **Q03 · Light-mode panels** → `color/bg/surface` is pure white in Light, so panels separate from `color/bg/deep`.
