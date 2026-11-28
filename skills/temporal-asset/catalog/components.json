@@ -11,7 +11,7 @@
     {
       "id": "10:94",
       "name": "03 · Collage explorations",
-      "count": 9
+      "count": 7
     },
     {
       "id": "10:96",
@@ -29,7 +29,7 @@
       "count": 8
     }
   ],
-  "count": 133,
+  "count": 131,
   "components": [
     {
       "name": "Grid/Horizon plane",
@@ -189,35 +189,6 @@
       }
     },
     {
-      "name": "Collage/Tape",
-      "type": "set",
-      "page": "03 · Collage explorations",
-      "pageId": "10:94",
-      "id": "12:7161",
-      "key": "5591d38818315bf4527179e5b94616f855dd8195",
-      "size": [
-        1082,
-        52
-      ],
-      "frame": "Collage / 03 Kit",
-      "description": "Translucent-look masking tape with zig-zag ends. Not recommended since 2026-11-28: it reads as a cartoon piece next to the geometric collage rule, so the recipe no longer uses it. Kept until the team decides (see the Needs decision note on page 03). Optional Space Mono text (inside \"Text bg\", which repeats the tape colour so contrast checkers can see the background). Clear the text for plain tape.",
-      "variants": {
-        "Color": [
-          "Sage",
-          "Yellow",
-          "Lilac",
-          "Lime"
-        ]
-      },
-      "defaultVariant": "Color=Sage",
-      "text": {
-        "Text": {
-          "key": "Text#12:133",
-          "default": "MISSION LOG"
-        }
-      }
-    },
-    {
       "name": "Collage/Ticket",
       "type": "component",
       "page": "03 · Collage explorations",
@@ -246,34 +217,6 @@
         "Line 3": {
           "key": "Line 3#12:137",
           "default": "RETRY 03 · COMPLETED"
-        }
-      }
-    },
-    {
-      "name": "Collage/Stamp",
-      "type": "component",
-      "page": "03 · Collage explorations",
-      "pageId": "10:94",
-      "id": "12:7181",
-      "key": "e7186b39c453f6952e690cc5d8a7b6963b1e9b9a",
-      "size": [
-        200,
-        200
-      ],
-      "frame": "Collage / 03 Kit",
-      "description": "Round rubber-stamp seal in color/text/primary (near-white on dark, ink on light). Use at most once per composition as a \"verified / completed\" mark overlapping a block edge, rotated −8 to −15°. Center text: OK, a short number. Not lime: lime is reserved for CTAs, tags and highlights. Under review since 2026-11-28 (the round badge was called stock vector on the 2027 poster): avoid it in new work until the team decides.",
-      "text": {
-        "Top": {
-          "key": "Top#12:138",
-          "default": "DURABLE"
-        },
-        "Center": {
-          "key": "Center#12:139",
-          "default": "OK"
-        },
-        "Bottom": {
-          "key": "Bottom#12:140",
-          "default": "EXECUTION"
         }
       }
     },
