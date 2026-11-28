@@ -66,7 +66,7 @@ The DNA above is the **Enterprise** register, the default. **Community / DevRel*
 ## Image hashes (Figma, reuse by `imageHash`)
 | Image | Hash | Use |
 |---|---|---|
-| **Starfield** | `216dd6c791c75918ae39812e99b2d71160ead958` | Dark backgrounds, Normal at ~90% over `#141414`. Easiest: `Atmosphere/Starfield` (page 05, `39:2639`) |
+| **Starfield** | `781533a662b0f12bc2fd9e769e27e929b4ee9d9b` (cleaned 2×, 2026-11-28; the old `216dd6c7…` has a maze-like AI artefact, don't reuse it) | Dark backgrounds, Normal at ~90% over `#141414`. Easiest: `Atmosphere/Starfield` (page 05, `39:2639`) |
 | Starfield (Deck's screen layer) | `4050d53cce354489a6665ca64d3e252bbf34a0ec` | Only as a paint with blend Screen exactly as Deck node `5:38240`; rendered white when moved into a component, so prefer the one above |
 | Starfield 2 | `541884b2c9162af8dc2913ab7f2c4c12cfbb7e95` | Texture over light (Exclusion, ~13%) |
 | Glow (pink/orange/teal) | `c21728b220006717f58e473d90d7e8c979e89f8d` | Corner glows, in an ellipse, 45–90% |
