@@ -29,6 +29,12 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
 - **Pixel blocks**: stepped bars mostly in muted tones (`color/block/slate`, `violet`, `rose`) with one or two pops
   (orange, mint, lime, blue).
 - **Perspective floor**: converging thin lines for depth (events, webinars).
+- **Frame rail** (`Frame/Rail`): inset hairline with ruler ticks, a vertical mono rail ("COMPANY OF BUILDERS // ...") and a 4-square legend in blue, mint, pink and yellow.
+- **Etched horizon**: an engraved lunar ridge along the bottom edge gives the scene ground and depth.
+- **Line glyphs**: white hairline symbols (layer stack, crossed orbits, crosshair cluster, starburst).
+- **Schematics**: grey label chips with an ID, leader lines to small squares, coordinates in brackets, on hairline geometry.
+- **Code as texture**: mono code floating in the scene at 70% white, no window.
+- **People**: graphics around and behind the person (grid, node squares, an x-field, one block); the photo itself is never edited.
 
 ## Type
 - Headlines: big and **Light** (Inter Light now, Aeonik Light final), slight negative tracking, near-white `#F7FAFA` (`color/text/primary`).

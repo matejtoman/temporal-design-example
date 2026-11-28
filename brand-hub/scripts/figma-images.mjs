@@ -27,6 +27,8 @@ const QUALITY = { ui: 90, photo: 82 };
 // name: [Figma node, w2, kind]
 const IMAGES = {
   "comp-buttons": ["12:1603", 2240, "ui"],
+  "gfx-reference": ["113:5226", 2240, "photo"],
+  "gfx-reference-kv": ["113:5708", 2240, "photo"],
   "comp-code-snippets": ["113:1406", 2240, "ui"],
   "comp-code-snippets-applied": ["113:5419", 2240, "photo"],
   "comp-tags": ["12:1641", 2240, "ui"],
