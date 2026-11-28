@@ -57,7 +57,9 @@
       "layoutComponent": "Layout/Slides 1920",
       "margin": 128,
       "notes": "Use Slides/* text styles, never web styles. Min text Slides/Footer 18.",
-      "recipes": []
+      "recipes": [
+        "CS-02"
+      ]
     },
     {
       "id": "social-square",
@@ -101,7 +103,8 @@
       "recipes": [
         "SO-02",
         "SO-06",
-        "EV-04"
+        "EV-04",
+        "CS-03"
       ]
     },
     {
@@ -170,7 +173,8 @@
       "margin": 96,
       "notes": "Build at 50% (1500×1000), export 2× + bleed. Keep the lower 20% clear (stage furniture).",
       "recipes": [
-        "EV-01"
+        "EV-01",
+        "CS-01"
       ]
     },
     {

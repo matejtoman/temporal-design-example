@@ -678,16 +678,16 @@
       "outOfGamut": false
     },
     "night/ink": {
-      "hex": "#171616",
+      "hex": "#141414",
       "GRACoL2006": {
         "cmyk": [
-          87,
+          88,
           78,
           73,
           98
         ],
-        "totalInk": 336,
-        "rgbShift": 35
+        "totalInk": 337,
+        "rgbShift": 31
       },
       "FOGRA39": {
         "cmyk": [
@@ -697,7 +697,31 @@
           98
         ],
         "totalInk": 330,
-        "rgbShift": 35
+        "rgbShift": 31
+      },
+      "outOfGamut": false
+    },
+    "neutral/0": {
+      "hex": "#FFFFFF",
+      "GRACoL2006": {
+        "cmyk": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "totalInk": 0,
+        "rgbShift": 0
+      },
+      "FOGRA39": {
+        "cmyk": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "totalInk": 0,
+        "rgbShift": 0
       },
       "outOfGamut": false
     }
