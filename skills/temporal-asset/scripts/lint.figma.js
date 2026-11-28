@@ -4,7 +4,8 @@
 // without a text style; instances are skipped, they inherit the library's bindings) and the
 // Deck rules (Texture/Grain full frame UNDER the content, no grain on a content box, softer Dark grain,
 // no Texture/Noise effect style), no off-brand colours
-// (unbound solids or gradient stops) and the CTA button count allowed for the format.
+// (unbound solids or gradient stops), the CTA button count allowed for the format, and the register rule:
+// Ziggy only in a Community / DevRel variant (a variant or section name containing "Community" or "DevRel").
 const SECTION_ID = '__SECTION_ID__';
 const page = figma.root.children.find(p => p.name === '10 · Generated');
 await figma.setCurrentPageAsync(page);
@@ -57,7 +58,16 @@ for (const v of sec.children) {
     if (!n.effectStyleId) continue; const st = await figma.getStyleByIdAsync(n.effectStyleId);
     if (st && /noise/i.test(st.name)) noiseStyle.push(n.id + ' ' + n.name);
   }
+  // Registers (2026-11-28): Ziggy appears only in the Community / DevRel register. Any layer or component named
+  // Ziggy (artwork, slot or placeholder) in an Enterprise variant is an error.
+  const register = /community|devrel/i.test(v.name + ' ' + sec.name) ? 'community' : 'enterprise';
+  const ziggy = v.findAll(n => /ziggy/i.test(n.name)).map(n => n.id + ' ' + n.name);
+  const ziggyInEnterprise = register === 'enterprise' ? ziggy : [];
+  // Community-only traits: 8-bit pixel shapes and colour-stripe barcodes. Name them 'Pixel ring', 'Pixel bracket',
+  // 'Pixel chevron' or 'Stripe barcode' when you build them (Pixel blocks/* are fine in both registers).
+  const communityOnlyInEnterprise = register === 'enterprise' ? v.findAll(n => /^(Pixel (ring|bracket|chevron)|Stripe barcode)/i.test(n.name)).map(n => n.id + ' ' + n.name) : [];
   report.push({ variant: v.name, id: v.id, ...a.counts, issues: a.results, rawPaints, offBrandGradients, unstyledText, grain, noiseStyle,
+    register, ziggyInEnterprise, communityOnlyInEnterprise,
     buttons, maxButtons: maxButtons === undefined ? "unknown size: use the nearest format" : maxButtons });
 }
 return report;

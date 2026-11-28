@@ -5,11 +5,16 @@
     "id": "10:99",
     "name": "08 · Applications"
   },
-  "count": 23,
+  "registers": {
+    "enterprise": "Default look: calm, one accent, one focal point. Never Ziggy.",
+    "community": "Community / DevRel: bolder colour (palette only), bigger accents, collage, playful composition. The only register where Ziggy may appear (official artwork only)."
+  },
+  "count": 25,
   "recipes": [
     {
       "id": "BL-01",
       "title": "Blog header: Engineering",
+      "register": "enterprise",
       "board": "Applications / 04 Blog + email headers",
       "format": "1600×900 (16:9). Safe area for OG crop 1200×627 centered",
       "size": [
@@ -36,6 +41,7 @@
     {
       "id": "BL-02",
       "title": "Blog header: Product news",
+      "register": "enterprise",
       "board": "Applications / 04 Blog + email headers",
       "format": "1600×900 (16:9)",
       "size": [
@@ -62,6 +68,7 @@
     {
       "id": "BL-03",
       "title": "Blog header: Community",
+      "register": "community",
       "board": "Applications / 04 Blog + email headers",
       "format": "1600×900 (16:9)",
       "size": [
@@ -88,6 +95,7 @@
     {
       "id": "EM-01",
       "title": "Email header: newsletter",
+      "register": "enterprise",
       "board": "Applications / 04 Blog + email headers",
       "format": "1200×400 (renders at 600×200 in clients, export 2×)",
       "size": [
@@ -114,6 +122,7 @@
     {
       "id": "EM-02",
       "title": "Email header: event invite",
+      "register": "community",
       "board": "Applications / 04 Blog + email headers",
       "format": "1200×400 (600×200 @2×)",
       "size": [
@@ -140,6 +149,7 @@
     {
       "id": "EV-01",
       "title": "Stage backdrop",
+      "register": "community",
       "board": "Applications / 01 Events · Durable Futures",
       "format": "3000×2000 px (built at 1500×1000, 50%). Print: export 2× + bleed.",
       "size": [
@@ -166,6 +176,7 @@
     {
       "id": "EV-02",
       "title": "Wayfinding signage",
+      "register": "community",
       "board": "Applications / 01 Events · Durable Futures",
       "format": "24×36 in portrait (1200×1800 px)",
       "size": [
@@ -192,6 +203,7 @@
     {
       "id": "EV-03",
       "title": "Attendee badge",
+      "register": "community",
       "board": "Applications / 01 Events · Durable Futures",
       "format": "4×6 in portrait (600×900 px)",
       "size": [
@@ -218,6 +230,7 @@
     {
       "id": "EV-04",
       "title": "Speaker card",
+      "register": "community",
       "board": "Applications / 01 Events · Durable Futures",
       "format": "1080×1350 (IG/LinkedIn portrait); also crops to 1080×1080",
       "size": [
@@ -244,6 +257,7 @@
     {
       "id": "EV-05",
       "title": "Event social: countdown",
+      "register": "community",
       "board": "Applications / 01 Events · Durable Futures",
       "format": "1080×1080 (IG, LinkedIn, X)",
       "size": [
@@ -270,6 +284,7 @@
     {
       "id": "EV-06",
       "title": "Event story: call for papers",
+      "register": "community",
       "board": "Applications / 01 Events · Durable Futures",
       "format": "1080×1920 story (IG/LinkedIn). Keep top 220 px and bottom 260 px free of key text (UI overlays).",
       "size": [
@@ -296,6 +311,7 @@
     {
       "id": "EV-07",
       "title": "Event LinkedIn: agenda live",
+      "register": "community",
       "board": "Applications / 01 Events · Durable Futures",
       "format": "1200×627 LinkedIn / X link card",
       "size": [
@@ -322,6 +338,7 @@
     {
       "id": "OP-01",
       "title": "One-pager: product overview",
+      "register": "enterprise",
       "board": "Applications / 03 One-pagers",
       "format": "US Letter 816×1056 (8.5×11 in). Export PDF; A4 variant 794×1123",
       "size": [
@@ -348,6 +365,7 @@
     {
       "id": "OP-02",
       "title": "One-pager: case study",
+      "register": "enterprise",
       "board": "Applications / 03 One-pagers",
       "format": "US Letter 816×1056. Export PDF; A4 variant 794×1123",
       "size": [
@@ -372,8 +390,63 @@
       }
     },
     {
+      "id": "RG-01",
+      "title": "Register: enterprise webinar social",
+      "register": "enterprise",
+      "board": "Applications / 05 Registers · Enterprise vs Community",
+      "format": "1080×1080 social square",
+      "size": [
+        1080,
+        1080
+      ],
+      "lead": "Type-led, calm (Enterprise register, the default)",
+      "grid": "Grid/Node field on the right 60%; text column at 96 px",
+      "elements": "Atmosphere/Starfield, one Glow cool, one Mark/Orbit arc, Tag Blue (Webinar), Logo/Temporal, Pixel blocks/Stepped bars",
+      "color": "Dark: color/bg/canvas + Starfield + Texture/Grain Dark at 70% under the content. One accent: mint word",
+      "type": "Headline/H1 with one mint word, Body/L grey, Eyebrow/L facts with time zones",
+      "notes": "Register: Enterprise. No Ziggy, no collage, one accent, one glow. Social post: no button, CTA in the post copy.",
+      "recipeCardId": "111:2126",
+      "example": {
+        "id": "111:2013",
+        "name": "Register / Enterprise · Webinar social · 1080×1080",
+        "size": [
+          1080,
+          1080
+        ],
+        "link": "https://www.figma.com/design/GnCOLptVmEvva3lS6BU3rT/Temporal-Design-System?node-id=111-2013"
+      }
+    },
+    {
+      "id": "RG-02",
+      "title": "Register: community meetup social",
+      "register": "community",
+      "board": "Applications / 05 Registers · Enterprise vs Community",
+      "format": "1080×1080 social square",
+      "size": [
+        1080,
+        1080
+      ],
+      "lead": "Collage-led, playful (Community / DevRel register)",
+      "grid": "Grid/Constellation map full height; orbit tilted -8°",
+      "elements": "Starfield, Glow warm + Glow cool (bigger, stronger), Collage/Cutout Porthole Halftone on a Pink Collage/Block, Collage/Tape Lime, Collage/Ticket, Tag Pink (Community), Pixel blocks ×1.2, Community traits built from tokens: Pixel ring (lime), Stripe barcode, REPL >> label; Ziggy slot",
+      "color": "Dark: color/bg/canvas + Starfield + Texture/Grain Dark at 70% under the content. Lime box + pink block + lime tape: up to three pops, brand palette only",
+      "type": "Display/L with one lime-box word, Body/L grey, facts on the ticket",
+      "notes": "Register: Community / DevRel. Tilts of 3–8°, overlaps, bigger accents. Ziggy only as official artwork (Q20), whole, never cut out or treated. Social post: no button.",
+      "recipeCardId": "111:2150",
+      "example": {
+        "id": "111:2053",
+        "name": "Register / Community · Meetup social · 1080×1080",
+        "size": [
+          1080,
+          1080
+        ],
+        "link": "https://www.figma.com/design/GnCOLptVmEvva3lS6BU3rT/Temporal-Design-System?node-id=111-2053"
+      }
+    },
+    {
       "id": "SO-01",
       "title": "Social: grid-led",
+      "register": "enterprise",
       "board": "Applications / 02 Social posts",
       "format": "1080×1080",
       "size": [
@@ -400,6 +473,7 @@
     {
       "id": "SO-02",
       "title": "Social: collage-led",
+      "register": "enterprise",
       "board": "Applications / 02 Social posts",
       "format": "1080×1350 (IG / LinkedIn portrait)",
       "size": [
@@ -426,6 +500,7 @@
     {
       "id": "SO-03",
       "title": "Social: type-led story",
+      "register": "enterprise",
       "board": "Applications / 02 Social posts",
       "format": "1080×1920 story. Safe zone: y 220–1700",
       "size": [
@@ -452,6 +527,7 @@
     {
       "id": "SO-04",
       "title": "Social: stat-led",
+      "register": "enterprise",
       "board": "Applications / 02 Social posts",
       "format": "1200×627 LinkedIn / X card",
       "size": [
@@ -478,6 +554,7 @@
     {
       "id": "SO-05",
       "title": "Social: quote-led",
+      "register": "enterprise",
       "board": "Applications / 02 Social posts",
       "format": "1080×1080",
       "size": [
@@ -504,6 +581,7 @@
     {
       "id": "SO-06",
       "title": "Social: perspective-led webinar",
+      "register": "enterprise",
       "board": "Applications / 02 Social posts",
       "format": "1080×1350",
       "size": [
@@ -530,6 +608,7 @@
     {
       "id": "CS-01",
       "title": "Booth back wall: code",
+      "register": "enterprise",
       "board": "Applications / 06 Code snippets",
       "format": "3000×2000 (backdrop, scaled)",
       "size": [
@@ -556,6 +635,7 @@
     {
       "id": "CS-02",
       "title": "Slide: code walkthrough",
+      "register": "enterprise",
       "board": "Applications / 06 Code snippets",
       "format": "1920×1080",
       "size": [
@@ -582,6 +662,7 @@
     {
       "id": "CS-03",
       "title": "Social: code tip (Light)",
+      "register": "enterprise",
       "board": "Applications / 06 Code snippets",
       "format": "1080×1350",
       "size": [

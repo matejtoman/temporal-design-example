@@ -67,13 +67,17 @@ write('components.json', {
 });
 
 // ---------- recipes.json ----------
+// Register per recipe (docs/dos-and-donts.md › Two registers). Page 08 shows it as the tag above each
+// Card/Recipe; a recipe card may also carry it in its Notes ("Register: Community / DevRel").
+const COMMUNITY_RECIPES = new Set(['EV-01', 'EV-02', 'EV-03', 'EV-04', 'EV-05', 'EV-06', 'EV-07', 'BL-03', 'EM-02', 'RG-02']);
+const registerOf = (id, notes = '') => /register:\s*community/i.test(notes) || COMMUNITY_RECIPES.has(id) ? 'community' : 'enterprise';
 const rawRecipes = deepDecode(read('recipes.json')).recipes;
 const recipes = rawRecipes.map(r => {
   const id = (r.recipe.ID || '').replace(/^RECIPE\s*·\s*/, '');
   const fmt = r.recipe.Format || '';
   const m = fmt.match(/(\d{3,4})\s*×\s*(\d{3,4})/);
   return {
-    id, title: r.recipe.Title, board: r.board,
+    id, title: r.recipe.Title, register: registerOf(id, r.recipe.Notes), board: r.board,
     format: fmt, size: m ? [Number(m[1]), Number(m[2])] : null,
     lead: r.recipe.Lead, grid: r.recipe.Grid, elements: r.recipe.Elements,
     color: r.recipe.Color, type: r.recipe.Type, notes: r.recipe.Notes,
@@ -83,6 +87,10 @@ const recipes = rawRecipes.map(r => {
 }).sort((a, b) => a.id.localeCompare(b.id));
 write('recipes.json', {
   $generated: generated, fileKey: FILE_KEY, page: { id: '10:99', name: '08 · Applications' },
+  registers: {
+    enterprise: 'Default look: calm, one accent, one focal point. Never Ziggy.',
+    community: 'Community / DevRel: bolder colour (palette only), bigger accents, collage, playful composition. The only register where Ziggy may appear (official artwork only).'
+  },
   count: recipes.length, recipes
 });
 
@@ -91,7 +99,7 @@ const FORMATS = [
   { id: 'web-desktop', group: 'Web', name: 'Web page / hero (desktop)', size: [1440, 810], aliases: ['web hero', 'landing hero', 'website'], layoutComponent: 'Layout/Web 1440', margin: 96, recipes: [] },
   { id: 'web-mobile', group: 'Web', name: 'Web (mobile)', size: [390, 844], aliases: ['mobile'], margin: 24, recipes: [] },
   { id: 'slide', group: 'Slides', name: 'Slide 16:9', size: [1920, 1080], aliases: ['slide', 'deck', 'presentation', 'keynote'], layoutComponent: 'Layout/Slides 1920', margin: 128, notes: 'Use Slides/* text styles, never web styles. Min text Slides/Footer 18.', recipes: ['CS-02'] },
-  { id: 'social-square', group: 'Social', name: 'Social square', size: [1080, 1080], aliases: ['instagram post', 'square', 'x post', 'social post'], layoutComponent: 'Layout/Social 1080', margin: 96, recipes: ['SO-01', 'SO-05', 'EV-05'] },
+  { id: 'social-square', group: 'Social', name: 'Social square', size: [1080, 1080], aliases: ['instagram post', 'square', 'x post', 'social post'], layoutComponent: 'Layout/Social 1080', margin: 96, recipes: ['SO-01', 'SO-05', 'EV-05', 'RG-01', 'RG-02'] },
   { id: 'social-portrait', group: 'Social', name: 'Social portrait 4:5', size: [1080, 1350], aliases: ['instagram portrait', 'linkedin portrait', 'event social', '4:5'], margin: 96, recipes: ['SO-02', 'SO-06', 'EV-04', 'CS-03'] },
   { id: 'social-story', group: 'Social', name: 'Story 9:16', size: [1080, 1920], aliases: ['story', 'reel cover', 'tiktok'], layoutComponent: 'Layout/Social story 1080x1920', margin: 96, safeZone: { top: 220, bottom: 260 }, notes: 'Keep key text out of the top 220 px and bottom 260 px (platform UI).', recipes: ['SO-03', 'EV-06'] },
   { id: 'linkedin', group: 'Social', name: 'LinkedIn / X link card', size: [1200, 627], aliases: ['linkedin banner', 'linkedin post', 'og image', 'twitter card', 'link card'], layoutComponent: 'Layout/LinkedIn 1200x627', margin: 64, recipes: ['SO-04', 'EV-07'] },
