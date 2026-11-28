@@ -107,6 +107,21 @@
   --color-block-slate: var(--prim-muted-slate);
   --color-block-violet: var(--prim-muted-violet);
   --color-block-rose: var(--prim-muted-rose);
+  --color-code-bg: var(--prim-night-900);
+  --color-code-border: var(--prim-night-700);
+  --color-code-chrome-dot: var(--prim-night-600);
+  --color-code-label: var(--prim-night-300);
+  --color-code-line-number: var(--prim-night-300);
+  --color-code-highlight-bg: var(--prim-night-800);
+  --color-code-highlight-marker: var(--prim-brand-signal-mint);
+  --color-code-text: var(--prim-brand-moonlight-white);
+  --color-code-comment: var(--prim-night-300);
+  --color-code-keyword: var(--prim-brand-supernova-pink);
+  --color-code-function: var(--prim-node-teal);
+  --color-code-string: var(--prim-brand-signal-mint);
+  --color-code-number: var(--prim-brand-mars-orange);
+  --color-code-type: var(--prim-brand-solar-yellow);
+  --color-code-decorator: var(--prim-brand-stardust-lilac);
   color-scheme: dark;
 }
 
@@ -147,6 +162,21 @@
   --color-block-slate: var(--prim-muted-slate);
   --color-block-violet: var(--prim-muted-violet);
   --color-block-rose: var(--prim-muted-rose);
+  --color-code-bg: var(--prim-neutral-0);
+  --color-code-border: var(--prim-neutral-200);
+  --color-code-chrome-dot: var(--prim-neutral-200);
+  --color-code-label: var(--prim-night-600);
+  --color-code-line-number: var(--prim-night-600);
+  --color-code-highlight-bg: var(--prim-neutral-100);
+  --color-code-highlight-marker: var(--prim-brand-neptune-blue);
+  --color-code-text: var(--prim-night-900);
+  --color-code-comment: var(--prim-night-600);
+  --color-code-keyword: var(--prim-brand-nebula-violet);
+  --color-code-function: var(--prim-brand-neptune-blue);
+  --color-code-string: var(--prim-muted-rose);
+  --color-code-number: var(--prim-muted-violet);
+  --color-code-type: var(--prim-muted-slate);
+  --color-code-decorator: var(--prim-muted-violet);
   color-scheme: light;
 }
 
@@ -179,3 +209,6 @@
 .ts-slides-body { font-family: var(--font-sans, 'Inter'), system-ui, sans-serif; font-weight: 400; font-size: 30px; line-height: 1.4; }
 .ts-slides-label { font-family: 'Space Mono', ui-monospace, monospace; font-weight: 400; font-size: 22px; line-height: 1.3; letter-spacing: 0.08em; text-transform: uppercase; }
 .ts-slides-footer { font-family: 'Space Mono', ui-monospace, monospace; font-weight: 400; font-size: 18px; line-height: 1.3; letter-spacing: 0.06em; text-transform: uppercase; }
+.ts-mono-code-slide { font-family: 'Space Mono', ui-monospace, monospace; font-weight: 400; font-size: 32px; line-height: 1.5; }
+.ts-mono-code-social { font-family: 'Space Mono', ui-monospace, monospace; font-weight: 400; font-size: 28px; line-height: 1.5; }
+.ts-mono-code-booth { font-family: 'Space Mono', ui-monospace, monospace; font-weight: 400; font-size: 56px; line-height: 1.5; }

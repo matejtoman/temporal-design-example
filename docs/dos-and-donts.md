@@ -22,7 +22,7 @@ These apply to every asset, every format and every partner, with no exceptions f
 - Don't swap in another typeface, even one that "looks close".
 - Don't stretch, condense, outline or fake bold or italic.
 - Don't add drop shadows, 3D or glow effects to type.
-- Don't set copy outside the text styles. Use the 28 styles, including the `Slides/*` set.
+- Don't set copy outside the text styles. Use the 31 styles, including the `Slides/*` set and the `Mono/Code *` sizes.
 
 **Ziggy (mascot)**
 - Use only official Ziggy artwork supplied by the Temporal brand team.
@@ -174,6 +174,20 @@ Clear space is half the mark height on every side. The minimum size is 96 px for
 | Meet 4.5:1 for text under 24 px (under 18.66 px if bold) and 3:1 for large text and meaningful marks. | Ship an asset without running the contrast audit (`figma-plugins/contrast-check`). |
 | Put `color/overlay/scrim` behind text that sits on busy imagery. | Rely on colour alone to carry meaning. Add a label or an icon. |
 | Keep text at least 12 px on web and social, `Slides/Footer` 18 on slides, and 6 pt in print. | Use tiny mono labels below the minimum. |
+
+## Code snippets
+Code is a big part of Temporal's identity: slides, social posts, booths and blog headers. Use the `Code snippet` component (page `06 · Components`, `Components / 09 Code snippets`); examples are on page 08 (`Applications / 06 Code snippets`).
+
+| Do | Don't |
+|---|---|
+| Show **real, compilable code**: an excerpt from a file that compiles against the current Temporal SDK (Go, Java, TypeScript, Python, .NET). Keep the SDK's real names (`workflow.ExecuteActivity`, `proxyActivities`, `@workflow.defn`). | Use pseudo-code, invented APIs, lorem ipsum or code that wouldn't compile. |
+| Keep it short. Max lines × characters per line: **Web 24 × 80**, **Slide 16 × 72**, **Social 12 × 46**, **Booth / large print 8 × 40**. Cut to the lines that make the point. | Shrink the type to fit more code, or let lines run off the window. |
+| Highlight **one to three lines** (Highlights › Line NN › State=On) and say in the headline what they show. | Highlight half the snippet, or use the highlight as decoration. |
+| Name the language in the tab (Language property). | Add language or framework logos to the window. Third-party logos follow the white-or-ink rule. |
+| Colour code only through the `color/code/*` tokens (the helper `skills/temporal-asset/scripts/code-snippet.figma.js` does it). They are mapped to brand colours and pass AA in Dark and Light. | Pick syntax colours by hand or paste a screenshot of an editor theme (VS Code, GitHub). |
+| Use obvious placeholders such as `YOUR_NAMESPACE` when the code needs a value. | Show **secrets or real values**: API keys, tokens, passwords, certificates, real hostnames, namespaces, account IDs or customer names. |
+| Keep the window sharp (`radius/none`) with its 1 px `color/code/border`, and use one code window per asset, framed as product proof in the space scene. | Round the corners, add a drop shadow or glow, put grain on the window, or stack several windows. |
+| Use Theme=Light on light assets and Theme=Dark on dark ones. | Put a Dark window on a Light asset as a "contrast" effect. |
 
 ## Slides (Google Slides)
 | Do | Don't |

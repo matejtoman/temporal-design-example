@@ -36,6 +36,7 @@ Headline highlight: `k.headline(v, style, ['Temporal 101', 'in [Go]'])` → lime
 | Card | `12:2347` | Type: Feature, Blog, Event, Resource | `Title#12:73`, `Description#12:78` (fixed 400 wide) |
 | Stat block | `12:2365` | Style: Line, Filled | `Number#12:83` (≤6 chars), `Label#12:86`. Line = grid/line rule + teal node; Filled = #1E1E1E panel. **Nested Eyebrow says "Reliability"**: `k.nested(inst, 'Eyebrow', { Label: '…' })` |
 | Quote | `12:2382` | Layout: Large, Card | `Quote#12:89`, `Name#12:92`, `Role#12:95` (defaults are placeholders) |
+| Code snippet | `113:1406` | Size: Web, Slide, Social, Booth · Theme: Dark, Light | `Language#113:0` (Go, Java, TypeScript, Python, .NET), bool `Line numbers#113:9`, `Window chrome#113:18`. Fill it with `fillCodeSnippet(inst, { code, lang, highlight: [n…] })` from `scripts/code-snippet.figma.js` (writes the code, colours it with `color/code/*`, sets highlight rows, warns over the size limit or on secrets). Limits: Web 24×80, Slide 16×72, Social 12×46, Booth 8×40. Theme follows the asset (Light on light). Real SDK code only. Highlight rows are `Code/Line highlight` `113:1061` (State Off/On) |
 | Logo wall | `12:2924` | Layout: Row, Grid | Fictional placeholder logos: never in a real asset without approval |
 | Icon/Arrow right · up right · Plus · Play · Download | `12:1592` `12:1594` `12:1596` `12:1598` `12:1600` | — | — |
 
@@ -100,7 +101,5 @@ variants Theme Dark/Light × Graphic On/Off × Viewport Desktop/Mobile (+ CTA Pa
 Use them for web-page requests (1440 wide), not for social.
 
 ## Not in the libraries yet (build with tokens, note it in the report)
-- Code window: `k.stack` frame on `color/bg/surface`, `color/grid/line` stroke (hairline), no radius, title bar with
-  3 `Mark/Node` dots (Orange, Yellow, Teal), snippet in `Mono/Code` (page 08's local `Element/Code window` 12:2514 is the model).
 - Speaker card / headshot frame (page 08 uses a plain image rectangle with a 1px `grid/line` border; `Card/Speaker` was deleted), agenda row, countdown day grid, QR placeholder.
 - Layout grids (`Layout/*`) live on page 04 (`12:2054`…`12:2108`) and are not instanced in assets.

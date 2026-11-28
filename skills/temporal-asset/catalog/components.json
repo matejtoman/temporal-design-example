@@ -21,7 +21,7 @@
     {
       "id": "10:97",
       "name": "06 · Components",
-      "count": 20
+      "count": 22
     },
     {
       "id": "10:98",
@@ -29,7 +29,7 @@
       "count": 8
     }
   ],
-  "count": 124,
+  "count": 126,
   "components": [
     {
       "name": "Grid/Golden spiral",
@@ -2068,6 +2068,70 @@
         ]
       },
       "defaultVariant": "Type=Full, Color=On dark"
+    },
+    {
+      "name": "Code snippet",
+      "type": "set",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "113:1406",
+      "key": "f126f26487589f645e9f93aae4626a7fa1d4426d",
+      "size": [
+        3840,
+        2170
+      ],
+      "frame": "Components / 09 Code snippets",
+      "description": "Code snippet window for Temporal assets (identity, slides, social, booths). Variants: Size = Web (Mono/Code 14, max 24 lines × 80 chars, 800 wide), Slide (Mono/Code Slide 32, 16 × 72, 1664 wide), Social (Mono/Code Social 28, 12 × 46, 952 wide), Booth (Mono/Code Booth 56, 8 × 40, 1800 wide); Theme = Dark | Light (explicit Color mode). Properties: Language (text: Go, Java, TypeScript, Python, .NET), Line numbers, Window chrome. Edit the Code text, then colour it with color/code/* tokens: scripts/code-snippet.figma.js fillCodeSnippet() does both. Highlight a line by setting Highlights › Line NN to State=On (max 3). Sharp corners (radius/none). Real, compilable code only; no secrets or real keys.",
+      "variants": {
+        "Size": [
+          "Web",
+          "Slide",
+          "Social",
+          "Booth"
+        ],
+        "Theme": [
+          "Dark",
+          "Light"
+        ]
+      },
+      "defaultVariant": "Size=Web, Theme=Dark",
+      "text": {
+        "Language": {
+          "key": "Language#113:0",
+          "default": "TypeScript"
+        }
+      },
+      "bool": {
+        "Line numbers": {
+          "key": "Line numbers#113:9",
+          "default": true
+        },
+        "Window chrome": {
+          "key": "Window chrome#113:18",
+          "default": true
+        }
+      }
+    },
+    {
+      "name": "Code/Line highlight",
+      "type": "set",
+      "page": "06 · Components",
+      "pageId": "10:97",
+      "id": "113:1061",
+      "key": "d4247aef8e20e46158afd2d200e057cf52842b08",
+      "size": [
+        674,
+        92
+      ],
+      "frame": "Components / 09 Code snippets",
+      "description": "One highlight row of a Code snippet. State=On paints color/code/highlight-bg plus a color/code/highlight-marker bar on the left. Used inside Code snippet › Highlights (Line 01, Line 02…): select the row with the same number as the code line and set State=On. Highlight at most 3 lines per snippet. Not used on its own.",
+      "variants": {
+        "State": [
+          "Off",
+          "On"
+        ]
+      },
+      "defaultVariant": "State=Off"
     },
     {
       "name": "Block/Hero",
