@@ -1,198 +1,198 @@
 # Cosmic Pop in Markdown: the identity in plain text
 
-**Status: draft (2026-11-28).** Every temporal.io page will also be served as Markdown: at a `.md` URL, to LLMs and agents, and in feeds and readers. This file sets how the identity carries over when there is no colour, no image, no font and no layout. The team still has to confirm it (see "Not decided yet" at the end).
+**Status: draft (2026-11-28).** Every temporal.io page is also served as Markdown, for LLMs, agents and people who prefer text. This file sets how the identity carries over when the page is text, and how the site shows that text to humans. The team still has to confirm it (see "Not decided yet" at the end).
 
-Figma: page `04 · Foundations`, frame `Foundations / 09 Markdown` (`111:1899`, a web page next to its Markdown). Brand Hub: `/markdown/`.
+- Reference: the Markdown mock on Figma page `00 · References` (frame `102:5538`, a Customer Stories page). This file is built on it.
+- Figma doc frame: page `04 · Foundations`, `Foundations / 09 Markdown` (`111:1899`).
+- Brand Hub: `/markdown/`.
 
-## The idea
-On the web, Cosmic Pop is atmosphere: starfield, grain, glows, grid, orbit, pixel blocks. In Markdown all of that is gone. What is left is the part that was always the brand underneath: **structure, words and code**. So the Markdown version has to be:
+## Two renderings of one page: HUMAN and MACHINE
+Every URL has two renderings, and the visitor can switch between them:
 
-- **Complete.** Everything a reader needs is in the text. Nothing important lives only in an image, a colour or a hover state.
-- **Calm.** One H1, a short lead, clean sections. The plain-text equal of "leave a third of the canvas empty".
-- **Exact.** Correct names, real code that runs, links with real destinations. An agent will act on what it reads.
-- **Plain.** No decoration made of characters: no ASCII art, no emoji, no ★ or → bullets, no fake boxes.
-
-A Markdown page is not a lesser copy of the web page. For an agent it is the main version, so write it to be read on its own.
-
-## 1. Headings
-| Rule | Example |
-|---|---|
-| Exactly **one H1** per page, the same text as the page title (not the SEO title with " \| Temporal"). | `# Durable execution, explained` |
-| H2 for sections, H3 for sub-sections. **Never skip a level** and don't go below H4. | `## How it works` → `### Retries` |
-| **Sentence case** for every heading, like the web headlines. Only names keep their capitals. | `## Run your first Workflow` not `## Run Your First Workflow` |
-| No ALL CAPS, no exclamation marks, no emoji, no trailing colon or full stop. | |
-| The web eyebrow (small mono label, for example `WEBINAR`, `CASE STUDY`) is **not** a heading and not visible text. It goes into frontmatter as `type`. | `type: webinar` |
-| The one highlighted word (mint text or lime box) has **no** Markdown equivalent. Don't bold or italicise it. The headline just reads as a sentence. | `# Build apps that never lose state` |
-| Headings say what the section is about. No teaser headings like "But wait…". | |
-
-Use ATX headings (`#`), never the underline style (`===`, `---`).
-
-## 2. The brand name and the logo as text
-- The wordmark in text is the word **Temporal**: capital T, one word, never `TEMPORAL`, never `Temporal.io` as the name, and `temporal` in lower case only in code, package names and URLs.
-- **Don't draw the logo** in characters (no ASCII mark, no Unicode symbols standing in for it) and don't put the logo image at the top of the Markdown. The name in the H1, the frontmatter and the signature is enough.
-- **Products and terms** keep their capitals: Temporal Cloud, Workflow, Activity, Worker, Task Queue, Namespace when they mean the Temporal concept. Lower case when they mean the general word. (draft: follow the docs style guide once the voice rules exist.)
-- **Text signature** (draft): every page ends with a horizontal rule and one line that names the source and the canonical URL. It replaces the logo and the footer.
-
-```md
----
-
-Temporal · <https://temporal.io/blog/durable-execution-explained>
-```
-
-  The middle dot ` · ` is the only separator. No tagline, no "Powered by", no copyright block, no social icons.
-- **Co-branding** in text: `Temporal × Partner` with the multiplication sign `×` (U+00D7), Temporal first, as in the visual rule.
-
-## 3. CTAs and links
-On the web a CTA is a lime button. In Markdown it is a **sentence with a link**.
-
-| Rule | Do | Don't |
+| | HUMAN | MACHINE |
 |---|---|---|
-| The link text says what happens next, like the button label. | `[Start free on Temporal Cloud](https://temporal.io/get-cloud)` | `[Click here](…)`, `[Learn more](…)` |
-| **One primary CTA** per page, as its own short paragraph at the end of the body, before the signature. A secondary text link may sit next to it. | `[Start free](…) or [read the docs](…).` | A row of five links, buttons drawn with brackets `[ Start free ]` |
-| No bold, caps or arrows to make a link look like a button. | `[Register for the webinar](…)` | `**[REGISTER NOW →](…)**` |
-| Use **absolute URLs** (`https://temporal.io/...`) so the link works wherever the text is pasted or fetched. | | `/docs/...` |
-| Link to the `.md` version only when the target is a Markdown endpoint the reader asked for; otherwise link to the canonical web URL. | | |
-| Inline links in body text. Use reference-style links only for long lists of sources at the end. | | Bare pasted URLs in sentences |
-| Spell out the destination when the link text alone could mislead (downloads, external sites). | `[Download the one-pager (PDF, 1 MB)](…)` | |
+| What it is | The normal web page: starfield, grain, glows, grid, Light headlines, lime buttons. | The page's Markdown source, shown as text in a mono, dark, quiet layout, with an ASCII-art illustration beside it. |
+| Who it's for | People browsing. | Agents, LLMs, developers who want the text, anyone who copies the page into a tool. |
+| How to get it | Open the URL. | The HUMAN / MACHINE toggle on the page, `Accept: text/markdown`, or `.md` appended to the URL. |
 
-Event pages always write the date and time with a time zone in text: `10:00 PT / 18:00 GMT, 4 March 2027`.
+The raw `.md` that an agent receives is exactly the text in the MACHINE view's left column. The MACHINE view adds only chrome around it (the header, the ASCII illustration, the toggle), and that chrome is never part of the `.md` file.
 
-## 4. Code blocks
-Code is the part of the brand that survives best in plain text. Treat it as the hero.
+## The MACHINE view: identity elements
+In the MACHINE view the Cosmic Pop atmosphere is rebuilt out of text. These five elements make it recognisably Temporal.
 
-- Always **fenced** with three backticks and a **language tag**. Never indented code blocks, never a block without a tag.
-- Language tags, lower case: `go`, `java`, `typescript`, `python`, `csharp`, `php`, `ruby`, `bash` (shell commands), `console` (commands with output), `json`, `yaml`, `toml`, `text` (plain output, logs). Use `typescript`, not `ts`; `bash`, not `sh` or `shell`.
-- Shell commands have **no `$` prompt**, so they can be copied as they are. When output matters, use a `console` block with `$` on the command line, or put output in a separate `text` block.
-- Code that is shown has to **run** as shown, or say clearly what is left out (`// ...`). No fake API calls in marketing pages.
-- Multi-language samples: one block per language, each under an H3 or a bold label line (`**Go**`), in the order Go, Java, TypeScript, Python, .NET, PHP, Ruby. (draft: matches the docs SDK order)
-- Inline code for identifiers, commands, file names and values: `` `temporal server start-dev` ``.
-- The web code window (dark panel, traffic-light dots, file tab) is decoration. Drop it. If the file name matters, put it on the line above as inline code: `` `workflows.ts` ``.
+### 1. Mono everything
+- The whole view is set in the brand mono, **Space Mono** (the reference mock uses JetBrains Mono as a stand-in). One size for the Markdown body (about 13–14 px on web), no headline sizes. A heading is a `#` line, not big type.
+- Text is shown **as source**, not rendered: `#`, `**`, `[`, `](…)`, `|` and `-` stay visible.
 
-## 5. Tables
-- Use GitHub-flavoured Markdown tables with a header row. Keep them to **six columns at most** and short cells; a table that needs wrapping prose is a list.
-- Left-align text, right-align numbers (`---:`). Units in the header (`Latency (ms)`), not in every cell.
-- No empty cells: write `None` or `n/a`.
-- A web comparison table with ticks and crosses becomes words: `Yes` / `No` / `Partly`, never ✓ ✗ or coloured dots. Colour never carries the meaning (the same rule as on the web, see accessibility).
-- Every table gets one sentence above it that says what it shows.
-- Pricing and plan tables: copy the numbers from the live page only. Never round or restate them.
+### 2. Colour as syntax, not decoration
+Background is `color/bg/canvas` (`#141414`), with **no grain, no glow and no starfield**. The only colour is syntax colouring:
 
-## 6. Callouts and admonitions
-On the web these are panels with an icon and a tinted fill. In Markdown use the GitHub alert syntax, which most renderers and LLMs understand, and which falls back to a plain blockquote:
+| Role | Token | Example |
+|---|---|---|
+| Text (headings, paragraphs, table cells) | `color/text/primary` | `Customer Stories` |
+| Markup and URLs (`#`, `-`, `[ ]`, `(https://…)`, `\|`, `<!-- -->`) | `color/text/secondary` | `](https://temporal.io/product)` |
+| Link text | `color/accent/signal` (mint on dark) | `Overview` |
+| Dividers (the line between the columns) | `color/border/default` | |
 
-```md
-> [!NOTE]
-> Workflows must be deterministic. Put network calls in Activities.
-```
+The reference mock colours link text blue. Blue `#444CE7` fails contrast as small text on dark (2.3–2.9:1), so link text uses `color/accent/signal` instead. No other accents in the text column.
 
-- Allowed types: `NOTE` (extra context), `TIP` (a better way), `IMPORTANT` (needed to succeed), `WARNING` (can break something), `CAUTION` (data loss or security). Choose the mildest one that fits.
-- At most **one callout per section**, two or three per page. A callout is the plain-text "one focal point".
-- No emoji or symbols as icons (no ⚠️, 💡, ℹ️). The type label is the icon.
-- Quotes from customers and speakers are plain blockquotes with the attribution on its own line, not a callout:
+### 3. The header
+- Top left: the word **Temporal** in the mono, `color/text/primary`. This is the logo in the MACHINE view. Don't put the logo image or an ASCII drawing of the mark here.
+- Top right: a **copy** icon button that copies the full Markdown to the clipboard. Nothing else in the header.
 
-```md
-> Quote text, approved and unchanged.
->
-> Name, Role, Company
-```
+### 4. The ASCII illustration
+The right column holds one large ASCII-art illustration: the plain-text version of the hero object and the starfield.
+- **Subject:** one object from the space world, the same one as the HUMAN hero where possible (planet, moon, asteroid, comet). Never a logo, a mascot, a portrait, text or a diagram.
+- **Ramp:** built from a small character set, darkest to brightest: space, `.`, `:`, `-`, `=`, `!`, `|`, `#`. No letters, no digits, no emoji, no box-drawing or block characters.
+- **Starfield and nodes:** sparse `.` and `+` characters around the object. A few `+` marks take the node colours (`color/node/yellow`, `teal`, `pink`, `orange`); everything else is grey (`color/text/secondary` at reduced opacity). This is the plain-text equal of the grid nodes and crosshairs: small, scattered, never more than about ten coloured characters.
+- **Placement:** top right, large, partly off the right edge, like the corner glows. It never sits behind the Markdown text.
+- **Source:** convert an approved library image (`Atmosphere/*`, page 05) with an image-to-ASCII step and export it as an image or a pre-rendered text layer. Don't hand-draw a new object. (draft: the conversion tool and settings are not chosen yet.) The planet in the reference mock is the first approved example.
+- **Accessibility:** decorative. On the web it gets `aria-hidden="true"` (or empty alt) and is skipped by screen readers.
+- **Not in the `.md` file.** Agents get the text column only. ASCII art in a file an agent reads is noise and costs tokens.
+- **Motion (optional):** a slow drift of the `+` stars, 8 s+ per loop, off for `prefers-reduced-motion`.
 
-## 7. Images, alt text and captions
-- Keep only images that carry **content**: diagrams, product screenshots, charts, speaker photos, the event key visual. Drop the rest (see section 10).
-- Write the image as `![alt text](https://temporal.io/... "optional title")` with an absolute URL.
-- **Alt text says what the image means**, under about 125 characters, following the accessibility rules on page 04 (`16:15959`): people (who, doing what), key art (the idea), charts (the number and the takeaway), logos (the name only).
-- **Diagrams and charts also get the content in text.** Directly under the image, give the steps as a numbered list or the data as a table. An agent can't read the picture.
-- **Captions** go in an italic line right under the image, one sentence, ending with the source or credit if there is one: `*Figure 2. A Workflow retries a failed Activity. Source: Temporal docs.*`
-- Text baked into an image (a headline in the key visual, a stat card) is repeated in the body text, word for word.
-- Decorative images get no Markdown at all. Don't write `![](…)` with empty alt; leave the image out.
+### 5. The HUMAN / MACHINE toggle
+- Fixed at the **bottom left** of every page, in both renderings, on a `color/bg/surface` bar.
+- Two segments, `HUMAN` and `MACHINE`, in small uppercase Space Mono (Eyebrow/S), each with a small round status dot before the label. The active segment has a hairline border (`color/border/strong`) and `color/text/primary`; the inactive one has no border and `color/text/secondary`.
+- Sharp corners (`radius/none`) like every control. The dot is round (status dots are the allowed exception).
+- After the toggle, a keyboard hint in the same style: `/ | ⌘K`.
+- Switching keeps the URL and the scroll position. The choice is remembered for the next page.
+- It's a real control: keyboard reachable, visible focus ring, `aria-pressed` on the active segment.
 
-## 8. Frontmatter
-Every Markdown page starts with YAML frontmatter. Agents use it for routing and citations, so keep the fields exact.
+## The Markdown itself
+These rules apply to the text an agent receives, and so to the MACHINE view's left column.
 
+### Page structure (top to bottom)
+1. **Nav** as a nested Markdown list of links, wrapped in `<!-- nav -->` and `<!-- /nav -->` comments so agents can skip it. Groups without a page of their own (Platform, Use Cases, Resources) are plain list items; everything with a URL is a link. The utility links go on the last line, separated by ` · `: `[Talk to Sales](…) · [GitHub](…) · [Log In](…) · [Try Free](…)`.
+2. **Frontmatter** (see below).
+3. **One H1**, then the lead paragraph, then an optional announcement as a blockquote.
+4. **Sections** as H2, items as H3.
+5. **Filters** (on index pages) as a list of task-list checkboxes.
+6. **For agents**: one fixed sentence, on every page (see below).
+7. **Footer**: one line of links separated by ` | `, then the copyright line.
+
+### Frontmatter
 ```yaml
 ---
-title: "Durable execution, explained"        # same as the H1, no " | Temporal"
-description: "What durable execution is, why it matters and how Temporal runs it."  # one sentence, 50–160 characters, no CTA
-canonical: "https://temporal.io/blog/durable-execution-explained"   # absolute web URL, never the .md URL
-type: blog                                   # blog | product | docs | webinar | event | case-study | page
-products: [temporal-cloud, temporal-oss]     # product tags, from the list below
-topics: [durable-execution, workflows]       # optional, lower-case-kebab
-sdks: [typescript]                           # optional, only when the page has code
-published: 2026-11-28                        # ISO 8601 date
-updated: 2026-11-28                          # ISO 8601 date, when the content changed
-authors: ["First Last"]                      # blog and docs only
-lang: en
+title: Customer Stories | Temporal
+description: How engineering teams run durable execution on Temporal.
+url: https://temporal.io/customers
 ---
 ```
+- **Required:** `title` (the web page title, with ` | Temporal`), `description` (one sentence, 50–160 characters, no CTA) and `url` (the canonical **web** URL, never the `.md` URL).
+- **Optional** (draft): `type` (`blog`, `product`, `docs`, `webinar`, `event`, `case-study`, `index`, `page`), `products` (`temporal-cloud`, `temporal-oss`, `temporal-sdk`), `updated` (ISO date). Event pages add `event_start` and `event_end` with a time-zone offset.
+- No share images, campaign ids or UTM fields.
 
-- **Required:** `title`, `description`, `canonical`, `type`, `products`, `updated`. The rest is optional.
-- **Product tags (draft list):** `temporal-cloud`, `temporal-oss` (the open-source server and CLI), `temporal-sdk` (SDK-level content, use with `sdks`), `none` (company pages). The team still has to confirm the list and the slugs.
-- `sdks` values match the code fence tags: `go`, `java`, `typescript`, `python`, `csharp`, `php`, `ruby`.
-- No marketing fields in frontmatter (no `og:image`, no campaign ids, no UTM). The `.md` version has no share image.
-- Event pages add `event_start` and `event_end` as ISO 8601 date-times **with offset** (`2027-03-04T10:00:00-08:00`) and `location` (`online` or a city).
+### Headings
+- One H1 per page: the page name without ` | Temporal` (`# Customer Stories`).
+- H2 for sections, H3 for items, no skipped levels, nothing below H4. ATX style (`#`) only.
+- Title case for page names and product names, as in the site navigation; sentence case for everything else. No ALL CAPS, no exclamation marks, no emoji.
+- The web eyebrow and the highlighted word don't exist here. The headline reads as plain text.
 
-## 9. Tone without visuals
-Without the starfield and the big Light headline, the words carry the whole brand. Until the voice rules exist (rule 34, Missing), these apply:
+### The name
+- **Temporal**: capital T, one word. `temporal` only in URLs, code and package names. Never `TEMPORAL` or `Temporal.io` as a name.
+- Products and concepts keep their capitals: Temporal Cloud, Workflow, Activity, Worker. (draft until the voice rules exist)
+- The copyright line is the text signature: `© Temporal Technologies Inc. All rights reserved.`
+- Co-branding in text: `Temporal × Partner`, Temporal first.
 
-- **Say the thing first.** The first paragraph after the H1 is the lead: one or two sentences that answer what this page is and who it's for. An agent may read only that.
-- **Concrete over clever.** "Temporal retries failed Activities until they succeed" beats "Never worry about failure again".
-- **No hype words and no superlatives** without a source: no "revolutionary", "magic", "blazing fast", "best-in-class".
-- **Write for someone who will act.** Steps are numbered lists, prerequisites come first, every command can be copied.
-- **No visual references.** Don't write "see the diagram on the right", "click the green button", "scroll down" or "as shown above". Name the thing.
-- **Short paragraphs:** three or four sentences at most. Body lines stay readable without a column width, so don't hard-wrap prose; one paragraph is one line.
-- **Numbers, names and claims** follow the same rule as everywhere: approved copy and real data only. Write numbers as digits with units (`99.99%`, `10 ms`).
-- **No exclamation marks**, no ALL CAPS, no hashtags or @handles in the body.
+### CTAs and links
+On the web a CTA is a lime button. In Markdown it is a link whose text says what happens next.
+- Primary and secondary CTAs sit on one line, separated by ` · ` (two spaces either side, as in the reference): `[Start building for free](…)  ·  [Talk to Sales](…)`.
+- A "go to the item" link may end with ` →`: `[Read the story →](…)`, `[View case study →](…)`. That's the only arrow, and only at the end of link text.
+- Never `[Click here]`, `[Learn more]`, bold or capitalised links, or buttons drawn with brackets.
+- Use absolute `https://` URLs in published files. `#` is only for mocks.
 
-## 10. What to drop
-These exist only for the eye. Leave them out of the Markdown completely, with no placeholder:
+### Tags
+Product, language and category tags are inline code, one per tag, before the links: `` `AI` `TypeScript` ``. They replace the lime and blue tag chips.
 
-| Drop | Why |
+### Tables
+- GitHub-flavoured tables with the columns **padded with spaces so the pipes line up**. The table has to read as a table in plain text too, without rendering.
+- A header row, a separator row of `-`, at most six columns. Numbers and units as on the web page.
+- An index page (stories, posts, events) ends its list with an index table: one row per item, short columns.
+- No ✓ ✗ or coloured dots: write `Yes`, `No`, `Partly`.
+
+### Filters
+Filters on index pages become task-list checkboxes with counts, one line per filter group:
+```md
+- Use Case: [ ] AI (26), [x] Financial Services (24), [x] High Tech (2)
+- Deployment: [ ] Self-hosted (46), [x] Cloud (92)
+```
+`[x]` means the filter is applied to the list on this page. Add a "Filtered by:" line above the list so the state is clear in prose too.
+
+### Code blocks
+- Fenced, with a lower-case language tag: `go`, `java`, `typescript`, `python`, `csharp`, `php`, `ruby`, `bash`, `console`, `json`, `yaml`, `text`.
+- Shell commands without a `$` prompt, so they can be copied.
+- Code that is shown runs as shown, or marks what is left out (`// ...`).
+- The web code window's chrome (dots, file tab) is dropped. Put the file name above the block as inline code.
+
+### Callouts and quotes
+- Announcements are a one-line blockquote with a link: `> We're heading to Vegas for AWS re:Invent. Booth #1382. [Book a meeting](…)`.
+- Docs-style notes use GitHub alerts: `> [!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]`, `[!CAUTION]`. At most one per section.
+- Customer quotes are blockquotes with the attribution on its own line.
+
+### Images, alt text and captions
+- Keep only images with content (diagrams, product screenshots, charts, speaker photos) as `![alt](https://…)`.
+- Alt text says what the image means, under about 125 characters (accessibility rules, page 04 `16:15959`).
+- A diagram or chart also gets its content in text right under it, as a list or a table.
+- A caption is an italic line under the image.
+- Decorative images (starfield, glows, collage scraps) are left out with no placeholder.
+
+### For agents
+Every page ends its body with this section, word for word:
+```md
+## For agents
+
+This page is also served as markdown. Request it with `Accept: text/markdown` or append `.md` to the URL.
+```
+
+### Footer
+```md
+[Docs](https://docs.temporal.io) | [Pricing](https://temporal.io/pricing) | [Blog](https://temporal.io/blog) | [Partners](…) | [About](…) | [Careers](…)
+© Temporal Technologies Inc. All rights reserved.
+```
+
+## Tone without visuals
+- **Say the thing first.** The lead after the H1 says what the page is and what's on it ("45 customer stories. Filter by use case, deployment and audience."). An agent may read only that.
+- **Concrete over clever.** Real names, real numbers from approved copy, no hype words.
+- **No visual references.** Never "see the image on the right", "click the green button" or "scroll down".
+- **Short.** Paragraphs of three or four sentences at most; one paragraph is one line.
+- **No exclamation marks, no ALL CAPS, no emoji, no hashtags or @handles.**
+- **Ask, don't guess.** Placeholders in mocks are marked in brackets (`[GROWTH STAT DESCRIPTION]`) and never ship.
+
+## What to drop
+| Drop from the `.md` | Instead |
 |---|---|
-| Starfield, glows, atmosphere images, the asteroid and other hero objects | Decoration. They carry no content. |
-| `Texture/Grain` and any texture | Decoration. |
-| Grid lines, nodes, orbit arcs, crosshair marks, pixel blocks, perspective floors | Decoration. |
-| The highlight (mint word, lime box) | Emphasis made of colour. The sentence carries it. |
-| Eyebrow labels (`WEBINAR`) as visible text | Moves to `type` in frontmatter. |
-| Navigation, header, mega menu, footer, cookie banner, newsletter box, social icons | Site chrome. The signature line replaces the footer. |
-| Logo image, partner logo walls | The name in text is enough. A list of customers is a sentence or a list of names, only with approval. |
-| **Emoji** of any kind, in headings, lists, callouts or links | Off-brand on the web too, and noise for agents. |
-| Decorative Unicode: ★ ✦ ➜ → ✓ ✗ ●, box-drawing characters, ASCII art, `---` used as decoration | Not content. Use real lists, tables and words. (A single `---` before the signature is structure, not decoration.) |
-| Animated or "scroll" content, carousels, tabs | Put every panel's content in order, one after another, under its own H3. |
-| Tracking pixels, embeds, iframes, HTML `<div>` wrappers | Plain Markdown only. A video becomes a link with its title and length: `[Watch: Durable execution in 5 minutes (5:12)](…)`. |
+| Starfield, glows, asteroid and other hero images | The ASCII illustration, in the MACHINE view only |
+| `Texture/Grain`, grid lines, orbit, pixel blocks | Nothing. The MACHINE view is clean black |
+| Highlighted word (mint or lime box) | The sentence on its own |
+| Eyebrow labels, tag chips | `type` in frontmatter, inline-code tags |
+| Lime buttons | Link text, ` · ` separators |
+| Logo image, logo walls | The word Temporal; customer names in text |
+| Emoji, ★ ✦ ✓ ✗ ●, box-drawing characters | Words. Allowed symbols: `·`, `\|`, `→` at the end of a link, `×`, `©` |
+| Carousels, tabs, accordions | Every panel's content in order, under its own heading |
+| Embeds, iframes, HTML wrappers, tracking | Plain Markdown; a video is a link with its title and length |
 
-## 11. Example: a blog post, web vs Markdown
-On the web this post is a dark hero (starfield, glow, `BLOG` eyebrow, a Light headline with "explained" in mint, the author line), a body with a code window, a diagram, a NOTE panel, a lime "Start free" button and the site footer.
-
-The same post as Markdown (sample copy, not approved for publishing):
+## Example: a blog post as Markdown
+Sample copy, not approved for publishing. The nav block is cut short here.
 
 ````md
+<!-- nav -->
+- [Docs](https://docs.temporal.io)
+- [Pricing](https://temporal.io/pricing)
+- [GitHub](https://github.com/temporalio) · [Try Free](https://temporal.io/get-cloud)
+<!-- /nav -->
+
 ---
-title: "Durable execution, explained"
-description: "What durable execution is, why it matters and how Temporal runs your code to completion."
-canonical: "https://temporal.io/blog/durable-execution-explained"
-type: blog
-products: [temporal-oss, temporal-cloud]
-topics: [durable-execution, workflows]
-sdks: [typescript]
-published: 2026-11-28
-updated: 2026-11-28
-authors: ["First Last"]
-lang: en
+title: Durable execution, explained | Temporal
+description: What durable execution is and how Temporal runs your code to completion.
+url: https://temporal.io/blog/durable-execution-explained
 ---
 
 # Durable execution, explained
 
-Durable execution means your code runs to completion, even when servers crash, networks fail or a step takes days. This post explains the idea and shows a first Workflow in TypeScript.
+Durable execution means your code runs to completion, even when servers crash, networks fail or a step takes days.
 
-## What durable execution means
-
-A Temporal Workflow is ordinary code. Temporal records every step it takes, so if the process stops, another Worker picks up the Workflow and continues from the same point.
-
-![Diagram: a Worker crashes mid-Workflow and a second Worker resumes it from the last recorded step](https://temporal.io/images/blog/durable-execution-resume.png)
-
-*Figure 1. A Workflow resumes on a new Worker after a crash.*
-
-1. The Workflow starts on Worker A and completes step 1.
-2. Worker A crashes during step 2.
-3. Worker B replays the recorded history and continues step 2.
+`Blog` `TypeScript`
 
 ## A first Workflow
 
@@ -214,36 +214,31 @@ export async function welcome(email: string): Promise<void> {
 > [!NOTE]
 > Workflow code must be deterministic. Put network calls, like sending an email, in Activities.
 
-## Next steps
+[Start building for free](https://temporal.io/get-cloud)  ·  [Read the docs →](https://docs.temporal.io)
 
-[Start free on Temporal Cloud](https://temporal.io/get-cloud) or [run Temporal locally](https://docs.temporal.io/develop).
+## For agents
 
----
+This page is also served as markdown. Request it with `Accept: text/markdown` or append `.md` to the URL.
 
-Temporal · <https://temporal.io/blog/durable-execution-explained>
+[Docs](https://docs.temporal.io) | [Pricing](https://temporal.io/pricing) | [Blog](https://temporal.io/blog)
+© Temporal Technologies Inc. All rights reserved.
 ````
 
-What changed from the web page:
-- the `BLOG` eyebrow became `type: blog`; the mint highlight disappeared and the headline reads as a sentence;
-- the hero image, grain, glows and grid were dropped with no placeholder;
-- the diagram kept its meaning twice: as alt text and as a numbered list;
-- the code window lost its chrome, kept its file name as inline code and got a `typescript` tag;
-- the lime button became one sentence with the primary link first;
-- the site footer became the signature line.
-
-## Checklist before a page ships as Markdown
-- [ ] Frontmatter has `title`, `description`, `canonical`, `type`, `products`, `updated`.
-- [ ] One H1, the same as `title`; no skipped heading levels; sentence case.
-- [ ] Every fence has a language tag; commands have no `$`.
-- [ ] Every content image has alt text; every diagram or chart is also in text.
-- [ ] One primary CTA as a sentence; absolute URLs; no "click here".
-- [ ] No emoji, decorative symbols, ASCII art, HTML wrappers or visual references.
-- [ ] Ends with `---` and the signature line.
+## Checklist
+- [ ] Nav in `<!-- nav -->` comments; frontmatter with `title`, `description`, `url`.
+- [ ] One H1; no skipped heading levels.
+- [ ] CTAs as link text on one line with ` · `; absolute URLs.
+- [ ] Tables padded so they read unrendered; filters as `[x]` / `[ ]` with counts.
+- [ ] Every code fence tagged; no `$` prompts.
+- [ ] No emoji, decorative Unicode or visual references; no ASCII art in the `.md`.
+- [ ] "For agents" section, footer link row and copyright line.
+- [ ] MACHINE view: mono, clean black, link text in `color/accent/signal`, ASCII illustration top right, HUMAN / MACHINE toggle bottom left.
 
 ## Not decided yet
 - The whole file is a draft until the web and content teams confirm it.
-- Product tag list and slugs (`temporal-cloud`, `temporal-oss`, `temporal-sdk`, `none`).
-- Capitalisation of Temporal concepts (Workflow, Activity, Worker) in marketing copy, pending the voice rules (rule 34).
-- SDK order in multi-language samples.
-- The exact signature line format and whether it includes the page's last-updated date.
-- How the `.md` endpoints are served (URL pattern, `llms.txt` index) is an engineering decision, not a brand one.
+- Link colour in the MACHINE view: the reference mock uses blue, which fails contrast; this draft uses `color/accent/signal`.
+- Mono font: the reference uses JetBrains Mono; this draft uses the brand mono, Space Mono.
+- The ASCII conversion tool, character ramp and which library images become ASCII illustrations.
+- Optional frontmatter fields and the product tag slugs.
+- Capitalisation of Temporal concepts (Workflow, Activity, Worker) in marketing copy, pending the voice rules.
+- How the `.md` endpoints and content negotiation are served is an engineering decision.
