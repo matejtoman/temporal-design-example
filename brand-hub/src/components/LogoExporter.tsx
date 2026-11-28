@@ -8,7 +8,7 @@ import { ratioOf } from "@/lib/contrast";
 
 const COLORWAYS = [
   { id: "on-dark", label: "On dark (white)", mark: "brand/moonlight-white", word: "brand/moonlight-white" },
-  { id: "on-light", label: "On light (ink)", mark: "night/ink", word: "night/ink" },
+  { id: "on-light", label: "On light (ink)", mark: "night/900", word: "night/900" },
   { id: "accent", label: "Accent (lime mark)", mark: "brand/aurora-lime", word: "brand/moonlight-white" },
 ];
 const BACKGROUNDS = [

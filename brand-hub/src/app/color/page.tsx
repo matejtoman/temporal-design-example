@@ -24,12 +24,12 @@ const ROLE: Record<string, string> = {
 const COMBOS: { name: string; bg: string; text: string; accent: string }[] = [
   { name: "Night", bg: "night/900", text: "brand/moonlight-white", accent: "brand/signal-mint" },
   { name: "Night 950", bg: "night/950", text: "brand/moonlight-white", accent: "brand/aurora-lime" },
-  { name: "Lime field", bg: "brand/aurora-lime", text: "night/ink", accent: "brand/neptune-blue" },
+  { name: "Lime field", bg: "brand/aurora-lime", text: "night/900", accent: "brand/neptune-blue" },
   { name: "Neptune field", bg: "brand/neptune-blue", text: "brand/moonlight-white", accent: "brand/aurora-lime" },
   { name: "Violet field", bg: "brand/nebula-violet", text: "brand/moonlight-white", accent: "brand/aurora-lime" },
-  { name: "Moonlight", bg: "brand/moonlight-white", text: "night/ink", accent: "brand/neptune-blue" },
-  { name: "Solar", bg: "brand/solar-yellow", text: "night/ink", accent: "brand/supernova-pink" },
-  { name: "Sage paper", bg: "brand/moondust-sage", text: "night/ink", accent: "brand/neptune-blue" },
+  { name: "Moonlight", bg: "brand/moonlight-white", text: "night/900", accent: "brand/neptune-blue" },
+  { name: "Solar", bg: "brand/solar-yellow", text: "night/900", accent: "brand/supernova-pink" },
+  { name: "Sage paper", bg: "brand/moondust-sage", text: "night/900", accent: "brand/neptune-blue" },
 ];
 
 export default function ColorPage() {
@@ -56,7 +56,7 @@ export default function ColorPage() {
         </div>
         <Rules kind="note" items={[
           <>Ratio (draft): about <strong>70% near-black, 20% supporting, 10% pop</strong>. Not every accent in one piece: pick one lead accent and one support.</>,
-          <>Small accents (lines, markers, sparkles) use <code>color/accent/signal</code>: lime on dark, Neptune blue on light, so they stay visible.</>,
+          <>Small accents (lines, markers, sparkles) use <code>color/accent/signal</code>: mint on dark, Neptune blue on light, so they stay visible.</>,
         ]} />
       </Section>
 

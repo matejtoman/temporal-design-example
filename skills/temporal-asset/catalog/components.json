@@ -497,7 +497,7 @@
         240
       ],
       "frame": "GFX / 01 Patterns",
-      "description": "Seamless random star field with a few lime sparkles. Use as deep-space background for heroes, event backdrops and social. Nothing crosses the tile edge, so it repeats cleanly. Small accents use color/accent/signal (lime on dark, Neptune blue on light)."
+      "description": "Seamless random star field with a few lime sparkles. Use as deep-space background for heroes, event backdrops and social. Nothing crosses the tile edge, so it repeats cleanly. Small accents use color/accent/signal (mint on dark, Neptune blue on light)."
     },
     {
       "name": "Pattern/Crosshair grid",
@@ -525,7 +525,7 @@
         240
       ],
       "frame": "GFX / 01 Patterns",
-      "description": "Seamless 60px line grid with colored nodes at intersections (from the Cosmic Pop texture slide). Signals \"connected system\"; good for architecture and workflow stories. Small accents use color/accent/signal (lime on dark, Neptune blue on light)."
+      "description": "Seamless 60px line grid with colored nodes at intersections (from the Cosmic Pop texture slide). Signals \"connected system\"; good for architecture and workflow stories. Small accents use color/accent/signal (mint on dark, Neptune blue on light)."
     },
     {
       "name": "Pattern/Halftone gradient",
@@ -567,7 +567,7 @@
         240
       ],
       "frame": "GFX / 01 Patterns",
-      "description": "8-bit pixel stars on an 8px grid in lime, pink, lilac and white. Playful, motion-friendly texture for social, events and the \"pop\" side of Cosmic Pop. Small accents use color/accent/signal (lime on dark, Neptune blue on light)."
+      "description": "8-bit pixel stars on an 8px grid in lime, pink, lilac and white. Playful, motion-friendly texture for social, events and the \"pop\" side of Cosmic Pop. Small accents use color/accent/signal (mint on dark, Neptune blue on light)."
     },
     {
       "name": "Pattern/Orbit lines",
@@ -693,7 +693,7 @@
         200
       ],
       "frame": "GFX / 02 Shapes",
-      "description": "Saturn-style planet with a lime ring passing behind and in front. Strong single hero shape for covers, event signage and social. Small accents use color/accent/signal (lime on dark, Neptune blue on light)."
+      "description": "Saturn-style planet with a lime ring passing behind and in front. Strong single hero shape for covers, event signage and social. Small accents use color/accent/signal (mint on dark, Neptune blue on light)."
     },
     {
       "name": "Shape/Wireframe sphere",
@@ -763,7 +763,7 @@
         64
       ],
       "frame": "GFX / 02 Shapes",
-      "description": "Four-point sparkle. The main small accent: place 1–3 near headlines, planets or corners. Recolor via fill variable if needed. Small accents use color/accent/signal (lime on dark, Neptune blue on light)."
+      "description": "Four-point sparkle. The main small accent: place 1–3 near headlines, planets or corners. Recolor via fill variable if needed. Small accents use color/accent/signal (mint on dark, Neptune blue on light)."
     },
     {
       "name": "Shape/Star/Burst",
@@ -931,7 +931,7 @@
         300
       ],
       "frame": "GFX / 03 Frames & marks",
-      "description": "HUD / technical frame: corner brackets, tick ruler, side marks, status square and two Space Mono readouts (editable text properties). Use around a hero visual, product shot, speaker photo or key stat. Small accents use color/accent/signal (lime on dark, Neptune blue on light).",
+      "description": "HUD / technical frame: corner brackets, tick ruler, side marks, status square and two Space Mono readouts (editable text properties). Use around a hero visual, product shot, speaker photo or key stat. Small accents use color/accent/signal (mint on dark, Neptune blue on light).",
       "text": {
         "Top label": {
           "key": "Top label#12:113",
@@ -984,7 +984,7 @@
         96
       ],
       "frame": "GFX / 03 Frames & marks",
-      "description": "Leader line with a node and two text properties (label + value). Point at a detail of an image, planet or chart. Flip horizontally for left-pointing callouts. Small accents use color/accent/signal (lime on dark, Neptune blue on light).",
+      "description": "Leader line with a node and two text properties (label + value). Point at a detail of an image, planet or chart. Flip horizontally for left-pointing callouts. Small accents use color/accent/signal (mint on dark, Neptune blue on light).",
       "text": {
         "Label": {
           "key": "Label#12:119",
@@ -1050,7 +1050,7 @@
         24
       ],
       "frame": "GFX / 04 Dividers & icons",
-      "description": "Line with a lime orbit node in the center. Use as a hero/section transition or above a closing CTA. Small accents use color/accent/signal (lime on dark, Neptune blue on light)."
+      "description": "Line with a lime orbit node in the center. Use as a hero/section transition or above a closing CTA. Small accents use color/accent/signal (mint on dark, Neptune blue on light)."
     },
     {
       "name": "Divider/Pixel fade",
