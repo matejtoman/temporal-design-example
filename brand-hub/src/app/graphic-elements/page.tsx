@@ -6,12 +6,14 @@ export default function GfxPage() {
   return (
     <>
       <PageHeader eyebrow="Graphics · 02" title="Graphic elements">
-        <p>Ready-made pieces: the <strong>atmosphere kit</strong> (starfield, glows, asteroid, planet, holographic light, grain) and marks, plus patterns, shapes, HUD frames, dividers and icons. Use instances in Figma instead of drawing your own.</p>
+        <p>Ready-made pieces: the <strong>atmosphere kit</strong> (starfield, space backgrounds, glows, asteroid, holographic light, grain) and marks, plus patterns, shapes, HUD frames, dividers and icons. Use instances in Figma instead of drawing your own.</p>
       </PageHeader>
 
       <Section title="Atmosphere and marks" eyebrow="Start here">
-        <p><code>Atmosphere/Starfield</code>, <code>Glow warm</code>, <code>Glow cool</code>, <code>Asteroid</code>, <code>Planet</code>, <code>Shooting star</code>, <code>Holographic light</code>; <code>Mark/Orbit arc</code>, <code>Crosshair</code>, <code>Marker</code>, <code>Node</code>. Put <code>Texture/Grain</code> over the background, under the content, so text boxes stay clean.</p>
-        <FigmaFigure tall src="/figma/gfx-atmosphere.webp" alt="Atmosphere kit and marks: starfield, glows, asteroid, planet, shooting star, holographic light, orbit arc, crosshair, marker, nodes" caption="GFX / 07 Atmosphere & marks (scroll)" node="39:2633" />
+        <p><code>Atmosphere/Starfield</code>, <code>Glow warm</code>, <code>Glow cool</code>, <code>Asteroid</code>, <code>Shooting star</code>, <code>Holographic light</code>; <code>Mark/Orbit arc</code>, <code>Crosshair</code>, <code>Marker</code>, <code>Node</code>. Put <code>Texture/Grain</code> over the background, under the content, so text boxes stay clean.</p>
+        <p><code>Atmosphere/Starfield</code> is a component set with six <strong>Versions</strong> (Deck, Nebula warm, Nebula warm mirrored, Deep field cool, Nebula violet, Nebula teal). <code>Atmosphere/Space background</code> adds two lens-gradient glows in five <strong>Tones</strong> (Warm, Cool, Violet, Teal, Rose); it counts as ground, so it may sit behind the logo and text. Use a different version or tone per asset in a campaign so the sky never repeats, and keep text on the calm side away from the main glow.</p>
+        <FigmaFigure tall src="/figma/gfx-atmosphere.webp" alt="Atmosphere kit and marks: starfield, glows, asteroid, shooting star, holographic light, orbit arc, crosshair, marker, nodes" caption="GFX / 07 Atmosphere & marks (scroll)" node="39:2633" />
+        <FigmaFigure src="/figma/gfx-starfields.webp" alt="Six Starfield versions (Deck, Nebula warm, Nebula warm mirrored, Deep field cool, Nebula violet, Nebula teal) and five Space background tones (Warm, Cool, Violet, Teal, Rose)" caption="GFX / 10 Starfields & space backgrounds" node="171:2219" />
       </Section>
 
       <Section title="Patterns" eyebrow="10 seamless tiles">
@@ -45,11 +47,11 @@ export default function GfxPage() {
           <FigmaFigure src="/figma/gfx-usage-light.webp" alt="Light composition with holographic light" caption="Usage · Light (Deck social)" node="12:5839" />
         </div>
         <Rules kind="do" items={[
-          "One hero object (asteroid, planet) plus a few small accents per piece.",
+          "One hero object (the asteroid) or none, plus a few small accents per piece. Atmosphere/Planet is retired.",
           "One soft corner glow, partly off-canvas. One orbit arc.",
           "Small accents (sparkles, markers, lines) use color/accent/signal so they show in Light mode.",
           "Patterns sit behind content at 40–70% layer opacity.",
-          "Behind the logo and its clear space there is only the ground: base fill, starfield or holographic light, a glow and the grain.",
+          "Behind the logo and its clear space there is only the ground: base fill, starfield, space background or holographic light, a glow and the grain.",
           "Behind text there is only the ground and the hairline grid. Text on imagery gets a scrim or a solid panel.",
         ]} />
         <Rules kind="dont" items={["Don't recolor icons outside the text and signal tokens.", "Don't scale patterns up so far that the dots turn into blobs: tile them.", "Don't put a grid line, node, orbit, crosshair, pixel block, planet, asteroid or shooting star behind the logo or inside its clear space, or behind a line of text."]} />

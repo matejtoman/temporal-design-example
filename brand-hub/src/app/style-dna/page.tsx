@@ -5,9 +5,9 @@ export const metadata = { title: "Style DNA" };
 
 const MOVES: { n: string; t: string; d: React.ReactNode; swatch?: string }[] = [
   { n: "01", t: "Near-black base", d: <>Backgrounds are a neutral near-black (<code>color/bg/canvas</code>), not navy. Deep Space blue is a palette color, never a background.</>, swatch: "var(--prim-night-900)" },
-  { n: "02", t: "A real starfield", d: <>Atmosphere comes from imagery: the Deck starfield photo over the black, plus an engraved asteroid, a planet or a shooting star. Use <code>Atmosphere/*</code> in Figma.</> },
+  { n: "02", t: "A real starfield", d: <>Atmosphere comes from imagery: the Deck starfield photo over the black, plus an engraved asteroid or a shooting star. Vary the sky per asset with the Starfield versions and Space background tones. Use <code>Atmosphere/*</code> in Figma.</> },
   { n: "03", t: "Thin node grid", d: <>Hairline grid lines (<code>color/grid/line</code>) with big cells, covering one side, not everything. Small squares on some intersections in teal, yellow, pink and orange; teal most often.</>, swatch: "var(--color-node-teal)" },
-  { n: "04", t: "One orbit", d: <>A single thin pink arc (<code>color/orbit</code>) sweeps across the composition, sometimes with a small white square riding on it.</>, swatch: "var(--color-orbit)" },
+  { n: "04", t: "One orbit", d: <>A single thin arc (<code>color/orbit</code>, pink by default), large and cropped by the canvas edge so it is seen from the side, sweeps across the composition, sometimes with a small white square riding on it.</>, swatch: "var(--color-orbit)" },
   { n: "05", t: "Grain on the background", d: <>A <code>Texture/Grain</code> layer covers the background of every asset (Dark or Light variant), under the content, so cards and text boxes stay clean. It is deliberately subtle (toned down on 2026-11-28); without it the piece looks flat and digital, with too much it looks dirty.</> },
   { n: "06", t: "One highlighted word", d: <>Light, big headlines in near-white with <strong>one</strong> word picked out: mint text, or a lime box with dark text.</>, swatch: "var(--color-accent-highlight)" },
   { n: "07", t: "Holographic light", d: <>Light mode is not flat white: a pale base with the holographic image at 40%, a soft glow, and pixel blocks along the edges.</> },
@@ -102,7 +102,7 @@ export default function StyleDnaPage() {
           <FigmaFigure src="/figma/gfx-usage-dark.webp" alt="Dark usage composition in the Deck cover style" caption="Usage · Dark (Deck cover)" node="12:5738" />
           <FigmaFigure src="/figma/gfx-usage-light.webp" alt="Light usage composition with holographic light" caption="Usage · Light (Deck social)" node="12:5839" />
         </div>
-        <FigmaFigure src="/figma/grid-node-field.webp" alt="Grid/Node field: thin grid on the right with scattered colored nodes and crosshairs" caption="Grid/Node field: the default grid" node="39:3206" />
+        <FigmaFigure src="/figma/grid-node-field.webp" alt="Grid/Node field: thin grid on the right with scattered colored nodes and crosshairs" caption="Grid/Node field: the Deck cover grid" node="39:3206" />
       </Section>
     </>
   );

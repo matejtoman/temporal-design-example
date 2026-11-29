@@ -27,10 +27,12 @@
 - Lime (`color/accent/primary`) = CTA buttons, tags and the highlight box only. Not grids, not decoration.
 - Highlight word: lime box with `text/on-light`, or mint `color/accent/highlight` (mint on dark, blue on light).
   Mint never on white surfaces.
-- Small marks are node colours (`color/node/*`, teal most) or white crosshairs; the orbit is `color/orbit` (pink),
-  exactly one per layout.
-- The starfield photo carries its own moon (top-right after the 180° rotation). Adding `Atmosphere/Planet` on the
-  right edge makes two moons; put the planet on the left/bottom edge or leave it out.
+- Small marks are node colours (`color/node/*`, teal most) or white crosshairs; the orbit is `color/orbit` (pink by default; lilac, sage, blue, violet or subtle white `color/border/strong` are allowed),
+  exactly one per layout, one highlight colour per asset.
+- Don't add a planet: `Atmosphere/Planet` is retired (2026-11-29). The starfield photo already carries its own moon (top-right after the 180° rotation).
+- Full-canvas grids: put the instance inside a clipping frame named `Grid · clear of logo` that starts below (or ends above) the logo's clear space, so no grid line runs behind the logo. Set `Nodes` off on grids behind text.
+- The logo is only solid white or black (Color On dark / On light / Auto). The lint reports any other colour as `logoColor`.
+- Orbits and arcs inside a grid are large and run off the canvas edge; if one would cross text, hide the instance's `Lines / orbit` layer.
 - A warm glow behind body copy looks like a stain and lowers contrast: corner only, ≤ 0.5× the long side.
 - The orbit arc easily crosses the eyebrow or logo; set `y` so its lowest visible point clears the copy.
 - On lime / yellow / pink fields (rare now): text `color/text/on-light`, Logo `On light`, Button Secondary.

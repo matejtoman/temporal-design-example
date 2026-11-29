@@ -9,7 +9,6 @@ export const metadata = { title: "Logo" };
 const FILL = {
   "on-dark": { mark: "var(--color-text-on-dark)", word: "var(--color-text-on-dark)", stage: "stage-dark" },
   "on-light": { mark: "var(--color-text-on-light)", word: "var(--color-text-on-light)", stage: "stage-light" },
-  accent: { mark: "var(--color-accent-primary)", word: "var(--color-text-on-dark)", stage: "stage-deep" },
 } as const;
 
 export default function LogoPage() {
@@ -18,8 +17,8 @@ export default function LogoPage() {
       <PageHeader eyebrow="Foundations · 01" title="Logo">
         <p>
           The Temporal logo is the orbit mark plus the wordmark. Use the files here, never retype or redraw it.
-          Pick <strong>On dark</strong> on dark backgrounds, <strong>On light</strong> on light ones, and
-          <strong> Accent</strong> (lime mark) only on near-black.
+          The logo is only solid white or solid black: pick <strong>On dark</strong> (white) on dark backgrounds
+          and <strong>On light</strong> (black) on light ones. In Figma, <strong>Auto</strong> flips between the two with the mode. Never lime, never another colour, never a gradient.
         </p>
       </PageHeader>
 
@@ -76,9 +75,8 @@ export default function LogoPage() {
           {[
             ["Don't stretch or squash", { transform: "scaleX(1.5)" }],
             ["Don't rotate", { transform: "rotate(-12deg)" }],
-            ["Don't recolor outside the variants", { filter: "none" }, "var(--color-accent-pink)"],
+            ["Don't colour the logo (no lime, no gradients)", { filter: "none" }, "var(--color-accent-primary)"],
             ["Don't add shadows or effects", { filter: "drop-shadow(4px 4px 0 var(--color-accent-blue))" }],
-            ["Don't use the lime mark on light", {}, "var(--color-accent-primary)", "stage-light"],
             ["Don't set it on busy imagery without a scrim", {}, undefined, "checker"],
           ].map(([label, style, color, stage]) => (
             <div className="logo-tile dont-tile" key={label as string}>

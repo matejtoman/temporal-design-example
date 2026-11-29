@@ -13,7 +13,7 @@ Layer order, bottom → top, with the kit helpers:
 | 2 | One corner glow | `k.glow(v, 'cool')` top-right and/or `k.glow(v, 'warm')` bottom-left corner | `k.glow(v, 'cool', { x: W − 380, y: −360 })` |
 | 3 | Structure | `k.nodeField(v)` (right 60%) **or** `k.floor(v, top)` (perspective) | `k.nodeField(v)` |
 | 4 | One orbit | `k.orbit(v, { y })`; keep it off the eyebrow and headline | optional |
-| 5 | Imagery (sparingly) | `Atmosphere/Asteroid` cropped off the top-right, or `Shooting star`, or `Planet` at an edge | none, or a `Collage/Treatment` tile for a people photo |
+| 5 | Imagery (sparingly) | `Atmosphere/Asteroid` cropped off the top-right, or `Shooting star` | none, or a `Collage/Treatment` tile for a people photo |
 | 6 | Grain | `k.grain(v)` (Mode=Dark, instance at 100%: the component is already toned down), full frame, **under the content** | `k.grain(v)` (Mode=Light) |
 | 7 | Copy | Logo `Auto` (M, 56) · Tag Blue or mono eyebrow `text/secondary` · `k.headline` (Inter Light, one highlight) · `Body/L` in `text/secondary` · Button Primary L, icon off, arrow in label | same; ink text comes from Light mode |
 | 8 | Pixel blocks | one `Pixel blocks/*` at an edge (Stepped bars, Timeline, Edge stack) | `Pixel blocks/Corner light` bottom-right |
@@ -24,7 +24,7 @@ Rules:
 - Headline sizes: `Headline/H1` (72) for 1200×627 and smaller; `Display/L` (96) for 1080-wide social and 1600 headers; `Display/XL`/`XXL` for backdrops and stories.
 - Lime only for the CTA, tags and the highlight box. Never on grids or decoration.
 - Grey (`text/secondary`) for body and labels; never put body copy on top of a glow.
-- Don't stack two moons: the starfield photo already shows one at the top-right edge.
+- Don't add a planet: `Atmosphere/Planet` is retired, and the starfield photo already shows its own moon at the top-right edge.
 
 ## Lead devices (variants A/B/C pick different ones)
 
@@ -49,13 +49,13 @@ Default Dark build, no imagery beyond the starfield. Big stacked words (`Display
 lime box, warm glow bottom-left, orbit, `Pixel blocks/Stepped bars` at the bottom edge.
 
 ### Stat-led (SO-04, EV-05)
-Default Dark build with `k.nodeField`. Hero number `Display/XXL` or `Display/Mega` in `color/accent/highlight` (mint),
+Default Dark build with a spatial grid (Time rings or Polar orbit, Nodes off). Hero number `Display/XXL` or `Display/Mega` in `color/accent/highlight` (mint),
 label `Body/L` grey, `Divider/Line` and 3 supporting stats (`Headline/H3` + `Eyebrow/S`), cool glow, orbit, Edge stack.
 Stats are placeholders unless the request gives sourced numbers.
 
 ### Collage-led (SO-02, EV-06)
 Default Dark build, structure in the lower half (`k.nodeField(v, { y: H/2 })`). Hero `Atmosphere/Asteroid` large
-(up to 0.8W) or one big `Atmosphere/Planet` (0.55W), a muted `Collage/Block` offset by one module behind it, the other of Planet/Asteroid cropped at the opposite edge, both glows, orbit. No cutouts and no real space photos. Copy block bottom-left; last word in mint.
+(up to 0.8W) or a muted `Collage/Block` alone (or with an image tile) offset by one module, no hero object at all if the block carries the layout, both glows, orbit. No cutouts and no real space photos. Copy block bottom-left; last word in mint.
 Max 1 sticker (`Collage/Label`), on the night canvas, not on a coloured block. No tape.
 
 ### Quote-led (SO-05)

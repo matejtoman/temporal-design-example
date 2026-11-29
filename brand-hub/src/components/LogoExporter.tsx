@@ -9,7 +9,6 @@ import { ratioOf } from "@/lib/contrast";
 const COLORWAYS = [
   { id: "on-dark", label: "On dark (white)", mark: "brand/moonlight-white", word: "brand/moonlight-white" },
   { id: "on-light", label: "On light (ink)", mark: "night/900", word: "night/900" },
-  { id: "accent", label: "Accent (lime mark)", mark: "brand/aurora-lime", word: "brand/moonlight-white" },
 ];
 const BACKGROUNDS = [
   { id: "none", label: "Transparent", token: null },
@@ -47,7 +46,7 @@ export function LogoExporter() {
     return buildLogoSvg({ type, mark: primitives[cw.mark], word: primitives[cw.word], width, height, padding, background: b.token ? primitives[b.token] : null });
   }, [type, cw, b, rt, width, padding]);
 
-  const contrast = b.token ? ratioOf(primitives[cw.id === "accent" ? cw.word : cw.mark], primitives[b.token]) : null;
+  const contrast = b.token ? ratioOf(primitives[cw.mark], primitives[b.token]) : null;
   const name = `temporal-${type === "full" ? "logo" : "mark"}-${colorway}-${bg}-${w}x${h}`;
   const dataUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
 
@@ -95,9 +94,6 @@ export function LogoExporter() {
         <p className="ts-body-s muted">{w} × {h} px{b.token ? "" : " · transparent background (checkerboard is only the preview)"}</p>
         {contrast !== null && contrast < 3 && (
           <div className="callout callout-missing ts-body-s"><strong>Low contrast ({contrast.toFixed(1)} : 1).</strong> The logo needs at least 3 : 1 against its background. Try a different color or background.</div>
-        )}
-        {colorway === "accent" && b.token && !["deep", "950"].includes(bg) && (
-          <div className="callout callout-draft ts-body-s">The Accent (lime mark) version is meant for near-black backgrounds only.</div>
         )}
       </div>
     </div>

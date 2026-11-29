@@ -4,7 +4,6 @@ import { hex } from "@/lib/tokens";
 /** Fill colors per variant, resolved from tokens (same mapping as the Figma component set). */
 export function logoFills(color: LogoColor): { mark: string; word: string } {
   if (color === "on-light") return { mark: hex("color/text/on-light"), word: hex("color/text/on-light") };
-  if (color === "accent") return { mark: hex("color/accent/primary"), word: hex("color/text/on-dark") };
   return { mark: hex("color/text/on-dark"), word: hex("color/text/on-dark") };
 }
 

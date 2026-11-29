@@ -43,7 +43,12 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "Perspective floor to one vanishing point with a horizon line and a rising pink planet arc; nodes sit on the near floor. Use for launches, event key visuals and webinar covers. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
+      "description": "Perspective floor to one vanishing point with a horizon line and a large arc rising off the right edge; nodes sit on the near floor. Use for launches, event key visuals and webinar covers. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light. Property Nodes (boolean, default on) shows or hides the coloured node squares: use Nodes off often, especially behind text. Orbits and arcs are large and run off the canvas edge (seen from the side); the highlight stroke may be an accent token (lilac, sage, blue, violet, pink default) or subtle white color/border/strong, one per asset; hide the `Lines / orbit` layer if it would cross text.",
+      "bool": {
+        "Nodes": {
+          "default": true
+        }
+      }
     },
     {
       "name": "Grid/Gravity well",
@@ -57,7 +62,12 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "Square grid sagging into a funnel around one mass, with a pink orbit and a ring at the bottom of the well. Use when one product, speaker or stat is the center of gravity. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
+      "description": "Square grid sagging into a funnel around one mass, with a large orbit and a ring at the bottom of the well. Use when one product, speaker or stat is the center of gravity. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light. Property Nodes (boolean, default on) shows or hides the coloured node squares: use Nodes off often, especially behind text. Orbits and arcs are large and run off the canvas edge (seen from the side); the highlight stroke may be an accent token (lilac, sage, blue, violet, pink default) or subtle white color/border/strong, one per asset; hide the `Lines / orbit` layer if it would cross text.",
+      "bool": {
+        "Nodes": {
+          "default": true
+        }
+      }
     },
     {
       "name": "Grid/Polar orbit",
@@ -71,7 +81,12 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "Polar grid (rings and 30° spokes) with one tilted pink orbit and a white marker. Use for ecosystems: use cases, integrations or SDKs around one platform. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
+      "description": "Polar grid (rings and 30° spokes) with one large tilted orbit and a white marker. Use for ecosystems: use cases, integrations or SDKs around one platform. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light. Property Nodes (boolean, default on) shows or hides the coloured node squares: use Nodes off often, especially behind text. Orbits and arcs are large and run off the canvas edge (seen from the side); the highlight stroke may be an accent token (lilac, sage, blue, violet, pink default) or subtle white color/border/strong, one per asset; hide the `Lines / orbit` layer if it would cross text.",
+      "bool": {
+        "Nodes": {
+          "default": true
+        }
+      }
     },
     {
       "name": "Grid/Constellation map",
@@ -85,7 +100,12 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "Celestial chart arcs and meridians with a star field; constellations are hairlines with colored nodes on the stars. Use for customer, community and pattern stories. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
+      "description": "Celestial chart arcs and meridians with a star field; constellations are hairlines with colored nodes on the stars. Use for customer, community and pattern stories. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light. Property Nodes (boolean, default on) shows or hides the coloured node squares: use Nodes off often, especially behind text. Orbits and arcs are large and run off the canvas edge (seen from the side); the highlight stroke may be an accent token (lilac, sage, blue, violet, pink default) or subtle white color/border/strong, one per asset; hide the `Lines / orbit` layer if it would cross text.",
+      "bool": {
+        "Nodes": {
+          "default": true
+        }
+      }
     },
     {
       "name": "Grid/Time rings",
@@ -99,7 +119,12 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "Concentric time-scale rings with 12 ticks each; two pink arcs mark durations. Use for durability, uptime, long-running workflows and timelines; put one stat in the center. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
+      "description": "Concentric time-scale rings with 12 ticks each; two arcs mark durations. Use for durability, uptime, long-running workflows and timelines; put one stat in the center. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light. Property Nodes (boolean, default on) shows or hides the coloured node squares: use Nodes off often, especially behind text. Orbits and arcs are large and run off the canvas edge (seen from the side); the highlight stroke may be an accent token (lilac, sage, blue, violet, pink default) or subtle white color/border/strong, one per asset; hide the `Lines / orbit` layer if it would cross text.",
+      "bool": {
+        "Nodes": {
+          "default": true
+        }
+      }
     },
     {
       "name": "Grid/Wormhole tunnel",
@@ -113,7 +138,12 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "Rectangular perspective tunnel with converging rails, nodes on the frame corners and crosshairs at the edges. Use for events, conference countdowns and stage screens; headline in the center. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
+      "description": "Rectangular perspective tunnel with converging rails, nodes on the frame corners and crosshairs at the edges. Use for events, conference countdowns and stage screens; headline in the center. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light. Property Nodes (boolean, default on) shows or hides the coloured node squares: use Nodes off often, especially behind text. Orbits and arcs are large and run off the canvas edge (seen from the side); the highlight stroke may be an accent token (lilac, sage, blue, violet, pink default) or subtle white color/border/strong, one per asset; hide the `Lines / orbit` layer if it would cross text. Preferred grid: lead with it, then Gravity well, Polar orbit, Time rings.",
+      "bool": {
+        "Nodes": {
+          "default": true
+        }
+      }
     },
     {
       "name": "Grid/Node field",
@@ -127,7 +157,12 @@
         810
       ],
       "frame": "Grid / 00 Components",
-      "description": "The Deck cover grid: thin grid/line cells (135px at 1440) on the right 60% of the canvas, scattered square nodes in node/teal (most), yellow, pink and orange, white crosshairs at the field corners and one white square marker. Use behind any hero, cover, social or event piece; the left 40% stays clear for type. Flip horizontally to put the field on the left. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light."
+      "description": "The Deck cover grid: thin grid/line cells (135px at 1440) on the right 60% of the canvas, scattered square nodes in node/teal (most), yellow, pink and orange, white crosshairs at the field corners and one white square marker. Use behind any hero, cover, social or event piece; the left 40% stays clear for type. Flip horizontally to put the field on the left. Style: 1px color/grid/line hairlines (stroke/hairline), scattered 6–7px square nodes in color/node/* (teal most often), arcs in color/orbit, white crosshairs. No lime. Place on a near-black canvas with starfield, corner glow and grain, or on the holographic light recipe; works in Dark and Light. Property Nodes (boolean, default on) shows or hides the coloured node squares: use Nodes off often, especially behind text. Orbits and arcs are large and run off the canvas edge (seen from the side); the highlight stroke may be an accent token (lilac, sage, blue, violet, pink default) or subtle white color/border/strong, one per asset; hide the `Lines / orbit` layer if it would cross text. No longer the default grid: prefer the spatial grids; keep Node field for the Deck-cover grid-led look.",
+      "bool": {
+        "Nodes": {
+          "default": true
+        }
+      }
     },
     {
       "name": "Collage/Treatment",
@@ -232,7 +267,7 @@
         160
       ],
       "frame": "Collage / 03 Kit",
-      "description": "Flat colour block placed behind the hero (planet, asteroid or image tile), offset by one grid module. Deck rule: mostly muted (Muted slate / violet / rose), with at most one pop colour per composition. Resize freely, sharp corners, never gradients. For stepped bars use Pixel blocks/* from page 05.",
+      "description": "Flat colour block placed behind the hero (asteroid or image tile), offset by one grid module. Deck rule: mostly muted (Muted slate / violet / rose), with at most one pop colour per composition. Resize freely, sharp corners, never gradients. For stepped bars use Pixel blocks/* from page 05.",
       "variants": {
         "Color": [
           "Lime",
@@ -456,7 +491,7 @@
         200
       ],
       "frame": "GFX / 02 Shapes",
-      "description": "Gradient planet, lime body with blue terminator. The default hero planet on dark backgrounds. Flat illustration style: for Deck-style dark compositions prefer Atmosphere/Planet (moon with pink rim)."
+      "description": "Gradient planet, lime body with blue terminator. The default hero planet on dark backgrounds. Flat illustration style: off-style legacy shape; for Deck-style dark compositions prefer Atmosphere/Asteroid."
     },
     {
       "name": "Shape/Planet/Blue",
@@ -470,7 +505,7 @@
         200
       ],
       "frame": "GFX / 02 Shapes",
-      "description": "Gradient planet in violet/blue. Use as the secondary planet next to a lime one, or alone on light backgrounds. Flat illustration style: for Deck-style dark compositions prefer Atmosphere/Planet (moon with pink rim)."
+      "description": "Gradient planet in violet/blue. Use as the secondary planet next to a lime one, or alone on light backgrounds. Flat illustration style: off-style legacy shape; for Deck-style dark compositions prefer Atmosphere/Asteroid."
     },
     {
       "name": "Shape/Planet/Pink",
@@ -484,7 +519,7 @@
         200
       ],
       "frame": "GFX / 02 Shapes",
-      "description": "Gradient planet in pink. Warm accent; pairs with lime sparkles. Flat illustration style: for Deck-style dark compositions prefer Atmosphere/Planet (moon with pink rim)."
+      "description": "Gradient planet in pink. Warm accent; pairs with lime sparkles. Flat illustration style: off-style legacy shape; for Deck-style dark compositions prefer Atmosphere/Asteroid."
     },
     {
       "name": "Shape/Planet/Sun",
@@ -498,7 +533,7 @@
         200
       ],
       "frame": "GFX / 02 Shapes",
-      "description": "Yellow-to-orange sun. Use for \"energy / launch\" moments, events and CTAs. Flat illustration style: for Deck-style dark compositions prefer Atmosphere/Planet (moon with pink rim)."
+      "description": "Yellow-to-orange sun. Use for \"energy / launch\" moments, events and CTAs. Flat illustration style: off-style legacy shape; for Deck-style dark compositions prefer Atmosphere/Asteroid."
     },
     {
       "name": "Shape/Glow orb",
@@ -1199,17 +1234,42 @@
     },
     {
       "name": "Atmosphere/Starfield",
-      "type": "component",
+      "type": "set",
       "page": "05 · Graphic elements",
       "pageId": "10:96",
-      "id": "39:2639",
-      "key": "9a324a7b19ce230da71ea5877903459c7e4d644a",
-      "size": [
-        1440,
-        810
-      ],
-      "frame": "GFX / 07 Atmosphere & marks",
-      "description": "Deck starfield photo over the near-black canvas (90%). Resizes to fill. Keep the canvas #141414 underneath."
+      "id": "171:2235",
+      "frame": "GFX / 10 Starfields & space backgrounds",
+      "description": "Deck starfield photo over the near-black canvas (90%). Resizes to fill; keep the canvas #141414 underneath. Component set with property Version: Deck (original, default), Nebula warm, Nebula warm mirrored, Deep field cool, Nebula violet, Nebula teal (crops, mirrors and hue shifts of the cleaned Deck image, 2044×1150). Use a different Version per asset in a campaign so the sky never repeats.",
+      "variants": {
+        "Version": [
+          "Deck",
+          "Nebula warm",
+          "Nebula warm mirrored",
+          "Deep field cool",
+          "Nebula violet",
+          "Nebula teal"
+        ]
+      },
+      "defaultVariant": "Version=Deck"
+    },
+    {
+      "name": "Atmosphere/Space background",
+      "type": "set",
+      "page": "05 · Graphic elements",
+      "pageId": "10:96",
+      "id": "171:2262",
+      "frame": "GFX / 10 Starfields & space backgrounds",
+      "description": "Space background: a Starfield version plus two lens-gradient glows (Glow/Soft blur 180) partly off-canvas. Property Tone: Warm, Cool, Violet, Teal, Rose. Resize to the format, add Texture/Grain on top in the composition, and keep text on the calm side away from the main glow. Counts as ground: allowed behind the logo and text, like Starfield and Glow. Use a different Tone per asset in a campaign.",
+      "variants": {
+        "Tone": [
+          "Warm",
+          "Cool",
+          "Violet",
+          "Teal",
+          "Rose"
+        ]
+      },
+      "defaultVariant": "Tone=Warm"
     },
     {
       "name": "Atmosphere/Glow warm",
@@ -1252,20 +1312,6 @@
       ],
       "frame": "GFX / 07 Atmosphere & marks",
       "description": "Engraved asteroid from the Deck (imageHash 759980…), blend Lighten so its black background disappears on dark canvases. Hero object: crop it off a top edge or corner, rotate freely. Dark backgrounds only."
-    },
-    {
-      "name": "Atmosphere/Planet",
-      "type": "component",
-      "page": "05 · Graphic elements",
-      "pageId": "10:96",
-      "id": "39:2658",
-      "key": "0f15b0b2cf50e074df0c735c9e2b168ad341f447",
-      "size": [
-        240,
-        240
-      ],
-      "frame": "GFX / 07 Atmosphere & marks",
-      "description": "Moon with a pink rim light and faint crater texture, like the moon on the Deck cover. Crop it off a bottom or side edge (show 40–70%). One per layout. Dark backgrounds."
     },
     {
       "name": "Atmosphere/Shooting star",
@@ -1887,7 +1933,7 @@
         230
       ],
       "frame": "Components / 00b Logo",
-      "description": "Official Temporal logo (mark + wordmark), traced from the vector in the Deck (01 · Brand direction, node 5:41289, \"Website Primary Navigation - Example\"). VERIFY against the official SVG before production. Type: Full (mark + wordmark, 172×43) or Mark only (43×43). Color: On dark (color/text/on-dark, white), On light (color/text/on-light, deep space), Accent (lime mark color/accent/primary + white wordmark, dark backgrounds only), Auto (color/text/primary, flips with the Color mode; use in nav/footer components). Scale proportionally (hold Shift); keep clear space ≥ the mark height ÷ 2; minimum Full width 96px.",
+      "description": "Official Temporal logo (mark + wordmark), traced from the vector in the Deck (01 · Brand direction, node 5:41289, \"Website Primary Navigation - Example\"). VERIFY against the official SVG before production. Type: Full (mark + wordmark, 172×43) or Mark only (43×43). The logo is only solid white or solid black, never lime or another colour. Color: On dark (color/text/on-dark, white), On light (color/text/on-light, black), Auto (color/text/primary, flips with the Color mode; use in nav/footer components). Scale proportionally (hold Shift); keep clear space ≥ the mark height ÷ 2; minimum Full width 96px.",
       "variants": {
         "Type": [
           "Full",
@@ -1896,7 +1942,6 @@
         "Color": [
           "On dark",
           "On light",
-          "Accent",
           "Auto"
         ]
       },

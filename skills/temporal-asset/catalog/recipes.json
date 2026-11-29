@@ -22,7 +22,7 @@
         900
       ],
       "lead": "Type + code",
-      "grid": "Grid/Node field ×1.11 on the right 60%; text column 96 px",
+      "grid": "Grid/Wormhole tunnel, Nodes off, in a 'Grid · clear of logo' clip frame; text column 96 px",
       "elements": "Atmosphere/Glow cool, Shooting star, Mark/Orbit arc, Element/Code window (snippet from the post), Pixel blocks/Stepped bars, Tag Blue",
       "color": "Dark: color/bg/canvas (night) + Atmosphere/Starfield (rotated 180° so the photo planet sits top-right) + Texture/Grain Mode=Dark under the content. Mint phrase",
       "type": "Headline/H1 (2 lines) with mint phrase, Eyebrow/L byline, Mono/Code",
@@ -50,10 +50,10 @@
       ],
       "lead": "Perspective-led",
       "grid": "Grid/Horizon plane floor crop from y=480",
-      "elements": "Atmosphere/Planet rising on the horizon, Glow warm, Shooting star, Mark/Orbit arc, Pixel blocks/Edge stack, Tag Lime",
+      "elements": "Atmosphere/Asteroid cropped at the top edge, Glow warm, Shooting star, Mark/Orbit arc, Pixel blocks/Edge stack, Tag Lime",
       "color": "Dark: color/bg/canvas (night) + Atmosphere/Starfield (rotated 180° so the photo planet sits top-right) + Texture/Grain Mode=Dark under the content. Feature name in a lime box",
       "type": "Display/L (2 lines), Tag",
-      "notes": "Category signal: Product = horizon + planet + Lime tag.",
+      "notes": "Category signal: Product = horizon + Lime tag.",
       "recipeCardId": "12:11580",
       "example": {
         "id": "12:11508",
@@ -76,7 +76,7 @@
         900
       ],
       "lead": "People + collage (Light)",
-      "grid": "Grid/Node field ×1.11 on the right 60%",
+      "grid": "Grid/Gravity well, Nodes off, in a 'Grid · clear of logo' clip frame",
       "elements": "Collage/Treatment Mono (speaker photo) on a Collage/Block Lilac, Atmosphere/Glow cool, Mark/Orbit arc, Pixel blocks/Corner light, Tag Blue",
       "color": "Light: Atmosphere/Holographic light full-bleed + Texture/Grain Mode=Light under the content. One word in a lime box",
       "type": "Headline/H1, Eyebrow/L byline",
@@ -130,7 +130,7 @@
         400
       ],
       "lead": "Type-led (Light)",
-      "grid": "Grid/Node field ×0.5 on the right",
+      "grid": "Grid/Wormhole tunnel, Nodes off, in a 'Grid · clear of logo' clip frame",
       "elements": "Atmosphere/Glow cool, Mark/Orbit arc, Tag Lime (date), Pixel blocks/Corner light",
       "color": "Light: Atmosphere/Holographic light full-bleed + Texture/Grain Mode=Light under the content. [Futures] in a lime box",
       "type": "Eyebrow/L kicker, Headline/H2, Body/L grey line",
@@ -157,7 +157,7 @@
         2000
       ],
       "lead": "Type-led with collage (Deck events booth)",
-      "grid": "Grid/Node field scaled 1.25 on the right 60%; text column at 96 px",
+      "grid": "Grid/Wormhole tunnel in a 'Grid · clear of logo' clip frame; text column at 96 px",
       "elements": "Atmosphere/Glow warm bottom-left, Asteroid cropping the top edge, Shooting star, Mark/Orbit arc, Element/Code window, Pixel blocks/Stepped bars, Logo/Temporal, Tag Lime (date)",
       "color": "Dark: color/bg/canvas (night) + Atmosphere/Starfield (rotated 180° so the photo planet sits top-right) + Texture/Grain Mode=Dark under the content. Lime box on one word; nodes teal/yellow/pink/orange",
       "type": "Display/XXL title with [Futures] in a lime box (ink text), Eyebrow/L grey kicker + tagline",
@@ -238,7 +238,7 @@
         1350
       ],
       "lead": "Photo + type (Deck webinar card)",
-      "grid": "Grid/Node field ×1.25 full; photo 400 px square top-right with 1 px grid/line border",
+      "grid": "Grid/Polar orbit, Nodes off, full in a 'Grid · clear of logo' clip frame; photo 400 px square top-right with 1 px grid/line border",
       "elements": "Atmosphere/Glow warm bottom-left, Shooting star, Mark/Orbit arc, Tag Blue SPEAKER, Tag Lime with the facts (date · time with time zone · room), Pixel blocks/Stepped bars",
       "color": "Dark: color/bg/canvas (night) + Atmosphere/Starfield (rotated 180° so the photo planet sits top-right) + Texture/Grain Mode=Dark under the content. One lime-box word in the talk title",
       "type": "Display/L name, Eyebrow/L role + meta, Headline/H2 talk title",
@@ -265,7 +265,7 @@
         1080
       ],
       "lead": "Stat-led",
-      "grid": "Grid/Node field at 1:1 (offset −360, 270); 10-column day grid, 72 px cells",
+      "grid": "Grid/Time rings, Nodes off, in a 'Grid · clear of logo' clip frame; 10-column day grid, 72 px cells",
       "elements": "Atmosphere/Glow cool, Mark/Orbit arc, day grid (block/slate = past, 1.5 px text/secondary outline = left, mint = event day), dates + short URL as mono labels on the bottom line",
       "color": "Dark: color/bg/canvas + Atmosphere/Starfield + Texture/Grain Dark. One accent: mint (stat + event-day cell)",
       "type": "Display/Mega number, Headline/H3 label, Eyebrow/L meta",
@@ -292,8 +292,8 @@
         1920
       ],
       "lead": "Collage-led",
-      "grid": "Grid/Node field ×1.33 in the lower half; vertical thirds: brand / asteroid / message",
-      "elements": "Atmosphere/Asteroid (hero, 900 px), Planet cropped bottom-right, Glow warm + Glow cool, Shooting star, Mark/Orbit arc, Tag Blue, deadline with time zone as a mono label under the copy",
+      "grid": "Grid/Wormhole tunnel, Nodes off, in the lower half in a 'Grid · clear of logo' clip frame; vertical thirds: brand / asteroid / message",
+      "elements": "Atmosphere/Asteroid (hero, 900 px), Glow warm + Glow cool, Shooting star, Mark/Orbit arc, Tag Blue, deadline with time zone as a mono label under the copy",
       "color": "Dark: color/bg/canvas (night) + Atmosphere/Starfield (rotated 180° so the photo planet sits top-right) + Texture/Grain Mode=Dark under the content. [open] in a lime box",
       "type": "Display/XL 3-line title, Body/L support in text/primary",
       "notes": "No CTA button: CTA goes in the post copy. Keep text out of the top 250 px and the bottom 250 px (link sticker). Deadline label: \"SUBMIT BY JAN 15, 2027 · 23:59 PT\".",
@@ -319,7 +319,7 @@
         627
       ],
       "lead": "Grid-led (agenda table)",
-      "grid": "Grid/Node field 1:1; agenda table from x=600 on bg/surface with border/default rules",
+      "grid": "Grid/Gravity well, Nodes off, sage orbit (color/accent/sage), in a 'Grid · clear of logo' clip frame; agenda table from x=600 on bg/surface with border/default rules",
       "elements": "Atmosphere/Glow cool, node-colour session markers, Pixel blocks/Edge stack, Tag Lime with dates + time zone",
       "color": "Light: Atmosphere/Holographic light full-bleed + Texture/Grain Mode=Light under the content. [live] in a lime box",
       "type": "Headline/H1 title, Eyebrow/L times, Body/M sessions, Eyebrow/S meta",
@@ -400,7 +400,7 @@
         1080
       ],
       "lead": "Type-led, calm (Enterprise register, the default)",
-      "grid": "Grid/Node field on the right 60%; text column at 96 px",
+      "grid": "Grid/Polar orbit, Nodes off, on the right 60% in a 'Grid · clear of logo' clip frame; text column at 96 px",
       "elements": "Atmosphere/Starfield, one Glow cool, one Mark/Orbit arc, Tag Blue (Webinar), Logo/Temporal, Pixel blocks/Stepped bars",
       "color": "Dark: color/bg/canvas + Starfield + Texture/Grain Dark at 70% under the content. One accent: mint word",
       "type": "Headline/H1 with one mint word, Body/L grey, Eyebrow/L facts with time zones",
@@ -428,7 +428,7 @@
       ],
       "lead": "Collage-led, playful (Community / DevRel register)",
       "grid": "Grid/Constellation map, star-dots layer hidden, shifted clear of the logo; orbit tilted -8°, low, clear of the text",
-      "elements": "Starfield, Glow warm + Glow cool (bigger, stronger), Atmosphere/Planet on a Pink Collage/Block, Collage/Label Lime, Collage/Ticket, Tag Pink (Community), Pixel blocks ×1.2, Community traits built from tokens: Pixel ring (lime), Stripe barcode, REPL >> label; Ziggy: an approved render from 04 Foundations › 11 Ziggy as a tile",
+      "elements": "Starfield, Glow warm + Glow cool (bigger, stronger), Atmosphere/Asteroid on a Pink Collage/Block, Collage/Label Lime, Collage/Ticket, Tag Pink (Community), Pixel blocks ×1.2, Community traits built from tokens: Pixel ring (lime), Stripe barcode, REPL >> label; Ziggy: an approved render from 04 Foundations › 11 Ziggy as a tile",
       "color": "Dark: color/bg/canvas + Starfield + Texture/Grain Dark at 70% under the content. Lime box + pink block + lime tape: up to three pops, brand palette only",
       "type": "Display/L with one lime-box word, Body/L grey, facts on the ticket",
       "notes": "Register: Community / DevRel. Tilts of 3–8°, overlaps, bigger accents. Ziggy only as an approved render from 04 Foundations › 11 Ziggy (Q20), whole, never cut out or treated. Social post: no button.",
@@ -481,11 +481,11 @@
         1350
       ],
       "lead": "Collage-led",
-      "grid": "Grid/Node field 1:1 in the lower half; collage in the top 65%, text block bottom-left",
-      "elements": "Atmosphere/Planet (hero), Collage/Block Muted violet, Atmosphere/Asteroid, Glow cool + warm, Mark/Orbit arc, Pixel blocks/Edge stack, Tag Blue",
+      "grid": "Grid/Polar orbit, Nodes off, in the lower half in a 'Grid · clear of logo' clip frame; collage in the top 65%, text block bottom-left",
+      "elements": "Atmosphere/Asteroid (hero), Collage/Block Muted violet, Glow cool + warm, Mark/Orbit arc, Pixel blocks/Edge stack, Tag Blue",
       "color": "Dark: color/bg/canvas (night) + Atmosphere/Starfield (rotated 180° so the photo planet sits top-right) + Texture/Grain Mode=Dark under the content. Last word in mint",
       "type": "Headline/H1, Eyebrow/L URL",
-      "notes": "1 geometric hero (planet) + 1–2 supports (block, asteroid). No cutouts, no photos of real space.",
+      "notes": "1 geometric hero (asteroid) + 1 support (block). No cutouts, no photos of real space.",
       "recipeCardId": "12:7623",
       "example": {
         "id": "12:7588",
@@ -508,7 +508,7 @@
         1920
       ],
       "lead": "Type-led",
-      "grid": "Grid/Node field ×1.33 behind the top half; 4 stacked words, 24 px gap",
+      "grid": "Grid/Wormhole tunnel, Nodes off, behind the top half in a 'Grid · clear of logo' clip frame; 4 stacked words, 24 px gap",
       "elements": "Atmosphere/Glow warm bottom-left, Mark/Orbit arc, Pixel blocks/Stepped bars at 70% under the copy",
       "color": "Dark: color/bg/canvas (night) + Atmosphere/Starfield (rotated 180° so the photo planet sits top-right) + Texture/Grain Mode=Dark under the content. Punchline word in a lime box",
       "type": "Display/XXL ×4 words, Eyebrow/L kicker, Body/L grey support",
@@ -535,7 +535,7 @@
         627
       ],
       "lead": "Stat-led",
-      "grid": "Grid/Node field 1:1; hero stat top-left, 1 px rule, 3-up stats",
+      "grid": "Grid/Time rings, Nodes off, subtle white orbit (color/border/strong), in a 'Grid · clear of logo' clip frame; hero stat top-left, 1 px rule, 3-up stats",
       "elements": "Atmosphere/Glow cool, Mark/Orbit arc, Pixel blocks/Edge stack",
       "color": "Dark: color/bg/canvas (night) + Atmosphere/Starfield (rotated 180° so the photo planet sits top-right) + Texture/Grain Mode=Dark under the content. Hero stat in mint",
       "type": "Display/XXL stat, Body/L label, Headline/H3 + Eyebrow/S supporting stats",
@@ -562,7 +562,7 @@
         1080
       ],
       "lead": "Quote-led (Light)",
-      "grid": "Grid/Node field ×1.33 full; quote block 96 px margin",
+      "grid": "Grid/Gravity well, Nodes off, full in a 'Grid · clear of logo' clip frame; quote block 96 px margin",
       "elements": "Atmosphere/Glow cool, Mark/Orbit arc, avatar photo, Pixel blocks/Corner light",
       "color": "Light: Atmosphere/Holographic light full-bleed + Texture/Grain Mode=Light under the content. One quote word in a lime box",
       "type": "Quote style (lines split manually), Eyebrow/L name + kicker, Eyebrow/S title",

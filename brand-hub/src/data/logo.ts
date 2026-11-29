@@ -23,13 +23,11 @@ export const FULL_VIEWBOX = { w: 173, h: 43 };
 export const MARK_VIEWBOX = { w: 44, h: 43 };
 
 export type LogoType = "full" | "mark";
-export type LogoColor = "on-dark" | "on-light" | "accent";
+export type LogoColor = "on-dark" | "on-light";
 
 export const LOGO_VARIANTS: { type: LogoType; color: LogoColor; figmaId: string; label: string }[] = [
   { type: "full", color: "on-dark", figmaId: "16:3232", label: "Full · On dark" },
   { type: "full", color: "on-light", figmaId: "16:3235", label: "Full · On light" },
-  { type: "full", color: "accent", figmaId: "16:3238", label: "Full · Accent" },
   { type: "mark", color: "on-dark", figmaId: "16:3244", label: "Mark · On dark" },
   { type: "mark", color: "on-light", figmaId: "16:3246", label: "Mark · On light" },
-  { type: "mark", color: "accent", figmaId: "16:3248", label: "Mark · Accent" },
 ];

@@ -31,6 +31,9 @@ Original brief: [`docs/brief.md`](brief.md)
 | 07 · Content blocks | 10:98 | Components + blocks session |
 | 08 · Applications | 10:99 | Applications session |
 | 09 · Slides templates | 10:100 | Slides session |
+| 10 · Generated | 22:93 | asset generation (temporal-asset skill) |
+| 11 · Changelog | 86:11073 | Figma review |
+| 12 · Gallery (approved and rejected examples) | 159:3 | Figma review, from 👍/👎 ratings |
 | 99 · Archive · Old Temporal Web (read-only reference) | 5:54228 | nobody writes here |
 
 ### Reference nodes on page 01 (read-only)

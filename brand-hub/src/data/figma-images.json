@@ -45,7 +45,7 @@
   ],
   "/figma/comp-logo.webp": [
     1120,
-    568
+    502
   ],
   "/figma/block-hero-dark.webp": [
     1120,
@@ -105,7 +105,7 @@
   ],
   "/figma/gfx-atmosphere.webp": [
     1120,
-    1928
+    1490
   ],
   "/figma/gfx-usage-dark.webp": [
     700,
@@ -242,5 +242,13 @@
   "/figma/templates/EM-02.webp": [
     480,
     160
+  ],
+  "/figma/gfx-starfields.webp": [
+    1120,
+    999
+  ],
+  "/figma/grids-options.webp": [
+    1120,
+    632
   ]
 }

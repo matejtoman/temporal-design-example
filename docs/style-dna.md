@@ -15,7 +15,8 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
   (`night/800`). `#1F203F` Deep Space is a palette color, not a background.
 - **Grain on the background, clean boxes**: a `Texture/Grain` instance (page 05, set `50:2297`) over the full frame, placed **under the content layer** (above the atmosphere). Cards, panels, inputs and any box that holds text stay clean, with no grain on them. Dark grain is toned down to 50% of its original strength inside the component (dust 17.5%, tile 40%; the instance stays at 100%). It was 70% via the instance until 2026-11-28, when the team asked to tone down the dirty noise. On dark assets the page background directly around a content panel stays clean black. `Mode=Light`: fine monotone noise 0.6, black 6% (was 10%). Don't use the Figma noise effect (`Texture/Noise`, deprecated and empty). (Decided 2026-11-28, Q30.)
 - **Atmosphere comes from imagery, not flat shapes**: a real starfield photo over the black, an engraved asteroid
-  (blend `Lighten` so its black disappears), a planet/moon, a shooting star.
+  (blend `Lighten` so its black disappears), a shooting star. The `Atmosphere/Planet` moon is retired (2026-11-29): no planet as hero; the small moon in the starfield photo stays.
+- **Vary the sky per asset**: `Atmosphere/Starfield` is a component set (`39:2639` → set `171:2235`) with `Version` = Deck (default), Nebula warm, Nebula warm mirrored, Deep field cool, Nebula violet, Nebula teal. `Atmosphere/Space background` (set `171:2262`, `Tone` = Warm, Cool, Violet, Teal, Rose) is a starfield version plus two lens-gradient glows partly off-canvas; add `Texture/Grain` on top and keep text on the calm side away from the main glow. Use a different version or tone per asset in a campaign so the sky never repeats. (Rule, 2026-11-29.)
 - **Soft colour glows in corners**: the Deck's glow image (pink → orange → yellow, or teal), large and partly off-canvas,
   or a gradient ellipse with `Glow/Soft blur`.
 
@@ -23,13 +24,15 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
 - **Thin grid**: 1px or thinner lines in `color/grid/line` (white 16% on dark), large cells (about 1/4 of the height).
   Usually covers part of the canvas (one side), not everything.
 - **Grid nodes**: small squares (7×7 at 1600px wide) on intersections in **teal, yellow, pink, orange**
-  (`color/node/*`), teal most often; not every intersection gets one.
-- **Orbit lines**: a thin pink arc (`color/orbit`, 1.2px) sweeping across the composition. It's one graphic element among many, not a signature mark: use it when it helps, and at most one per asset.
+  (`color/node/*`), teal most often; not every intersection gets one. Nodes are optional: every `Grid/*` has a `Nodes` property (default on), and Nodes off is often right, especially behind text. (Rule, 2026-11-29.)
+- **Prefer spatial grids**: Wormhole tunnel first, then Gravity well, Polar orbit, Time rings. The flat `Grid/Node field` is no longer the default; keep it for the Deck-cover "grid-led" look. Full-canvas grids sit inside a clipping frame `Grid · clear of logo` that starts below (or ends above) the logo's clear space. (Rule, 2026-11-29.)
+- **Orbit lines**: a thin arc (`color/orbit`, 1.2px), large and cropped by the canvas edge so it reads as seen from the side, never a small complete ellipse in the middle. It never crosses a line of text. It's one graphic element among many, not a signature mark: use it when it helps, and at most one per asset. The highlight stroke may be any accent token (`color/accent/lilac`, `sage`, `blue`, `violet`, `pink` as default) or a subtle white (`color/border/strong`), one colour per asset. (Rule, 2026-11-29.)
 - **Marks**: white `+` crosshairs at grid corners, a small white square on an orbit.
 - **Pixel blocks**: stepped bars mostly in muted tones (`color/block/slate`, `violet`, `rose`) with one or two pops
   (orange, mint, lime, blue).
 - **Perspective floor**: converging thin lines for depth (events, webinars).
-- **Clear zones**: the logo's clear space (half the mark height on every side) and the area behind the logo hold only the ground (base fill, starfield or holographic light, glow, grain). Start the grid beyond it, trim the lines, or move the orbit. Text boxes stay clear of orbits, crosshairs, pixel blocks, planets, asteroids, shooting stars and imagery; only the hairline grid and its small nodes may run behind text. (Rules, 2026-11-28.)
+- **Clear zones**: the logo's clear space (half the mark height on every side) and the area behind the logo hold only the ground (base fill, starfield or space background, holographic light, glow, grain). Start the grid beyond it, trim the lines, or move the orbit. Text boxes stay clear of orbits, crosshairs, pixel blocks, planets, asteroids, shooting stars and imagery; only the hairline grid and its small nodes may run behind text. (Rules, 2026-11-28.)
+- **Logo colour**: the Temporal logo is only solid white or solid black (`Logo/Temporal` Color = On dark, On light or Auto). Never lime, another colour or a gradient. (Rule, 2026-11-29.)
 - **No golden ratio**: no golden-rectangle, golden-spiral, golden-angle or Fibonacci constructions, no spiral grids and no isometric blocks (retired 2026-11-28).
 - **Frame rail** (`Frame/Rail`): inset hairline with ruler ticks, a vertical mono rail ("COMPANY OF BUILDERS // ...") and a 4-square legend in blue, mint, pink and yellow.
 - **Etched horizon**: an engraved lunar ridge along the bottom edge gives the scene ground and depth.
@@ -53,7 +56,7 @@ Prefer library instances over raw image hashes: `Atmosphere/*` and `Mark/*` on p
 The DNA above is the **Enterprise** register, the default. **Community / DevRel** (meetups, Replay, OSS, contributor and developer programmes) keeps every move but turns it up (decided 2026-11-28; the limits are drafts, see [dos-and-donts.md](dos-and-donts.md#two-registers-enterprise-and-community--devrel)):
 - **Bolder colour, same palette:** up to three pops per asset from the brand accents (lime, mint, pink, orange, yellow, blue, violet), about 60 / 25 / 15. No new colours, no off-palette gradients.
 - **Bigger accents:** a larger lime highlight box (`Display/L` and up), `Pixel blocks/*` up to 2×, two stronger glows (warm and cool), more node colours.
-- **More collage:** the page 03 kit (`Atmosphere/Planet` on a `Collage/Block`, `Tape`, `Ticket`, `Label`) can lead the layout.
+- **More collage:** the page 03 kit (`Collage/Block` with an asteroid or image tile, `Ticket`, `Label`) can lead the layout.
 - **Playful composition:** overlaps and small tilts (3 to 8°) on collage pieces and orbits; `Grid/Constellation map` is a good structure. Headline and body stay straight and readable.
 - **Signature traits** (the `Community` reference frame, page 00, `102:2741`): 8-bit pixel shapes (pixel rings, brackets, chevrons), colour-stripe barcodes, dot-matrix squares, scattered small colour squares, photo cut-outs in tilted cards on a glowing orbit ring with pink / violet haze, mono prompt labels like `REPL >>`. The pixel shapes and stripe barcodes are Community only; `Pixel blocks/*` stay in both registers.
 - **Ziggy** appears only here, using the approved renders on `04 · Foundations › 11 Ziggy` (Q20), whole and untreated. Never in Enterprise.
@@ -66,7 +69,7 @@ The DNA above is the **Enterprise** register, the default. **Community / DevRel*
 ## Image hashes (Figma, reuse by `imageHash`)
 | Image | Hash | Use |
 |---|---|---|
-| **Starfield** | `781533a662b0f12bc2fd9e769e27e929b4ee9d9b` (cleaned 2×, 2026-11-28; the old `216dd6c7…` has a maze-like AI artefact, don't reuse it) | Dark backgrounds, Normal at ~90% over `#141414`. Easiest: `Atmosphere/Starfield` (page 05, `39:2639`) |
+| **Starfield** | `781533a662b0f12bc2fd9e769e27e929b4ee9d9b` (cleaned 2×, 2026-11-28; the old `216dd6c7…` has a maze-like AI artefact, don't reuse it) | Dark backgrounds, Normal at ~90% over `#141414`. Easiest: `Atmosphere/Starfield` (page 05, set `171:2235`, pick a `Version`) |
 | Starfield (Deck's screen layer) | `4050d53cce354489a6665ca64d3e252bbf34a0ec` | Only as a paint with blend Screen exactly as Deck node `5:38240`; rendered white when moved into a component, so prefer the one above |
 | Starfield 2 | `541884b2c9162af8dc2913ab7f2c4c12cfbb7e95` | Texture over light (Exclusion, ~13%) |
 | Glow (pink/orange/teal) | `c21728b220006717f58e473d90d7e8c979e89f8d` | Corner glows, in an ellipse, 45–90% |

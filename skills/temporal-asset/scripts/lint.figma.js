@@ -10,6 +10,9 @@
 // grid) behind text; and the register rule:
 // Ziggy only in a Community / DevRel variant (a variant or section name containing "Community" or "DevRel").
 // Also the retired collage pieces (docs/dos-and-donts.md "Deprecated": Collage/Cutout, Collage/Paper note, real space photos).
+// 2026-11-29: Atmosphere/Planet is retired (RETIRED_COMPONENT); Atmosphere/Space background counts as ground (GROUND);
+// logoColor lists any Logo/Temporal instance with Color=Accent or with visible vector fills other than solid white or black
+// (tokens color/text/primary, on-dark, on-light, or an unbound pure white/black).
 const SECTION_ID = '__SECTION_ID__';
 const page = figma.root.children.find(p => p.name === '10 · Generated');
 await figma.setCurrentPageAsync(page);
@@ -22,12 +25,12 @@ const MAX_BUTTONS = { '1440x810': 1, '390x844': 1, '1920x1080': 1, '816x1056': 1
   '3000x2000': 0, '600x900': 0, '1200x1800': 0, '1584x396': 0, '1500x500': 0, '1200x630': 1 };
 // Retired 2026-11-28: shaped cutouts (torn paper, porthole, arch, star, float, stepped), the torn-edge Paper note,
 // and the six AI NASA-style space photos (astronaut, rocket, moon + lander, ringed planet, satellite, dish).
-const RETIRED_COMPONENT = /^(Collage\/Cutout|Collage\/Paper note|Collage\/Tape|Collage\/Stamp|Slides\/B Collage\/Tape|DEPRECATED)|astronaut/i;
+const RETIRED_COMPONENT = /^(Atmosphere\/Planet|Collage\/Cutout|Collage\/Paper note|Collage\/Tape|Collage\/Stamp|Slides\/B Collage\/Tape|DEPRECATED)|astronaut/i;
 const RETIRED_IMAGE_HASHES = ['358a9824', '3b2bda1a', '2cfb3752', '271ba522', 'cebcc536', '891fcfb8']; // first 8 chars of imageHash
 
 // ---- Clear-zone geometry (logo clear space, elements behind text) -----------------------------------------------
 // Ground = what may sit behind the logo and its clear space: base fill, starfield, holographic light, glow, grain.
-const GROUND = /^(Atmosphere\/(Starfield|Holographic light|Glow)|Texture\/Grain|Shape\/Glow|Starfield|Glow|Holographic|Atmos \/ |Background)/;
+const GROUND = /^(Atmosphere\/(Starfield|Space background|Holographic light|Glow)|Texture\/Grain|Shape\/Glow|Starfield|Glow|Holographic|Atmos \/ |Background)/;
 // Hairline grid and its small nodes/marks may run behind text (never behind the logo).
 const HAIRLINE = /^(Lines \/ |Grid lines$|Nodes \/ |Marks \/ )/;
 const RETIRED = /^Grid\/(Golden spiral|Fibonacci modular|Isometric depth|Galaxy spiral)$|golden[ -](spiral|ratio|angle)|spiral|fibonacci|isometric/i;
@@ -171,6 +174,24 @@ for (const v of sec.children) {
       else logoZone.push(L.id + ' ← ' + n.id + ' ' + n.name + (panel ? ' (panel)' : ' (' + k + ')'));
     }
   }
+  // Logo colour (2026-11-29): the logo is only solid white or solid black. Report Color=Accent variants and any
+  // visible vector fill that is not a white/black token (or an unbound pure white/black).
+  const logoColor = [];
+  const OKLOGO = /^color\/text\/(primary|on-dark|on-light)$/;
+  for (const L of v.findAll(n => n.type === 'INSTANCE' && /^Logo\/Temporal/.test(n.name))) {
+    const mc = await L.getMainComponentAsync();
+    if (mc && /Color=Accent/i.test(mc.name)) { logoColor.push(L.id + ' ' + L.name + ' (Color=Accent)'); continue; }
+    for (const g of L.findAll(x => ['VECTOR', 'BOOLEAN_OPERATION', 'ELLIPSE', 'RECTANGLE', 'STAR', 'POLYGON'].includes(x.type) && x.visible)) {
+      for (const p of (Array.isArray(g.fills) ? g.fills : [])) {
+        if (p.visible === false) continue;
+        if (p.type !== 'SOLID') { logoColor.push(L.id + ' ' + g.id + ' (' + p.type + ' fill)'); continue; }
+        const bv = p.boundVariables && p.boundVariables.color;
+        if (bv) { const va = await figma.variables.getVariableByIdAsync(bv.id); if (va && OKLOGO.test(va.name)) continue; logoColor.push(L.id + ' ' + g.id + ' (' + (va ? va.name : 'unknown variable') + ')'); continue; }
+        const { r, g: gg, b } = p.color, white = r > 0.96 && gg > 0.96 && b > 0.96, black = r < 0.1 && gg < 0.1 && b < 0.1;
+        if (!white && !black) logoColor.push(L.id + ' ' + g.id + ' (unbound ' + [r, gg, b].map(c => Math.round(c * 255)).join(',') + ')');
+      }
+    }
+  }
   // Text readability: nothing but the ground and the hairline grid behind or across a line of text.
   for (const T of v.findAll(n => n.type === 'TEXT' && n.visible && n.characters.trim().length)) {
     if (insideInstance(T, v)) continue;
@@ -198,7 +219,7 @@ for (const v of sec.children) {
   // Community-only traits: 8-bit pixel shapes and colour-stripe barcodes. Name them 'Pixel ring', 'Pixel bracket',
   // 'Pixel chevron' or 'Stripe barcode' when you build them (Pixel blocks/* are fine in both registers).
   const communityOnlyInEnterprise = register === 'enterprise' ? v.findAll(n => /^(Pixel (ring|bracket|chevron)|Stripe barcode)/i.test(n.name)).map(n => n.id + ' ' + n.name) : [];
-  report.push({ variant: v.name, id: v.id, ...a.counts, issues: a.results, rawPaints, offBrandGradients, unstyledText, grain, noiseStyle, retired, deprecated, logoZone, textOverlap,
+  report.push({ variant: v.name, id: v.id, ...a.counts, issues: a.results, rawPaints, offBrandGradients, unstyledText, grain, noiseStyle, retired, deprecated, logoZone, textOverlap, logoColor,
     register, ziggyInEnterprise, communityOnlyInEnterprise,
     buttons, maxButtons: maxButtons === undefined ? "unknown size: use the nearest format" : maxButtons });
 }

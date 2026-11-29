@@ -16,9 +16,9 @@ export default function TemplatesPage() {
         <ol className="ts-body-m muted" style={{ margin: 0, paddingLeft: 20, display: "grid", gap: 6, maxWidth: 860 }}>
           <li><strong>Base:</strong> near-black + Atmosphere/Starfield (Dark), or Holographic light (Light).</li>
           <li><strong>One corner glow:</strong> Glow cool or Glow warm, partly off-canvas.</li>
-          <li><strong>Structure:</strong> Grid/Node field on the right 60%, or a Horizon plane floor.</li>
+          <li><strong>Structure:</strong> a spatial grid (Wormhole tunnel first, then Gravity well, Polar orbit, Time rings), a Horizon plane floor, or Grid/Node field for the Deck-cover look.</li>
           <li><strong>One orbit:</strong> Mark/Orbit arc across the width.</li>
-          <li><strong>Imagery, sparingly:</strong> asteroid, planet, shooting star, or a geometric collage block.</li>
+          <li><strong>Imagery, sparingly:</strong> the asteroid, a shooting star, or a geometric collage block.</li>
           <li><strong>Type:</strong> Inter Light headline with one highlighted word (mint, or a lime box). Grey mono labels.</li>
           <li><strong>UI pieces:</strong> lime Button, Blue or Lime Tag, Logo/Temporal.</li>
           <li><strong>Pixel blocks:</strong> one Pixel blocks/* instance.</li>

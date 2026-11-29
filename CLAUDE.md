@@ -10,6 +10,7 @@ before you rely on the local files.
 ## Read before you work
 1. [`docs/style-dna.md`](docs/style-dna.md): what makes an asset look like the brand Deck.
 2. [`docs/dos-and-donts.md`](docs/dos-and-donts.md): brand protection (logo, font, Ziggy) and design rules.
+   Then [`docs/taste.md`](docs/taste.md) and Figma page `12 · Gallery`: what good and bad look like, learned from the team's 👍/👎 ratings once the brand owner approves them. Rate assets in Figma with an annotation in the 👍 Good or 👎 Bad category; a rating is a signal, not a rule.
 3. [`docs/build-brief.md`](docs/build-brief.md): Figma page IDs, tokens, text styles, the WCAG workflow and the rules for parallel sessions.
 4. [`docs/open-questions.md`](docs/open-questions.md) and [`docs/backlog.md`](docs/backlog.md): open team decisions and agreed future work. Don't decide an open question yourself; follow its recommendation only when you mark the result as a draft.
 5. For print work, [`docs/print.md`](docs/print.md) and the CMYK values in [`tokens/print.md`](tokens/print.md).

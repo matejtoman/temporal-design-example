@@ -16,7 +16,7 @@ export const FORMATS = [
 
 export const LEADS = [
   { id: "grid", label: "Grid-led", hint: "Node grid or an expressive Grid/* as the structure." },
-  { id: "collage", label: "Collage-led", hint: "Geometric blocks, a planet or asteroid hero, labels." },
+  { id: "collage", label: "Collage-led", hint: "Geometric blocks, an asteroid hero or a block alone, labels." },
   { id: "type", label: "Type-led", hint: "Big words, no imagery." },
   { id: "stat", label: "Stat-led", hint: "One hero number." },
   { id: "quote", label: "Quote-led", hint: "Customer quote, max ~20 words." },

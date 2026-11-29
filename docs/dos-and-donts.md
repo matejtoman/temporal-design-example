@@ -11,11 +11,11 @@ These apply to every asset, every format and every partner, with no exceptions f
 - Use only the official logo files: the `Logo/Temporal` component (page 06) or the Brand Hub export.
 - Don't redraw, retype, trace or recreate the logo, and don't make your own version of the mark.
 - Don't stretch, squash, skew, rotate or tilt it. Scale it proportionally only.
-- Don't change the colours. Use white on dark and ink on light, and no accent colours, gradients or photo fills.
+- Don't change the colours. The logo is only solid white or solid black: white on dark, black (ink) on light. Never lime or any other accent colour, never a gradient or photo fill. Use the `Color` options On dark, On light or Auto. (Rule, 2026-11-29.)
 - Don't add effects: no shadow, glow, outline, bevel, blur, grain or texture on the logo.
 - Don't change the lockup. Keep the spacing and proportion between mark and wordmark, don't swap the order and don't add a tagline inside it.
 - Don't crop it, put it in a shape, or place it on a busy part of an image where it loses contrast.
-- **Keep the clear space empty.** Nothing but the ground (the base fill, `Atmosphere/Starfield` or `Atmosphere/Holographic light`, a glow and the grain) may sit behind the logo or inside its clear space of half the mark height on every side: no grid line or node, orbit, crosshair, pixel block, planet, asteroid, shooting star, collage piece, image, shape, text or second logo. Move or trim the other element, never the logo's margin. (Rule, 2026-11-28.)
+- **Keep the clear space empty.** Nothing but the ground (the base fill, `Atmosphere/Starfield`, `Atmosphere/Space background` or `Atmosphere/Holographic light`, a glow and the grain) may sit behind the logo or inside its clear space of half the mark height on every side: no grid line or node, orbit, crosshair, pixel block, planet, asteroid, shooting star, collage piece, image, shape, text or second logo. Move or trim the other element, never the logo's margin. (Rule, 2026-11-28.)
 - Don't animate, distort or break the logo apart for decoration.
 
 **Font**
@@ -59,9 +59,9 @@ These apply to every asset, every format and every partner, with no exceptions f
 - **Clear hierarchy.** Order is headline, then support, then label or CTA. Each level is clearly smaller or quieter than the one above.
 - **Align to the grid.** Every text block and image edge sits on the layout grid. Use the outer margins of 96 px on web, 128 px on slides and 64 px on social.
 - **Keep copy in the safe area.** Keep text and the logo out of platform UI zones. On stories, that's 250 px at the top and the bottom.
-- **Sharp corners, no pills.** Cards, panels, image frames and every UI control use `radius/none`, like temporal.io: buttons, switches, segmented pickers, inputs, selects, sliders and tags. The one pill exception is status chips, the small state labels such as Missing, Draft, Defined, New, Pass and Fail (`radius/full`). Status dots, avatars and decorative shapes (planets, glows, orbits) are round.
+- **Sharp corners, no pills.** Cards, panels, image frames and every UI control use `radius/none`, like temporal.io: buttons, switches, segmented pickers, inputs, selects, sliders and tags. The one pill exception is status chips, the small state labels such as Missing, Draft, Defined, New, Pass and Fail (`radius/full`). Status dots, avatars and decorative shapes (glows, orbits) are round.
 - **Logo placement.** One logo per asset, usually in a top or bottom corner, with clear space of at least half the mark height on every side. That space and the area behind the logo hold only the ground (see Protect the brand › Logo).
-- **Text sits on clean ground.** Nothing may sit behind or across a line of text where it hurts reading. Behind text there is only the ground (base fill, starfield, holographic light, grain) and, at most, the hairline grid with its small nodes. Keep orbits, crosshairs, pixel blocks, planets, asteroids, shooting stars, comet glows, constellation dots, collage pieces, photos, code windows and other text out of every text box. If text has to sit on imagery, put a `color/overlay/scrim` or a solid panel behind it and pass the contrast audit. (Rule, 2026-11-28.)
+- **Text sits on clean ground.** Nothing may sit behind or across a line of text where it hurts reading. Behind text there is only the ground (base fill, starfield, space background, holographic light, grain) and, at most, the hairline grid with its small nodes. Keep orbits, crosshairs, pixel blocks, planets, asteroids, shooting stars, comet glows, constellation dots, collage pieces, photos, code windows and other text out of every text box. If text has to sit on imagery, put a `color/overlay/scrim` or a solid panel behind it and pass the contrast audit. (Rule, 2026-11-28.)
 - **Consistent left edge.** Default to left-aligned text. Centre it only on single-line titles and closing slides.
 - **Short lines.** Headlines are 2 to 3 lines at most. Body text is 45 to 75 characters per line, and no more than 3 lines on social.
 - **Leave breathing room.** Keep at least a third of the canvas calm: dark ground, starfield or grid only.
@@ -95,7 +95,7 @@ Cosmic Pop is a **space** world. Every element in an asset has to belong to it.
 - **Do** include product proof when the message needs it, such as a code window, a workflow diagram or a UI screenshot. Frame it as part of the scene (mission control), not as a random object on top.
 - **Don't** mix in elements from other worlds: beaches, food, office stock photos, sports, cartoon animals, holiday clip art, emoji, 3D icons from other icon sets, generic AI-generated objects.
 - **Don't** mix metaphors in one asset, for example a rocket plus a lighthouse plus a puzzle piece. Choose one space metaphor and carry it through.
-- **Seasonal or partner themes** (holidays, Replay, a partner logo) are shown through the space world, for example a planet in the partner's colour or a constellation shaped like the date, never by switching worlds. Ziggy follows the brand team's own rules (see above).
+- **Seasonal or partner themes** (holidays, Replay, a partner logo) are shown through the space world, for example a glow in the partner's colour or a constellation shaped like the date, never by switching worlds. Ziggy follows the brand team's own rules (see above).
 - If an idea needs an object from outside the space world to make sense, choose a different idea.
 
 ## Two registers: Enterprise and Community / DevRel
@@ -108,7 +108,7 @@ Temporal speaks in two registers inside the same Cosmic Pop world (decided 2026-
 | Colour | 70 / 20 / 10, one accent per asset | Same brand palette, no new colours. Up to three pops per asset, about 60 / 25 / 15 **(draft)** |
 | Accents | One highlighted word, one or two glows, small pixel blocks and nodes | Bigger accents: larger highlight boxes, `Pixel blocks/*` up to 2×, two stronger glows, more node colours **(draft)** |
 | Composition | On the grid, straight, one focal point, at least a third of the canvas calm | Collage-led and playful: overlaps, tilts of 3 to 8° **(draft)**, tickets, labels. Still one message and one headline |
-| Collage | Sparing: one geometric collage piece at most (a `Collage/Block` with a planet) | Encouraged: the `Collage/*` kit from page 03 |
+| Collage | Sparing: one geometric collage piece at most (a `Collage/Block` alone or with an image tile) | Encouraged: the `Collage/*` kit from page 03 |
 | Signature traits | The Deck moves only: thin grid, nodes, one orbit, `Pixel blocks/*` stepped bars | Signature traits, from the `Community` reference frame on page `00 · References` (`102:2741`): 8-bit pixel shapes (pixel rings, brackets, chevrons), colour-stripe barcodes, dot-matrix squares, scattered small colour squares, photo cut-outs in tilted cards on a glowing orbit ring with pink / violet haze, and mono prompt labels such as `REPL >>`. **8-bit pixel shapes and stripe barcodes are Community only** |
 | Ziggy | **Never** | Allowed, only here, only the approved renders (`04 · Foundations › 11 Ziggy`) |
 
@@ -144,7 +144,7 @@ These are easy to make when you're not a designer, or when you ask an AI to "mak
 ## Atmosphere
 | Do | Don't |
 |---|---|
-| Build depth from imagery: `Atmosphere/Starfield`, a corner glow, one hero object (asteroid, planet, moon). | Build flat, vector-only scenes. |
+| Build depth from imagery: `Atmosphere/Starfield`, a corner glow, one hero object (`Atmosphere/Asteroid`), or no hero at all. Vary the sky: pick a different `Atmosphere/Starfield` Version (Deck, Nebula warm, Nebula warm mirrored, Deep field cool, Nebula violet, Nebula teal) or `Atmosphere/Space background` Tone (Warm, Cool, Violet, Teal, Rose) per asset in a campaign, so the sky never repeats. | Build flat, vector-only scenes, or use the same sky on every asset of a campaign. |
 | Let glows sit large and partly off canvas, in the corners, away from the copy. | Put a glow behind the headline or the body text. |
 | Blend the engraved asteroid with `Lighten` so its black disappears. | Place the asteroid with a visible black box around it. |
 | Use library instances (`Atmosphere/*`, `Mark/*`, `Pixel blocks/*`, `Grid/Node field`). | Copy raw image hashes or redraw library elements by hand. |
@@ -153,10 +153,12 @@ These are easy to make when you're not a designer, or when you ask an AI to "mak
 | Do | Don't |
 |---|---|
 | Use thin grid lines (1 px or less) in `color/grid/line` (white 16%), with big cells about ¼ of the height, usually on one side. | Use thick or bright grid lines, or cover the whole canvas with grid. |
-| Build grids from space-world geometry: node field, horizon plane, gravity well, polar orbit, constellation map, time rings, wormhole tunnel. | Use golden-ratio, golden-spiral, golden-angle or Fibonacci constructions, spiral grids, or isometric blocks and cubes (retired 2026-11-28, see Deprecated). |
+| Build grids from space-world geometry: wormhole tunnel, gravity well, polar orbit, time rings, horizon plane, constellation map, node field. Prefer the spatial ones, in that order (wormhole tunnel first). The flat `Grid/Node field` is no longer the default; keep it for the Deck-cover "grid-led" look. (Rule, 2026-11-29.) | Use golden-ratio, golden-spiral, golden-angle or Fibonacci constructions, spiral grids, or isometric blocks and cubes (retired 2026-11-28, see Deprecated). |
 | Keep grid lines and nodes out of the logo's clear space: start the grid beyond it or trim the lines. | Let a grid line, node or crosshair run through or beside the logo. |
-| Put small node squares (7×7 at 1600 px) on some intersections in teal, yellow, pink and orange, with teal most often. | Fill every intersection, use node colours as big fills, or use a node to carry meaning (as the only marker of a step or status). On light backgrounds teal nodes are too faint for that. |
-| Use at most **one** thin pink orbit arc (`color/orbit`, 1.2 px) across the composition, when it helps. It is one element among many, not a signature mark. | Use several orbits, or let the orbit cross the headline or body text. |
+| Nodes are optional. Every `Grid/*` component has a `Nodes` property (default on); use Nodes off often, especially behind text. When on, put small node squares (7×7 at 1600 px) on some intersections in teal, yellow, pink and orange, with teal most often. (Rule, 2026-11-29.) | Fill every intersection, use node colours as big fills, or use a node to carry meaning (as the only marker of a step or status). On light backgrounds teal nodes are too faint for that. |
+| Use at most **one** thin orbit arc (`color/orbit`, 1.2 px) across the composition, when it helps. Make it large and cropped by the canvas edge, seen from the side, as in Horizon plane, Gravity well and Polar orbit. It is one element among many, not a signature mark. | Draw a small, complete ellipse in the middle of a grid, use several orbits, or let the orbit cross the headline or body text (hide the `Lines / orbit` layer in the instance if it would). (Rule, 2026-11-29.) |
+| Choose the orbit highlight colour from the accent tokens (`color/accent/lilac`, `sage`, `blue`, `violet`, `pink` as default) or a subtle white (`color/border/strong`). One highlight colour per asset. Examples: Figma page 02, frame `Grid / 00b Highlight colours & node options` (`173:437`). | Mix several highlight colours in one asset, or always default to pink. (Rule, 2026-11-29.) |
+| When a full-canvas grid is used, place it inside a clipping frame named `Grid · clear of logo` that starts below (or ends above) the logo's clear space. | Let a grid line run behind the logo. |
 | Add white `+` crosshairs at grid corners and a small white square on the orbit. | Scatter marks at random with no grid underneath. |
 | Make pixel blocks mostly muted (`block/slate`, `violet`, `rose`) with one or two pops. | Build pixel blocks only from bright colours, or with lime as the main tone. |
 
@@ -195,15 +197,15 @@ Added 2026-11-28 from the references on Figma page `00 · References`. Component
 ## Imagery and collage
 | Do | Don't |
 |---|---|
-| Follow the collage 8-rule recipe (page 03): geometric pieces (colour blocks, a planet or asteroid hero, tickets, labels, pixel steps) on the Deck base. | Use cut-out shapes (torn paper, porthole, arch, star), cartoon pieces, real space or astronaut photos, or a centred stock layout with no grid, orbit or imagery. |
+| Follow the collage 8-rule recipe (page 03): geometric pieces (colour blocks, an asteroid hero or an image tile, tickets, labels, pixel steps) on the Deck base. | Use cut-out shapes (torn paper, porthole, arch, star), cartoon pieces, real space or astronaut photos, or a centred stock layout with no grid, orbit or imagery. |
 | Keep halftone and duotone treatments consistent within one asset. | Use the lime duotone rocket, lime stamps or hand-drawn node grids (removed in the restyle). |
-| Collage is allowed on light backgrounds (Q11): use the same geometric pieces, for example a `Collage/Block` with an `Atmosphere/Planet`. | Use `Lighten` imagery on black on light backgrounds, where it doesn't work. |
+| Collage is allowed on light backgrounds (Q11): use the same geometric pieces, for example a `Collage/Block` alone or with an image tile. | Use `Lighten` imagery on black on light backgrounds, where it doesn't work. |
 
 ## Logo
 | Do | Don't |
 |---|---|
 | Use the `Logo/Temporal` component (page 06) or the Brand Hub export. It matches the official temporal.io SVG. | Redraw, retype or stretch the wordmark, or use a stand-in. |
-| Colour it with tokens (`color/text/primary` on dark, ink on light). | Recolour it in accent colours. |
+| Use `Logo/Temporal` Color = On dark (white, `color/text/on-dark`), On light (black, `color/text/on-light`) or Auto (`color/text/primary`, flips with mode). | Recolour it: no lime mark, no other colour, no gradient. The logo is only solid white or solid black. (Rule, 2026-11-29.) |
 
 Clear space is half the mark height on every side, and it stays empty: only the ground sits behind the logo and inside that space, never a grid line, node, orbit or any other graphic element (rule, 2026-11-28). The minimum size is 96 px for the full logo and 24 px for the mark (decided 2026-11-28, Q21). The full logo rules are listed under "Protect the brand" above.
 
@@ -240,16 +242,18 @@ Elements and patterns the team has retired. Don't use them, and replace any you 
 | Retired | Since | Use instead |
 |---|---|---|
 | `Texture/Noise` effect style | 2026-11-27 | `Texture/Grain` |
-| `Collage/Cutout`, every shape (torn paper, porthole, arch, star, float, stepped) and tone | 2026-11-28 | Geometric collage: `Collage/Block` with `Atmosphere/Planet` or `Atmosphere/Asteroid`; `Collage/Treatment` tiles for people photos. The set is deleted from Figma (no instance left). [Changelog](figma-changelog.md) |
+| `Collage/Cutout`, every shape (torn paper, porthole, arch, star, float, stepped) and tone | 2026-11-28 | Geometric collage: `Collage/Block` with `Atmosphere/Asteroid` or an image tile; `Collage/Treatment` tiles for people photos. The set is deleted from Figma (no instance left). [Changelog](figma-changelog.md) |
 | `Collage/Paper note` (torn-edge note) | 2026-11-28 | `Collage/Ticket` or a mono `Collage/Label` |
 | Real astronaut imagery, including `Source / AI · Astronaut EVA` | 2026-11-28 | Engraved or geometric space objects (`Atmosphere/*`, `Shape/*`) |
-| Real space photos: the six AI NASA-style source photos (astronaut, rocket launch, moon surface + lander, ringed planet, satellite, mission control dish) | 2026-11-28 | The engraved deck imagery: `Atmosphere/Starfield`, `Atmosphere/Asteroid`, `Atmosphere/Planet`, moon surface strip. `Atmosphere/Starfield` is stylised and stays (team decision). |
+| Real space photos: the six AI NASA-style source photos (astronaut, rocket launch, moon surface + lander, ringed planet, satellite, mission control dish) | 2026-11-28 | The engraved deck imagery: `Atmosphere/Starfield`, `Atmosphere/Asteroid`, moon surface strip. `Atmosphere/Starfield` is stylised and stays (team decision). |
 | Cartoon cut-out pieces in collage, and the round `2027` stamp on the C05 poster | 2026-11-28 | Geometric pieces only (blocks, labels, tickets, pixel steps) |
 | `Collage/Tape` (zig-zag sticker tape) and `Collage/Stamp` (round badge) | 2026-11-28 | `Collage/Label`, `Collage/Ticket` or a `Collage/Block`. Decided by the team. |
 | `Grid/Golden spiral` (golden rectangle with a quarter-arc spiral, `12:4655`) and every golden-ratio (1:1.618) or golden-spiral construction | 2026-11-28 | `Grid/Node field`, or `Grid/Polar orbit` / `Grid/Time rings` for a round shape. Changelog: [figma-changelog.md](figma-changelog.md) rows 2026-11-28 "Deprecated". |
 | `Grid/Fibonacci modular` (Fibonacci columns and rows with a growth curve, `12:4663`) and any Fibonacci sequence layout | 2026-11-28 | `Grid/Node field` for bento and one-pager structure |
 | `Grid/Isometric depth` (isometric lattice with outlined cubes, `12:4720`) and isometric blocks or cubes anywhere | 2026-11-28 | `Grid/Node field`, or `Grid/Horizon plane` for depth. Isometric blocks don't read as space. |
 | `Grid/Galaxy spiral` (golden-angle 137.5° star field with a spiral arm, `12:4737`) | 2026-11-28 | `Grid/Constellation map` or `Grid/Node field` with `Atmosphere/Starfield`. Retired with the golden ratio; the golden angle is derived from it. |
+| `Atmosphere/Planet` (the moon with pink rim light, `39:2658`) and every instance of it. Team note: "this planet is not looking good, remove from visuals". | 2026-11-29 | `Atmosphere/Asteroid` (engraved) as the hero object, or a `Collage/Block` alone or with an image tile, or no hero. The small moon inside the starfield photo stays (it is part of the Deck image). The older flat `Shape/Planet/*` and `Shape/Ringed planet` stay "off-style"; don't recommend planets as a hero. [Changelog](figma-changelog.md) |
+| `Logo/Temporal` Color = Accent (the lime mark) and any logo in a colour other than solid white or black | 2026-11-29 | Color = On dark, On light or Auto. Team note: "temporal logo should never change color its always just full white or full black". [Changelog](figma-changelog.md) |
 | Dark grain at the old strength (dust 35%, tile 80%, or the instance at 70% of those) and Light noise at 10% | 2026-11-28 | `Texture/Grain` as it is now (Dark at 50% of the old values, Light 6%), instance at 100% |
 
 ## Not decided yet
